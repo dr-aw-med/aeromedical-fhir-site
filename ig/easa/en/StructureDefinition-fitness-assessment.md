@@ -1,4 +1,4 @@
-# Fitness Assessment - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# Fitness Assessment - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## Resource Profile: Fitness Assessment 
 
@@ -30,11 +30,11 @@ Other representations of profile: [CSV](../StructureDefinition-fitness-assessmen
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:2.25.337946871179614059502958299119580988825.42.18"
   }],
-  "version" : "0.2.0",
+  "version" : "0.3.0",
   "name" : "FitnessAssessment",
   "title" : "Fitness Assessment",
   "status" : "draft",
-  "date" : "2026-12-01T22:03:34+00:00",
+  "date" : "2026-12-01T22:33:49+00:00",
   "publisher" : "Medcore SAS",
   "description" : "The fitness assessment: its outcome, the nature of the visit that produced it, the status of the\ndocument, the date and the place of the examination.\n\n⚠️ **The status of the document and the type of visit are two separate axes**, carried by two\ndistinct elements. The previous version mixed them in two code sets\nsharing three values, so that a certificate issued on revalidation and then suspended\ncould not be represented.",
   "fhirVersion" : "4.0.1",

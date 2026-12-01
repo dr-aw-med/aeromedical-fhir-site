@@ -8,7 +8,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Aeromedical Document - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0</title>
+    <title>Aeromedical Document - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -60,7 +60,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED)</span>
             <br/>
-            <span style="display:inline-block;">0.2.0 - ci-build
+            <span style="display:inline-block;">0.3.0 - ci-build
 
 
             </span>
@@ -150,7 +150,7 @@
 
 <!-- layouts\layout-profile-mappings -->
 <div style="counter-reset: section 5" class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) - Local Development build (v0.2.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://aeromedical-fhir.org/ig/easa/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) - Local Development build (v0.3.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://aeromedical-fhir.org/ig/easa/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   
 
 
@@ -352,7 +352,7 @@
 <div></div></td></tr>
 <tr fhir="generated-heirarchy" id="o-aga" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck134.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_slicer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_item.png" alt="" style="background-color: white; background-color: inherit" title="Slice Item" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / Slices for extension / </span><a href="StructureDefinition-aeromedical-document-definitions.html#Composition.extension:documentType" title="Slice documentType: Nature of the document: medical certificate, or cabin crew medical report (MED.C.030).
 
-🔑 **Determined by the class, not chosen.** Classes 1, 2, 3 and LAPL → certificate;
+**Determined by the class, not chosen.** Classes 1, 2, 3 and LAPL → certificate;
 cabin crew → report. An invariant of the profile checks it.">:documentType</a><a name="o-Composition.extension:documentType"> </a></td>
 <td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div></div></td>
@@ -392,7 +392,7 @@ is determined.">:class</a><a name="o-Composition.extension:class"> </a></td>
 <div></div></td></tr>
 <tr fhir="generated-heirarchy" id="o-agd" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck134.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_slicer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_item.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Slice Item" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / Slices for extension / </span><a href="StructureDefinition-aeromedical-document-definitions.html#Composition.extension:validity" title="Slice validity: A validity period, for ONE class.
 
-🔴 **Repeatable, and it is the official format that requires it.** `ARA.MED.130(a)(9)` asks for
+**Repeatable, and it is the official format that requires it.** `ARA.MED.130(a)(9)` asks for
 the expiry date &quot;for: (i) Class 1, (ii) **Class 1 single-pilot commercial
 operations carrying passengers**, (iii) Class 2, (iv) LAPL&quot; — that is, up to **four**
 dates on a single certificate, one of them for the single-pilot commercial case, which is
@@ -413,12 +413,12 @@ one class, each with its validity.">:validity</a><a name="o-Composition.extensio
 <div></div></td></tr>
 <tr fhir="generated-heirarchy" id="o-age" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck124.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end_slicer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_item.png" alt="" style="background-color: white; background-color: inherit" title="Slice Item" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / Slices for extension / </span><a href="StructureDefinition-aeromedical-document-definitions.html#Composition.extension:examination" title="Slice examination: Place of the examination — required by ARA.MED.160(b)(2) for the EAMR notification, and by ARA.MED.130(a)(10) on the certificate.
 
-🔑 **The State of the assessment** (`state`) is an element separate from the place (`place`, a string) — editor's decision (Medcore SAS),
+**The State of the assessment** (`state`) is an element separate from the place (`place`, a string) — editor's decision (Medcore SAS),
 25 November 2026, an element common to pilots and cabin crew. AMC1 MED.C.030(b)(1): &quot;The
 State where the aero-medical assessment of the Cabin Crew Attestation (CCA) applicant/holder was
 conducted (I)&quot;.
 
-🔑 **Confirmed by editor's decision (Medcore SAS), 26 November 2026**: `state` is the State in which the certificate was
+**Confirmed by editor's decision (Medcore SAS), 26 November 2026**: `state` is the State in which the certificate was
 made, the State of the assessment, for pilots as for cabin crew.
 
 ⚠️ **Still open: item (I) of the pilot certificate does not say the same thing.** ARA.MED.130(a)(1)
@@ -1156,7 +1156,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <tr fhir="generated-heirarchy" id="o-awcca" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck03534.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline_slicer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline_slice.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_slicer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_item.png" alt="" style="background-color: white; background-color: inherit" title="Slice Item" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / Slices for section / :limitations / Slices for extension / </span><a href="StructureDefinition-aeromedical-document-definitions.html#Composition.section:limitations.extension:limitation" title="Slice limitation: A limitation borne by the document. The code comes from the official list of the regulation
 applicable to the class — three lists, see `LimitationAnyVS`.
 
-🔑 **Set in ONE place only**: the &quot;limitations&quot; section of the document. The previous
+**Set in ONE place only**: the &quot;limitations&quot; section of the document. The previous
 version set it on `Composition` AND on `ClinicalImpression`, that is, two sources of
 truth for the same fact.
 
@@ -1176,7 +1176,7 @@ ARA.MED.160(b)(2), and &quot;details of the limitations will not be recorded in 
 <div></div></td></tr>
 <tr fhir="generated-heirarchy" id="o-awccb" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck03534.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline_slicer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline_slice.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_slicer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_item.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Slice Item" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / Slices for section / :limitations / Slices for extension / </span><a href="StructureDefinition-aeromedical-document-definitions.html#Composition.section:limitations.extension:limitationPresence" title="Slice limitationPresence: Presence of a limitation, as a boolean, **without the limitation itself**.
 
-🔑 It is the only limitation element that the EAMR notification carries, and it is a
+It is the only limitation element that the EAMR notification carries, and it is a
 requirement, not a design choice: ARA.MED.160(b)(2) transmits only the &quot;status of
 limitations&quot;, and EDPS notification 2016-0271 specifies &quot;details of the limitations
 will not be recorded in the EAMR&quot;.">:limitationPresence</a><a name="o-Composition.section:limitations.extension:limitationPresence"> </a></td>
@@ -1192,7 +1192,7 @@ will not be recorded in the EAMR&quot;.">:limitationPresence</a><a name="o-Compo
 <div></div></td></tr>
 <tr fhir="generated-heirarchy" id="o-awccc" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck03524.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline_slicer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline_slice.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end_slicer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_item.png" alt="" style="background-color: white; background-color: inherit" title="Slice Item" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / Slices for section / :limitations / Slices for extension / </span><a href="StructureDefinition-aeromedical-document-definitions.html#Composition.section:limitations.extension:adverseDecisionPresence" title="Slice adverseDecisionPresence: Existence of a denial, a suspension or a revocation, **without the reason**.
 
-🔑 Same reason: ARA.MED.160(b)(2) transmits the &quot;status of that certificate (new,
+Same reason: ARA.MED.160(b)(2) transmits the &quot;status of that certificate (new,
 released, suspended or revoked)&quot;, and the EDPS notification specifies &quot;reasons for which a
 medical certificate has been denied, suspended or revoked will not be recorded in the
 EAMR&quot;.
@@ -1489,7 +1489,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <div></div></td>
 <td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div></div></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="6" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="http://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr></table><script type="text/javascript">  // 5e5b3fbe-79a5-4762-bc07-17857063c5e3
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="6" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="http://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr></table><script type="text/javascript">  // 59acbb0a-7dee-466d-adac-9c309c14282d
 if (typeof htColToggle === 'undefined') {
   window.htColApply = function(k, show) {
     document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
@@ -1540,9 +1540,9 @@ document.querySelectorAll('#ctaeromedical-documentMo input[data-col-toggle]').fo
 
 
           IG © 2026+ Medcore SAS.  
-          Package org.aeromedical-fhir.easa#0.2.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package org.aeromedical-fhir.easa#0.3.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-01 22:03:00 +0000">
+  <span title="2026-12-01 22:33:00 +0000">
     2026-12-01
   </span>
 

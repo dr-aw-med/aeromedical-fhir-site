@@ -1,4 +1,4 @@
-# NEGATIVE — question neither coded nor marked as not coded (must fail) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# NEGATIVE — question neither coded nor marked as not coded (must fail) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## Questionnaire: 
 
@@ -28,9 +28,9 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:2.25.337946871179614059502958299119580988825.35.6"
   }],
-  "version" : "0.2.0",
+  "version" : "0.3.0",
   "status" : "draft",
-  "date" : "2026-12-01T22:03:34+00:00",
+  "date" : "2026-12-01T22:33:49+00:00",
   "publisher" : "Medcore SAS",
   "item" : [{
     "linkId" : "202",

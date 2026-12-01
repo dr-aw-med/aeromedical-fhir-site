@@ -1,4 +1,4 @@
-# Adverse Decision Presence - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# Adverse Decision Presence - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## Extension: Adverse Decision Presence 
 
@@ -34,13 +34,13 @@ Other representations of profile: [CSV](../StructureDefinition-adverse-decision-
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:2.25.337946871179614059502958299119580988825.42.1"
   }],
-  "version" : "0.2.0",
+  "version" : "0.3.0",
   "name" : "AdverseDecisionPresence",
   "title" : "Adverse Decision Presence",
   "status" : "draft",
-  "date" : "2026-12-01T22:03:34+00:00",
+  "date" : "2026-12-01T22:33:49+00:00",
   "publisher" : "Medcore SAS",
-  "description" : "Existence of a denial, a suspension or a revocation, **without the reason**.\n\n🔑 Same reason: ARA.MED.160(b)(2) transmits the \"status of that certificate (new,\nreleased, suspended or revoked)\", and the EDPS notification specifies \"reasons for which a\nmedical certificate has been denied, suspended or revoked will not be recorded in the\nEAMR\".\n\n⚠️ The regulation names \"suspended or revoked\"; the EDPS notification adds \"denied\".\nThe difference is real and not resolved here: the extension carries all three, and the\naudit document reports it.",
+  "description" : "Existence of a denial, a suspension or a revocation, **without the reason**.\n\nSame reason: ARA.MED.160(b)(2) transmits the \"status of that certificate (new,\nreleased, suspended or revoked)\", and the EDPS notification specifies \"reasons for which a\nmedical certificate has been denied, suspended or revoked will not be recorded in the\nEAMR\".\n\n⚠️ The regulation names \"suspended or revoked\"; the EDPS notification adds \"denied\".\nThe difference is real and not resolved here: the extension carries all three, and the\naudit document reports it.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "rim",
@@ -61,7 +61,7 @@ Other representations of profile: [CSV](../StructureDefinition-adverse-decision-
       "id" : "Extension",
       "path" : "Extension",
       "short" : "Adverse Decision Presence",
-      "definition" : "Existence of a denial, a suspension or a revocation, **without the reason**.\n\n🔑 Same reason: ARA.MED.160(b)(2) transmits the \"status of that certificate (new,\nreleased, suspended or revoked)\", and the EDPS notification specifies \"reasons for which a\nmedical certificate has been denied, suspended or revoked will not be recorded in the\nEAMR\".\n\n⚠️ The regulation names \"suspended or revoked\"; the EDPS notification adds \"denied\".\nThe difference is real and not resolved here: the extension carries all three, and the\naudit document reports it."
+      "definition" : "Existence of a denial, a suspension or a revocation, **without the reason**.\n\nSame reason: ARA.MED.160(b)(2) transmits the \"status of that certificate (new,\nreleased, suspended or revoked)\", and the EDPS notification specifies \"reasons for which a\nmedical certificate has been denied, suspended or revoked will not be recorded in the\nEAMR\".\n\n⚠️ The regulation names \"suspended or revoked\"; the EDPS notification adds \"denied\".\nThe difference is real and not resolved here: the extension carries all three, and the\naudit document reports it."
     },
     {
       "id" : "Extension.extension",

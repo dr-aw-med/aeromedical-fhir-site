@@ -1,4 +1,4 @@
-# Aeromedical Observation - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# Aeromedical Observation - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## Resource Profile: Aeromedical Observation 
 
@@ -30,13 +30,13 @@ Other representations of profile: [CSV](../StructureDefinition-aeromedical-obser
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:2.25.337946871179614059502958299119580988825.42.11"
   }],
-  "version" : "0.2.0",
+  "version" : "0.3.0",
   "name" : "AeromedicalObservation",
   "title" : "Aeromedical Observation",
   "status" : "draft",
-  "date" : "2026-12-01T22:03:34+00:00",
+  "date" : "2026-12-01T22:33:49+00:00",
   "publisher" : "Medcore SAS",
-  "description" : "The result of an item of the aero-medical examination form.\n\n🔑 Derives from no IPS observation profile, and this is deliberate: the observation\nprofiles of IPS 2.0.1 are **specific** — `Observation-results-laboratory-pathology`,\n`Observation-results-radiology`, pregnancy, tobacco, alcohol. None covers a visual\nacuity, an audiometric threshold or an examination category. The base profile\n`Observation` is the right parent, and the observations that DO FALL under an IPS category\n(a laboratory test, for example) can derive from it in a later lot.",
+  "description" : "The result of an item of the aero-medical examination form.\n\nDerives from no IPS observation profile, and this is deliberate: the observation\nprofiles of IPS 2.0.1 are **specific** — `Observation-results-laboratory-pathology`,\n`Observation-results-radiology`, pregnancy, tobacco, alcohol. None covers a visual\nacuity, an audiometric threshold or an examination category. The base profile\n`Observation` is the right parent, and the observations that DO FALL under an IPS category\n(a laboratory test, for example) can derive from it in a later lot.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "workflow",

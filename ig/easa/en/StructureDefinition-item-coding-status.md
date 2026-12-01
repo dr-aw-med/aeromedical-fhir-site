@@ -1,4 +1,4 @@
-# Questionnaire Item Coding Status - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# Questionnaire Item Coding Status - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## Extension: Questionnaire Item Coding Status 
 
@@ -33,11 +33,11 @@ Other representations of profile: [CSV](../StructureDefinition-item-coding-statu
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:2.25.337946871179614059502958299119580988825.42.20"
   }],
-  "version" : "0.2.0",
+  "version" : "0.3.0",
   "name" : "ItemCodingStatus",
   "title" : "Questionnaire Item Coding Status",
   "status" : "draft",
-  "date" : "2026-12-01T22:03:34+00:00",
+  "date" : "2026-12-01T22:33:49+00:00",
   "publisher" : "Medcore SAS",
   "description" : "Declares that a question has no verified official code: `uncoded`.\n\nTo be set on every question that has no `item.code`. The `EasaFormQuestionnaire` profile requires\none or the other — neither both nor none — on each question that is neither a group nor a\ndisplay.",
   "fhirVersion" : "4.0.1",

@@ -1,4 +1,4 @@
-# Aeromedical Document Type - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# Aeromedical Document Type - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## Extension: Aeromedical Document Type 
 
@@ -34,13 +34,13 @@ Other representations of profile: [CSV](../StructureDefinition-aeromedical-docum
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:2.25.337946871179614059502958299119580988825.42.5"
   }],
-  "version" : "0.2.0",
+  "version" : "0.3.0",
   "name" : "AeromedicalDocumentType",
   "title" : "Aeromedical Document Type",
   "status" : "draft",
-  "date" : "2026-12-01T22:03:34+00:00",
+  "date" : "2026-12-01T22:33:49+00:00",
   "publisher" : "Medcore SAS",
-  "description" : "Nature of the document: medical certificate, or cabin crew medical report (MED.C.030).\n\n🔑 **Determined by the class, not chosen.** Classes 1, 2, 3 and LAPL → certificate;\ncabin crew → report. An invariant of the profile checks it.",
+  "description" : "Nature of the document: medical certificate, or cabin crew medical report (MED.C.030).\n\n**Determined by the class, not chosen.** Classes 1, 2, 3 and LAPL → certificate;\ncabin crew → report. An invariant of the profile checks it.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "rim",
@@ -61,7 +61,7 @@ Other representations of profile: [CSV](../StructureDefinition-aeromedical-docum
       "id" : "Extension",
       "path" : "Extension",
       "short" : "Aeromedical Document Type",
-      "definition" : "Nature of the document: medical certificate, or cabin crew medical report (MED.C.030).\n\n🔑 **Determined by the class, not chosen.** Classes 1, 2, 3 and LAPL → certificate;\ncabin crew → report. An invariant of the profile checks it."
+      "definition" : "Nature of the document: medical certificate, or cabin crew medical report (MED.C.030).\n\n**Determined by the class, not chosen.** Classes 1, 2, 3 and LAPL → certificate;\ncabin crew → report. An invariant of the profile checks it."
     },
     {
       "id" : "Extension.extension",

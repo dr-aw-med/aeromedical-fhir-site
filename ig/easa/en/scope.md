@@ -1,4 +1,4 @@
-# Scope and regulatory basis - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# Scope and regulatory basis - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## Scope and regulatory basis
 
@@ -20,7 +20,7 @@ Each class covered has its explicit regulatory basis, re-read in the text. The f
 
 #### What the regulations do not share
 
-🔴 **The validity periods.**
+**The validity periods.**
 
 | | | |
 | :--- | :--- | :--- |
@@ -36,9 +36,9 @@ Class 1, word for word — `MED.A.045(a)(1)` and `(a)(2)`, **Easy Access Rules f
 
 ⚠️ **The cabin crew figure is a CEILING, not a periodicity.** The European text sets a maximum; a national authority may require less, and several do. Software that rendered "60 months" as a due date would invent a date that the authority does not issue.
 
-🔴 **The lists of limitations.** Three official lists, distinct, and the shared codes do not have the same label depending on the regulation. See [Terminology](terminology.md).
+**The lists of limitations.** Three official lists, distinct, and the shared codes do not have the same label depending on the regulation. See [Terminology](terminology.md).
 
-🔴 **The recipient of a referral.** See [Three levels](levels.md).
+**The recipient of a referral.** See [Three levels](levels.md).
 
 #### One document, and two axes that are not one
 

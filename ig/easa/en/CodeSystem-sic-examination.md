@@ -1,4 +1,4 @@
-# SIC Examination (local, closed list) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# SIC Examination (local, closed list) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## CodeSystem: SIC Examination (local, closed list) 
 
@@ -23,12 +23,12 @@ This Code system is referenced in the definition of the following value sets:
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:2.25.337946871179614059502958299119580988825.16.17"
   }],
-  "version" : "0.2.0",
+  "version" : "0.3.0",
   "name" : "SicExaminationCS",
   "title" : "SIC Examination (local, closed list)",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-01T22:03:34+00:00",
+  "date" : "2026-12-01T22:33:49+00:00",
   "publisher" : "Medcore SAS",
   "description" : "Examinations or tests of a SIC instruction that are absent from the examination form.\n\n⚠️ LABEL — **LIST TO BE COMPLETED** by the editor (editor's decision (Medcore SAS), 13 November 2026). No\nconcept until that is done.",
   "caseSensitive" : true,

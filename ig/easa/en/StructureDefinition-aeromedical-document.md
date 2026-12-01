@@ -1,4 +1,4 @@
-# Aeromedical Document - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# Aeromedical Document - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## Resource Profile: Aeromedical Document 
 
@@ -29,13 +29,13 @@ Other representations of profile: [CSV](../StructureDefinition-aeromedical-docum
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:2.25.337946871179614059502958299119580988825.42.6"
   }],
-  "version" : "0.2.0",
+  "version" : "0.3.0",
   "name" : "AeromedicalDocument",
   "title" : "Aeromedical Document",
   "status" : "draft",
-  "date" : "2026-12-01T22:03:34+00:00",
+  "date" : "2026-12-01T22:33:49+00:00",
   "publisher" : "Medcore SAS",
-  "description" : "**A single fitness document profile**, whatever the class and whatever the\ndisclosure level. What varies is carried by three mandatory extensions: the\nclass, the document type, and the level.\n\n🔑 **Does NOT derive from `Composition-uv-ips`, and this must be said.** The IPS profile imposes the\nsections of a patient summary — allergies, medications, problems — none of which makes\nsense on a fitness document, and it requires some of them. Deriving from it would force a\nfitness document to carry empty clinical sections in order to be valid. `Patient`,\n`Practitioner` and `Organization`, for their part, do derive from it: their IPS constraints are\nexactly those the authority needs.\n\n⚠️ **`status` is NOT fixed to `#final`.** The previous version imposed it, making\na corrected document (`amended`) or one issued in error\n(`entered-in-error`) inexpressible — although both states exist in the life of a certificate.",
+  "description" : "**A single fitness document profile**, whatever the class and whatever the\ndisclosure level. What varies is carried by three mandatory extensions: the\nclass, the document type, and the level.\n\n**Does NOT derive from `Composition-uv-ips`, and this must be said.** The IPS profile imposes the\nsections of a patient summary — allergies, medications, problems — none of which makes\nsense on a fitness document, and it requires some of them. Deriving from it would force a\nfitness document to carry empty clinical sections in order to be valid. `Patient`,\n`Practitioner` and `Organization`, for their part, do derive from it: their IPS constraints are\nexactly those the authority needs.\n\n⚠️ **`status` is NOT fixed to `#final`.** The previous version imposed it, making\na corrected document (`amended`) or one issued in error\n(`entered-in-error`) inexpressible — although both states exist in the life of a certificate.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "workflow",

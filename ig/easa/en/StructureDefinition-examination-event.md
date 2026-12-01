@@ -1,4 +1,4 @@
-# Examination Event - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# Examination Event - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## Extension: Examination Event 
 
@@ -34,13 +34,13 @@ Other representations of profile: [CSV](../StructureDefinition-examination-event
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:2.25.337946871179614059502958299119580988825.42.17"
   }],
-  "version" : "0.2.0",
+  "version" : "0.3.0",
   "name" : "ExaminationEvent",
   "title" : "Examination Event",
   "status" : "draft",
-  "date" : "2026-12-01T22:03:34+00:00",
+  "date" : "2026-12-01T22:33:49+00:00",
   "publisher" : "Medcore SAS",
-  "description" : "Place of the examination — required by ARA.MED.160(b)(2) for the EAMR notification, and by ARA.MED.130(a)(10) on the certificate.\n\n🔑 **The State of the assessment** (`state`) is an element separate from the place (`place`, a string) — editor's decision (Medcore SAS),\n25 November 2026, an element common to pilots and cabin crew. AMC1 MED.C.030(b)(1): \"The\nState where the aero-medical assessment of the Cabin Crew Attestation (CCA) applicant/holder was\nconducted (I)\".\n\n🔑 **Confirmed by editor's decision (Medcore SAS), 26 November 2026**: `state` is the State in which the certificate was\nmade, the State of the assessment, for pilots as for cabin crew.\n\n⚠️ **Still open: item (I) of the pilot certificate does not say the same thing.** ARA.MED.130(a)(1)\nwrites \"State where the pilot licence has been issued or applied for (I)\", the State of the licence, not\nthat of the assessment. This element therefore does NOT carry item (I) of the pilot certificate: putting it there\nwould assert what the text does not say. If the State of the licence must appear, it needs its own\nelement, to be decided by the editor (Medcore SAS).",
+  "description" : "Place of the examination — required by ARA.MED.160(b)(2) for the EAMR notification, and by ARA.MED.130(a)(10) on the certificate.\n\n**The State of the assessment** (`state`) is an element separate from the place (`place`, a string) — editor's decision (Medcore SAS),\n25 November 2026, an element common to pilots and cabin crew. AMC1 MED.C.030(b)(1): \"The\nState where the aero-medical assessment of the Cabin Crew Attestation (CCA) applicant/holder was\nconducted (I)\".\n\n**Confirmed by editor's decision (Medcore SAS), 26 November 2026**: `state` is the State in which the certificate was\nmade, the State of the assessment, for pilots as for cabin crew.\n\n⚠️ **Still open: item (I) of the pilot certificate does not say the same thing.** ARA.MED.130(a)(1)\nwrites \"State where the pilot licence has been issued or applied for (I)\", the State of the licence, not\nthat of the assessment. This element therefore does NOT carry item (I) of the pilot certificate: putting it there\nwould assert what the text does not say. If the State of the licence must appear, it needs its own\nelement, to be decided by the editor (Medcore SAS).",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "rim",
@@ -61,7 +61,7 @@ Other representations of profile: [CSV](../StructureDefinition-examination-event
       "id" : "Extension",
       "path" : "Extension",
       "short" : "Examination Event",
-      "definition" : "Place of the examination — required by ARA.MED.160(b)(2) for the EAMR notification, and by ARA.MED.130(a)(10) on the certificate.\n\n🔑 **The State of the assessment** (`state`) is an element separate from the place (`place`, a string) — editor's decision (Medcore SAS),\n25 November 2026, an element common to pilots and cabin crew. AMC1 MED.C.030(b)(1): \"The\nState where the aero-medical assessment of the Cabin Crew Attestation (CCA) applicant/holder was\nconducted (I)\".\n\n🔑 **Confirmed by editor's decision (Medcore SAS), 26 November 2026**: `state` is the State in which the certificate was\nmade, the State of the assessment, for pilots as for cabin crew.\n\n⚠️ **Still open: item (I) of the pilot certificate does not say the same thing.** ARA.MED.130(a)(1)\nwrites \"State where the pilot licence has been issued or applied for (I)\", the State of the licence, not\nthat of the assessment. This element therefore does NOT carry item (I) of the pilot certificate: putting it there\nwould assert what the text does not say. If the State of the licence must appear, it needs its own\nelement, to be decided by the editor (Medcore SAS)."
+      "definition" : "Place of the examination — required by ARA.MED.160(b)(2) for the EAMR notification, and by ARA.MED.130(a)(10) on the certificate.\n\n**The State of the assessment** (`state`) is an element separate from the place (`place`, a string) — editor's decision (Medcore SAS),\n25 November 2026, an element common to pilots and cabin crew. AMC1 MED.C.030(b)(1): \"The\nState where the aero-medical assessment of the Cabin Crew Attestation (CCA) applicant/holder was\nconducted (I)\".\n\n**Confirmed by editor's decision (Medcore SAS), 26 November 2026**: `state` is the State in which the certificate was\nmade, the State of the assessment, for pilots as for cabin crew.\n\n⚠️ **Still open: item (I) of the pilot certificate does not say the same thing.** ARA.MED.130(a)(1)\nwrites \"State where the pilot licence has been issued or applied for (I)\", the State of the licence, not\nthat of the assessment. This element therefore does NOT carry item (I) of the pilot certificate: putting it there\nwould assert what the text does not say. If the State of the licence must appear, it needs its own\nelement, to be decided by the editor (Medcore SAS)."
     },
     {
       "id" : "Extension.extension:place",

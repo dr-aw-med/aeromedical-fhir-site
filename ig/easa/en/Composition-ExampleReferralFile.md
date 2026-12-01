@@ -1,4 +1,4 @@
-# Example — referral file ("referral-file" level) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# Example — referral file ("referral-file" level) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## Example Composition: Example — referral file ("referral-file" level)
 

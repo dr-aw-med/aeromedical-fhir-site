@@ -1,4 +1,4 @@
-# Electronic personnel licence (XVa-XVd) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# Electronic personnel licence (XVa-XVd) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## Electronic personnel licence (XVa-XVd)
 
@@ -20,7 +20,7 @@ The paragraph concerns **pilot** and **controller** (including student) licences
 
 Cabin crew are not concerned: **inferred**, not read. The NPA contains no occurrence of "cabin crew"; the inference rests on the fact that cabin crew hold an **attestation** and not a licence ("This Part establishes the requirements for the issue of cabin crew attestations", **Easy Access Rules for Aircrew**, Regulation (EU) No 1178/2011, Nov 2025, Annex V (Part-CC), [https://www.easa.europa.eu/en/downloads/115485/en](https://www.easa.europa.eu/en/downloads/115485/en)).
 
-🔑 Three medical data items, then, according to the NPA's quotation of Annex 1: the **class**, the **expiry date**, and **the limitations that the authority deems relevant**. No diagnosis, no examination result. In this guide, these are the elements of the `certificate` level: `AeromedicalClass`, `AeromedicalValidity`, the `limitations` section.
+Three medical data items, then, according to the NPA's quotation of Annex 1: the **class**, the **expiry date**, and **the limitations that the authority deems relevant**. No diagnosis, no examination result. In this guide, these are the elements of the `certificate` level: `AeromedicalClass`, `AeromedicalValidity`, the `limitations` section.
 
 ⚠️ This is a **proposal**: the NPA is not an adopted text.
 
@@ -34,7 +34,7 @@ The items are on **page 6 of the PDF**, the continuation of Appendix 4 ("APPENDI
 
 | | | |
 | :--- | :--- | :--- |
-| XVa | "Class (1, 2 or 3);" | `AeromedicalClass`for classes 1, 2 and 3. 🔴**The LAPL and cabin crew have no XVa value**: the item provides for only three, and no code is forced here |
+| XVa | "Class (1, 2 or 3);" | `AeromedicalClass`for classes 1, 2 and 3.**The LAPL and cabin crew have no XVa value**: the item provides for only three, and no code is forced here |
 | XVb | "Expiry date (dd-mm-yyyy);" | `AeromedicalValidity`(end date) |
 | XVc | "Special medical limitations², if any;" — note 2: "Such as those specified in 1.2.4.10 c)." | the`limitations`section. 1.2.4.10 c) of Annex 1**is not in the extract**and was not read |
 | XVd | "Other information associated with the medical assessment as determined by the Medical Authority;" | **none**: the content is left to the authority, and this guide maps no element to it |

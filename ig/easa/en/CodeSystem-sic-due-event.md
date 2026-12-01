@@ -1,4 +1,4 @@
-# SIC Due Event (code system) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# SIC Due Event (code system) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## CodeSystem: SIC Due Event (code system) 
 
@@ -23,12 +23,12 @@ This Code system is referenced in the definition of the following value sets:
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:2.25.337946871179614059502958299119580988825.16.16"
   }],
-  "version" : "0.2.0",
+  "version" : "0.3.0",
   "name" : "SicDueEventCS",
   "title" : "SIC Due Event (code system)",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-01T22:03:34+00:00",
+  "date" : "2026-12-01T22:33:49+00:00",
   "publisher" : "Medcore SAS",
   "description" : "Event-based timing of a SIC instruction. Editor's decision (Medcore SAS), 13 November 2026: a date, an interval, or \"at the next revalidation\" — these three only.",
   "caseSensitive" : true,

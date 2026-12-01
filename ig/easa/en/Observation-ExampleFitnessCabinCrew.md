@@ -1,4 +1,4 @@
-# Example — fitness assessment, cabin crew - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# Example — fitness assessment, cabin crew - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## Example Observation: Example — fitness assessment, cabin crew
 

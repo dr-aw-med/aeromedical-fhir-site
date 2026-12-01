@@ -1,4 +1,4 @@
-# NEGATIVE — cabin crew report whose outcome is "fit-with-limitations" (must fail) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# NEGATIVE — cabin crew report whose outcome is "fit-with-limitations" (must fail) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## Example Composition: NEGATIVE — cabin crew report whose outcome is "fit-with-limitations" (must fail)
 

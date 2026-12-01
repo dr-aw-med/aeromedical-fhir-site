@@ -1,4 +1,4 @@
-# Limitation Codes — Part-MED (pilots) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# Limitation Codes — Part-MED (pilots) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## ValueSet: Limitation Codes — Part-MED (pilots) 
 
@@ -29,11 +29,11 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:2.25.337946871179614059502958299119580988825.48.12"
   }],
-  "version" : "0.2.0",
+  "version" : "0.3.0",
   "name" : "LimitationPartMedVS",
   "title" : "Limitation Codes — Part-MED (pilots)",
   "status" : "draft",
-  "date" : "2026-12-01T22:03:34+00:00",
+  "date" : "2026-12-01T22:33:49+00:00",
   "publisher" : "Medcore SAS",
   "description" : "The 18 codes of AMC2 MED.B.001(a). Classes 1, 2 and LAPL.",
   "compose" : {

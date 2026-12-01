@@ -18,11 +18,11 @@
      fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
      fhir:Identifier.value [ fhir:value "urn:oid:2.25.337946871179614059502958299119580988825.42.14" ]
   ] ;
-  fhir:StructureDefinition.version [ fhir:value "0.2.0"] ;
+  fhir:StructureDefinition.version [ fhir:value "0.3.0"] ;
   fhir:StructureDefinition.name [ fhir:value "AviationAuthority"] ;
   fhir:StructureDefinition.title [ fhir:value "Competent or licensing authority"] ;
   fhir:StructureDefinition.status [ fhir:value "draft"] ;
-  fhir:StructureDefinition.date [ fhir:value "2026-12-01T22:03:34+00:00"^^xsd:dateTime] ;
+  fhir:StructureDefinition.date [ fhir:value "2026-12-01T22:33:49+00:00"^^xsd:dateTime] ;
   fhir:StructureDefinition.publisher [ fhir:value "Medcore SAS"] ;
   fhir:StructureDefinition.description [ fhir:value "Competent authority, or licensing authority.\n\n⚠️ The text distinguishes the two and the guide must not conflate them: the *licensing\nauthority* suspends and revokes (MED.A.046(a)), receives the class 1 and 2 referrals\n(MED.A.050(a)) and feeds the EAMR (ARA.MED.160); the *competent authority* certifies AMEs\nand receives the notifications concerning cabin crew (MED.A.025(a)(3))."] ;
   fhir:StructureDefinition.fhirVersion [ fhir:value "4.0.1"] ;

@@ -1,4 +1,4 @@
-# Aeromedical Document Kind (local codes) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# Aeromedical Document Kind (local codes) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## CodeSystem: Aeromedical Document Kind (local codes) 
 
@@ -23,12 +23,12 @@ This Code system is referenced in the definition of the following value sets:
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:2.25.337946871179614059502958299119580988825.16.2"
   }],
-  "version" : "0.2.0",
+  "version" : "0.3.0",
   "name" : "AeromedicalDocumentKindCS",
   "title" : "Aeromedical Document Kind (local codes)",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-01T22:03:34+00:00",
+  "date" : "2026-12-01T22:33:49+00:00",
   "publisher" : "Medcore SAS",
   "description" : "LOCAL codes for the type of the document resources.\n\n⚠️ **Set pending verification, not by preference.** LOINC `18842-5` \"Discharge summary\"\n(document type) and `51848-0` \"Assessment note\" (examination report) were used without\nverification. Replacing a wrong code with another code cited from memory would be the same\ndefect. This is recorded as an open question.",
   "caseSensitive" : true,

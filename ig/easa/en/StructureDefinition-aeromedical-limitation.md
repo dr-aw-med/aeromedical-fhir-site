@@ -1,4 +1,4 @@
-# Aeromedical Limitation - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# Aeromedical Limitation - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## Extension: Aeromedical Limitation 
 
@@ -34,13 +34,13 @@ Other representations of profile: [CSV](../StructureDefinition-aeromedical-limit
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:2.25.337946871179614059502958299119580988825.42.10"
   }],
-  "version" : "0.2.0",
+  "version" : "0.3.0",
   "name" : "AeromedicalLimitation",
   "title" : "Aeromedical Limitation",
   "status" : "draft",
-  "date" : "2026-12-01T22:03:34+00:00",
+  "date" : "2026-12-01T22:33:49+00:00",
   "publisher" : "Medcore SAS",
-  "description" : "A limitation borne by the document. The code comes from the official list of the regulation\napplicable to the class — three lists, see `LimitationAnyVS`.\n\n🔑 **Set in ONE place only**: the \"limitations\" section of the document. The previous\nversion set it on `Composition` AND on `ClinicalImpression`, that is, two sources of\ntruth for the same fact.\n\n⚠️ At the `eamr-notification` level, this extension IS NOT used: the EAMR receives\nonly the PRESENCE of a limitation, as a boolean — \"status of limitations\",\nARA.MED.160(b)(2), and \"details of the limitations will not be recorded in the EAMR\"\n(EDPS notification 2016-0271, note \\*\\*).",
+  "description" : "A limitation borne by the document. The code comes from the official list of the regulation\napplicable to the class — three lists, see `LimitationAnyVS`.\n\n**Set in ONE place only**: the \"limitations\" section of the document. The previous\nversion set it on `Composition` AND on `ClinicalImpression`, that is, two sources of\ntruth for the same fact.\n\n⚠️ At the `eamr-notification` level, this extension IS NOT used: the EAMR receives\nonly the PRESENCE of a limitation, as a boolean — \"status of limitations\",\nARA.MED.160(b)(2), and \"details of the limitations will not be recorded in the EAMR\"\n(EDPS notification 2016-0271, note \\*\\*).",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "rim",
@@ -61,7 +61,7 @@ Other representations of profile: [CSV](../StructureDefinition-aeromedical-limit
       "id" : "Extension",
       "path" : "Extension",
       "short" : "Aeromedical Limitation",
-      "definition" : "A limitation borne by the document. The code comes from the official list of the regulation\napplicable to the class — three lists, see `LimitationAnyVS`.\n\n🔑 **Set in ONE place only**: the \"limitations\" section of the document. The previous\nversion set it on `Composition` AND on `ClinicalImpression`, that is, two sources of\ntruth for the same fact.\n\n⚠️ At the `eamr-notification` level, this extension IS NOT used: the EAMR receives\nonly the PRESENCE of a limitation, as a boolean — \"status of limitations\",\nARA.MED.160(b)(2), and \"details of the limitations will not be recorded in the EAMR\"\n(EDPS notification 2016-0271, note \\*\\*)."
+      "definition" : "A limitation borne by the document. The code comes from the official list of the regulation\napplicable to the class — three lists, see `LimitationAnyVS`.\n\n**Set in ONE place only**: the \"limitations\" section of the document. The previous\nversion set it on `Composition` AND on `ClinicalImpression`, that is, two sources of\ntruth for the same fact.\n\n⚠️ At the `eamr-notification` level, this extension IS NOT used: the EAMR receives\nonly the PRESENCE of a limitation, as a boolean — \"status of limitations\",\nARA.MED.160(b)(2), and \"details of the limitations will not be recorded in the EAMR\"\n(EDPS notification 2016-0271, note \\*\\*)."
     },
     {
       "id" : "Extension.extension",

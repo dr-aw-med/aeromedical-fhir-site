@@ -1,4 +1,4 @@
-# Three levels, three recipients - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# Three levels, three recipients - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## Three levels, three recipients
 
@@ -18,7 +18,7 @@ A single examination produces different documents depending on **who receives th
 
 > "date of the medical examination […] ; dates of issuing and of expiration of the class 1 medical certificate; place of the examination; **status of limitations**; status of that certificate (new, released, suspended or revoked); unique reference number of the medical assessor of the licensing authority; AME or AeMC issuing that certificate and of its competent authority."
 
-🔑 The text says **"status of limitations"**, not the limitations: the repository learns **that there are some**, not which ones. The model carries this with two booleans, `LimitationPresence` and `AdverseDecisionPresence`, and the invariant `eamr-no-medical-data` rejects, at this level, any examination result and any limitation code. The invariant `eamr-class-1-only` rejects a notification that carries a class other than class 1.
+The text says **"status of limitations"**, not the limitations: the repository learns **that there are some**, not which ones. The model carries this with two booleans, `LimitationPresence` and `AdverseDecisionPresence`, and the invariant `eamr-no-medical-data` rejects, at this level, any examination result and any limitation code. The invariant `eamr-class-1-only` rejects a notification that carries a class other than class 1.
 
 #### Level 2 — the certificate, or the cabin crew report
 

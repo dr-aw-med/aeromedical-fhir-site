@@ -1,4 +1,4 @@
-# Examination Form Item - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# Examination Form Item - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## Extension: Examination Form Item 
 
@@ -34,13 +34,13 @@ Other representations of profile: [CSV](../StructureDefinition-form-item.csv), [
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:2.25.337946871179614059502958299119580988825.42.19"
   }],
-  "version" : "0.2.0",
+  "version" : "0.3.0",
   "name" : "FormItem",
   "title" : "Examination Form Item",
   "status" : "draft",
-  "date" : "2026-12-01T22:03:34+00:00",
+  "date" : "2026-12-01T22:33:49+00:00",
   "publisher" : "Medcore SAS",
-  "description" : "The item number of the EASA aero-medical examination form — for example `206` for\nblood pressure.\n\n🔑 **The numbering comes from the FORM, not from the Part-MED text.** The pilot examination\nform is in `AMC1 ARA.MED.135(b);(c)` (Part-ARA, Annex VI), that of the controller in\n`AMC1 ATCO.AR.F.020`. Compared item by item (see the `mapping` page): **same numbering**\n201-244, 247-250 and 313 in both, and in the LAPL form. Three differences: `236a`\n(OSA screening) exists on the pilot side only, classes 1-3; the label of 225 varies\n(\"Mental health\" / \"Psychiatric\"); and 245-246 exist nowhere.\n\n⚠️ The previous version based the \"common form\" on box (2) \"Class 1 / Class 2 /\nClass 3\": that is a box of the APPLICATION form (`AMC1 ATCO.AR.F.020`;\nthe ophthalmology and otorhinolaryngology forms have one too), absent from the examination form. And it\npresented these numbers as \"Part-MED examination items\", which is wrong.",
+  "description" : "The item number of the EASA aero-medical examination form — for example `206` for\nblood pressure.\n\n**The numbering comes from the FORM, not from the Part-MED text.** The pilot examination\nform is in `AMC1 ARA.MED.135(b);(c)` (Part-ARA, Annex VI), that of the controller in\n`AMC1 ATCO.AR.F.020`. Compared item by item (see the `mapping` page): **same numbering**\n201-244, 247-250 and 313 in both, and in the LAPL form. Three differences: `236a`\n(OSA screening) exists on the pilot side only, classes 1-3; the label of 225 varies\n(\"Mental health\" / \"Psychiatric\"); and 245-246 exist nowhere.\n\n⚠️ The previous version based the \"common form\" on box (2) \"Class 1 / Class 2 /\nClass 3\": that is a box of the APPLICATION form (`AMC1 ATCO.AR.F.020`;\nthe ophthalmology and otorhinolaryngology forms have one too), absent from the examination form. And it\npresented these numbers as \"Part-MED examination items\", which is wrong.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "rim",
@@ -65,7 +65,7 @@ Other representations of profile: [CSV](../StructureDefinition-form-item.csv), [
       "id" : "Extension",
       "path" : "Extension",
       "short" : "Examination Form Item",
-      "definition" : "The item number of the EASA aero-medical examination form — for example `206` for\nblood pressure.\n\n🔑 **The numbering comes from the FORM, not from the Part-MED text.** The pilot examination\nform is in `AMC1 ARA.MED.135(b);(c)` (Part-ARA, Annex VI), that of the controller in\n`AMC1 ATCO.AR.F.020`. Compared item by item (see the `mapping` page): **same numbering**\n201-244, 247-250 and 313 in both, and in the LAPL form. Three differences: `236a`\n(OSA screening) exists on the pilot side only, classes 1-3; the label of 225 varies\n(\"Mental health\" / \"Psychiatric\"); and 245-246 exist nowhere.\n\n⚠️ The previous version based the \"common form\" on box (2) \"Class 1 / Class 2 /\nClass 3\": that is a box of the APPLICATION form (`AMC1 ATCO.AR.F.020`;\nthe ophthalmology and otorhinolaryngology forms have one too), absent from the examination form. And it\npresented these numbers as \"Part-MED examination items\", which is wrong."
+      "definition" : "The item number of the EASA aero-medical examination form — for example `206` for\nblood pressure.\n\n**The numbering comes from the FORM, not from the Part-MED text.** The pilot examination\nform is in `AMC1 ARA.MED.135(b);(c)` (Part-ARA, Annex VI), that of the controller in\n`AMC1 ATCO.AR.F.020`. Compared item by item (see the `mapping` page): **same numbering**\n201-244, 247-250 and 313 in both, and in the LAPL form. Three differences: `236a`\n(OSA screening) exists on the pilot side only, classes 1-3; the label of 225 varies\n(\"Mental health\" / \"Psychiatric\"); and 245-246 exist nowhere.\n\n⚠️ The previous version based the \"common form\" on box (2) \"Class 1 / Class 2 /\nClass 3\": that is a box of the APPLICATION form (`AMC1 ATCO.AR.F.020`;\nthe ophthalmology and otorhinolaryngology forms have one too), absent from the examination form. And it\npresented these numbers as \"Part-MED examination items\", which is wrong."
     },
     {
       "id" : "Extension.extension",

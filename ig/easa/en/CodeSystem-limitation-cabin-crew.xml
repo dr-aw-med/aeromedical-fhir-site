@@ -11,12 +11,12 @@
     <system value="urn:ietf:rfc:3986"/>
     <value value="urn:oid:2.25.337946871179614059502958299119580988825.16.12"/>
   </identifier>
-  <version value="0.2.0"/>
+  <version value="0.3.0"/>
   <name value="LimitationCabinCrewCS"/>
   <title value="Limitation Codes (cabin crew medical report)"/>
   <status value="draft"/>
   <experimental value="false"/>
-  <date value="2026-12-01T22:03:34+00:00"/>
+  <date value="2026-12-01T22:33:49+00:00"/>
   <publisher value="Medcore SAS"/>
   <description value="Limitation codes for the cabin crew medical report.&#xA;Source: AMC1 MED.C.035. `MCL` and `OOL` are specific to it; `CVL` too."/>
   <caseSensitive value="true"/>

@@ -1,4 +1,4 @@
-# Aeromedical Examiner (AME) or medical assessor - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# Aeromedical Examiner (AME) or medical assessor - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## Resource Profile: Aeromedical Examiner (AME) or medical assessor 
 
@@ -30,13 +30,13 @@ Other representations of profile: [CSV](../StructureDefinition-aeromedical-exami
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:2.25.337946871179614059502958299119580988825.42.9"
   }],
-  "version" : "0.2.0",
+  "version" : "0.3.0",
   "name" : "AeromedicalExaminer",
   "title" : "Aeromedical Examiner (AME) or medical assessor",
   "status" : "draft",
-  "date" : "2026-12-01T22:03:34+00:00",
+  "date" : "2026-12-01T22:33:49+00:00",
   "publisher" : "Medcore SAS",
-  "description" : "Physician who conducts the assessment or who issues the document: AME (MED.D.011), physician of an AeMC,\nauthorised general medical practitioner (GMP, MED.D.035), occupational health medical practitioner (OHMP, MED.D.040), or\n**medical assessor of the licensing authority** — the term of the text, used 67 times in\nPart-MED.\n\n🔑 **No extension for the authorisation.** `Practitioner.qualification` already carries everything\nneeded: `code` (what is authorised), `identifier` (the number of the AME\ncertificate), `period` (its validity — 3 years at most, MED.D.030) and `issuer` (the competent\nauthority). The previous version duplicated it as an extension, hence a second source\nof truth.",
+  "description" : "Physician who conducts the assessment or who issues the document: AME (MED.D.011), physician of an AeMC,\nauthorised general medical practitioner (GMP, MED.D.035), occupational health medical practitioner (OHMP, MED.D.040), or\n**medical assessor of the licensing authority** — the term of the text, used 67 times in\nPart-MED.\n\n**No extension for the authorisation.** `Practitioner.qualification` already carries everything\nneeded: `code` (what is authorised), `identifier` (the number of the AME\ncertificate), `period` (its validity — 3 years at most, MED.D.030) and `issuer` (the competent\nauthority). The previous version duplicated it as an extension, hence a second source\nof truth.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "v2",

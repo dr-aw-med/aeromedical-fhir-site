@@ -1,4 +1,4 @@
-# NEGATIVE — Bundle: certificate carrying exam-results (must fail) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# NEGATIVE — Bundle: certificate carrying exam-results (must fail) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## Example Bundle: NEGATIVE — Bundle: certificate carrying exam-results (must fail)
 

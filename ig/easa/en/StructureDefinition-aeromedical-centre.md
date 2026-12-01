@@ -1,4 +1,4 @@
-# Aeromedical Centre (AeMC) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# Aeromedical Centre (AeMC) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## Resource Profile: Aeromedical Centre (AeMC) 
 
@@ -29,11 +29,11 @@ Other representations of profile: [CSV](../StructureDefinition-aeromedical-centr
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:2.25.337946871179614059502958299119580988825.42.2"
   }],
-  "version" : "0.2.0",
+  "version" : "0.3.0",
   "name" : "AeromedicalCentre",
   "title" : "Aeromedical Centre (AeMC)",
   "status" : "draft",
-  "date" : "2026-12-01T22:03:34+00:00",
+  "date" : "2026-12-01T22:33:49+00:00",
   "publisher" : "Medcore SAS",
   "description" : "Aero-medical centre.\n\n⚠️ **Its regulatory basis is not in Part-MED.** The previous version cited\n`MED.D.005`, which is the *application for an AME certificate*. Verified by enumeration:\nSubpart D of Part-MED has no AeMC section. The approval of AeMCs falls under\n**Part-ORA (Annex VII)** on the aircrew side, and under **ATCO.AR.F.015** on the air\ntraffic control side.\n🩺 Part-ORA has not yet been acquired: no article reference is therefore cited here.",
   "fhirVersion" : "4.0.1",

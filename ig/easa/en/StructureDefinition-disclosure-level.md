@@ -1,4 +1,4 @@
-# Disclosure Level - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# Disclosure Level - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## Extension: Disclosure Level 
 
@@ -34,11 +34,11 @@ Other representations of profile: [CSV](../StructureDefinition-disclosure-level.
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:2.25.337946871179614059502958299119580988825.42.15"
   }],
-  "version" : "0.2.0",
+  "version" : "0.3.0",
   "name" : "DisclosureLevel",
   "title" : "Disclosure Level",
   "status" : "draft",
-  "date" : "2026-12-01T22:03:34+00:00",
+  "date" : "2026-12-01T22:33:49+00:00",
   "publisher" : "Medcore SAS",
   "description" : "Disclosure level, and therefore recipient. Three levels: EAMR notification (class 1\nonly, no medical data), certificate or report (licensing authority; competent authority for the cabin crew report),\nreferral file (designated medical assessor).",
   "fhirVersion" : "4.0.1",

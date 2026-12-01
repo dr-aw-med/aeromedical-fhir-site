@@ -1,4 +1,4 @@
-# Terminology - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# Terminology - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## Terminology
 
@@ -6,7 +6,7 @@
 
 > The tables on this page are **generated** from the resources produced by SUSHI (`scripts/generer_pages.py`), at lot 2.
 
-🔑 **No LOINC, SNOMED CT or ICD code is used at this lot**, and this is deliberate: a code from an external terminology is cited as **read** in that terminology, with its version, never from memory. The codes below are **local** to this guide, and each carries its regulatory basis in its definition.
+**No LOINC, SNOMED CT or ICD code is used at this lot**, and this is deliberate: a code from an external terminology is cited as **read** in that terminology, with its version, never from memory. The codes below are **local** to this guide, and each carries its regulatory basis in its definition.
 
 #### Code systems
 

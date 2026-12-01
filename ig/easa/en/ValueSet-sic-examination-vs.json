@@ -4,20 +4,20 @@
   "language" : "en",
   "text" : {
     "status" : "generated",
-    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet sic-examination-vs</b></p><a name=\"sic-examination-vs\"> </a><a name=\"hcsic-examination-vs\"> </a><ul><li>Include all codes defined in <a href=\"CodeSystem-sic-examination.html\"><code>https://aeromedical-fhir.org/ig/easa/CodeSystem/sic-examination</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version &#x1F4E6;0.2.0</span></li></ul></div>"
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet sic-examination-vs</b></p><a name=\"sic-examination-vs\"> </a><a name=\"hcsic-examination-vs\"> </a><ul><li>Include all codes defined in <a href=\"CodeSystem-sic-examination.html\"><code>https://aeromedical-fhir.org/ig/easa/CodeSystem/sic-examination</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version &#x1F4E6;0.3.0</span></li></ul></div>"
   },
   "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/sic-examination-vs",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:2.25.337946871179614059502958299119580988825.48.15"
   }],
-  "version" : "0.2.0",
+  "version" : "0.3.0",
   "name" : "SicExaminationVS",
   "title" : "SIC Examination (closed list)",
   "status" : "draft",
-  "date" : "2026-12-01T22:03:34+00:00",
+  "date" : "2026-12-01T22:33:49+00:00",
   "publisher" : "Medcore SAS",
-  "description" : "Examinations or tests requested by a SIC instruction and **absent from the examination form**.\n\n🔴 **LIST EMPTY ON PURPOSE.** Editor's decision (Medcore SAS), 13 November 2026: the item of the form (201 to\n250) first; otherwise a closed list **that the editor completes**. No code is invented\nhere — neither SNOMED CT nor LOINC cited from memory. As long as it is empty, only an item of the\nform is valid.",
+  "description" : "Examinations or tests requested by a SIC instruction and **absent from the examination form**.\n\n**LIST EMPTY ON PURPOSE.** Editor's decision (Medcore SAS), 13 November 2026: the item of the form (201 to\n250) first; otherwise a closed list **that the editor completes**. No code is invented\nhere — neither SNOMED CT nor LOINC cited from memory. As long as it is empty, only an item of the\nform is valid.",
   "compose" : {
     "include" : [{
       "system" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/sic-examination"

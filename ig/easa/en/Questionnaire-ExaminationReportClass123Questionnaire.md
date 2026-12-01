@@ -1,4 +1,4 @@
-# Medical examination report form for class 1, 2 and 3 applicants - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# Medical examination report form for class 1, 2 and 3 applicants - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## Questionnaire: Medical examination report form for class 1, 2 and 3 applicants 
 
@@ -32,13 +32,13 @@
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:2.25.337946871179614059502958299119580988825.35.3"
   }],
-  "version" : "0.2.0",
+  "version" : "0.3.0",
   "name" : "ExaminationReportClass123",
   "title" : "Medical examination report form for class 1, 2 and 3 applicants",
   "status" : "draft",
   "experimental" : false,
   "subjectType" : ["Patient"],
-  "date" : "2026-12-01T22:03:34+00:00",
+  "date" : "2026-12-01T22:33:49+00:00",
   "publisher" : "Medcore SAS",
   "description" : "The medical examination report for classes 1, 2 and 3: items 201 to 250 and 313. Each `linkId` is the item number; each label is copied from the English text of EASA.",
   "copyright" : "Form wording © European Union Aviation Safety Agency (EASA). Reproduction authorised, provided the source is acknowledged. Source: Easy Access Rules for Aircrew (Regulation (EU) No 1178/2011), AMC1 ARA.MED.135(b);(c), November 2025.",

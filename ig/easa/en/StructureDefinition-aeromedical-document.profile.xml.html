@@ -12,7 +12,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Aeromedical Document - XML Representation - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0</title>
+    <title>Aeromedical Document - XML Representation - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -64,7 +64,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED)</span>
             <br/>
-            <span style="display:inline-block;">0.2.0 - ci-build
+            <span style="display:inline-block;">0.3.0 - ci-build
 
 
             </span>
@@ -153,7 +153,7 @@
           <div class="inner-wrapper">
 
 <div style="counter-reset: section 7" class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) - Local Development build (v0.2.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://aeromedical-fhir.org/ig/easa/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) - Local Development build (v0.3.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://aeromedical-fhir.org/ig/easa/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   
 
 
@@ -335,18 +335,18 @@ XML Profile
     &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;urn:ietf:rfc:3986&quot;/&gt;
     &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.value">value</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;urn:oid:2.25.337946871179614059502958299119580988825.42.6&quot;/&gt;
   &lt;/<a href="http://hl7.org/fhir/R4/structuredefinition.html#StructureDefinition.identifier">identifier</a>&gt;
-  &lt;<a href="http://hl7.org/fhir/R4/structuredefinition.html#StructureDefinition.version">version</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;0.2.0&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R4/structuredefinition.html#StructureDefinition.version">version</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;0.3.0&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/structuredefinition.html#StructureDefinition.name">name</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;AeromedicalDocument&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/structuredefinition.html#StructureDefinition.title">title</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Aeromedical Document&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/structuredefinition.html#StructureDefinition.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;draft&quot;/&gt;
-  &lt;<a href="http://hl7.org/fhir/R4/structuredefinition.html#StructureDefinition.date">date</a> <a href="http://hl7.org/fhir/R4/datatypes.html#dateTime">value</a>=&quot;2026-12-01T22:03:34+00:00&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R4/structuredefinition.html#StructureDefinition.date">date</a> <a href="http://hl7.org/fhir/R4/datatypes.html#dateTime">value</a>=&quot;2026-12-01T22:33:49+00:00&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/structuredefinition.html#StructureDefinition.publisher">publisher</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Medcore SAS&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/structuredefinition.html#StructureDefinition.description">description</a>
                <a href="http://hl7.org/fhir/R4/datatypes.html#markdown">value</a>=&quot;**A single fitness document profile**, whatever the class and whatever the
 disclosure level. What varies is carried by three mandatory extensions: the
 class, the document type, and the level.
 
-🔑 **Does NOT derive from `Composition-uv-ips`, and this must be said.** The IPS profile imposes the
+**Does NOT derive from `Composition-uv-ips`, and this must be said.** The IPS profile imposes the
 sections of a patient summary — allergies, medications, problems — none of which makes
 sense on a fitness document, and it requires some of them. Deriving from it would force a
 fitness document to carry empty clinical sections in order to be valid. `Patient`,
@@ -813,7 +813,7 @@ a corrected document (`amended`) or one issued in error
       &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.definition">definition</a>
                   <a href="http://hl7.org/fhir/R4/datatypes.html#markdown">value</a>=&quot;Nature of the document: medical certificate, or cabin crew medical report (MED.C.030).
 
-🔑 **Determined by the class, not chosen.** Classes 1, 2, 3 and LAPL → certificate;
+**Determined by the class, not chosen.** Classes 1, 2, 3 and LAPL → certificate;
 cabin crew → report. An invariant of the profile checks it.&quot;/&gt;
       &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.min">min</a> <a href="http://hl7.org/fhir/R4/datatypes.html#unsignedInt">value</a>=&quot;1&quot;/&gt;
       &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.max">max</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;1&quot;/&gt;
@@ -941,7 +941,7 @@ is determined.&quot;/&gt;
       &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.definition">definition</a>
                   <a href="http://hl7.org/fhir/R4/datatypes.html#markdown">value</a>=&quot;A validity period, for ONE class.
 
-🔴 **Repeatable, and it is the official format that requires it.** `ARA.MED.130(a)(9)` asks for
+**Repeatable, and it is the official format that requires it.** `ARA.MED.130(a)(9)` asks for
 the expiry date &amp;quot;for: (i) Class 1, (ii) **Class 1 single-pilot commercial
 operations carrying passengers**, (iii) Class 2, (iv) LAPL&amp;quot; — that is, up to **four**
 dates on a single certificate, one of them for the single-pilot commercial case, which is
@@ -991,12 +991,12 @@ one class, each with its validity.&quot;/&gt;
       &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.definition">definition</a>
                   <a href="http://hl7.org/fhir/R4/datatypes.html#markdown">value</a>=&quot;Place of the examination — required by ARA.MED.160(b)(2) for the EAMR notification, and by ARA.MED.130(a)(10) on the certificate.
 
-🔑 **The State of the assessment** (`state`) is an element separate from the place (`place`, a string) — editor's decision (Medcore SAS),
+**The State of the assessment** (`state`) is an element separate from the place (`place`, a string) — editor's decision (Medcore SAS),
 25 November 2026, an element common to pilots and cabin crew. AMC1 MED.C.030(b)(1): &amp;quot;The
 State where the aero-medical assessment of the Cabin Crew Attestation (CCA) applicant/holder was
 conducted (I)&amp;quot;.
 
-🔑 **Confirmed by editor's decision (Medcore SAS), 26 November 2026**: `state` is the State in which the certificate was
+**Confirmed by editor's decision (Medcore SAS), 26 November 2026**: `state` is the State in which the certificate was
 made, the State of the assessment, for pilots as for cabin crew.
 
 ⚠️ **Still open: item (I) of the pilot certificate does not say the same thing.** ARA.MED.130(a)(1)
@@ -3949,7 +3949,7 @@ If the section has content (instead of sub-sections), the section.code does not 
                   <a href="http://hl7.org/fhir/R4/datatypes.html#markdown">value</a>=&quot;A limitation borne by the document. The code comes from the official list of the regulation
 applicable to the class — three lists, see `LimitationAnyVS`.
 
-🔑 **Set in ONE place only**: the &amp;quot;limitations&amp;quot; section of the document. The previous
+**Set in ONE place only**: the &amp;quot;limitations&amp;quot; section of the document. The previous
 version set it on `Composition` AND on `ClinicalImpression`, that is, two sources of
 truth for the same fact.
 
@@ -3999,7 +3999,7 @@ ARA.MED.160(b)(2), and &amp;quot;details of the limitations will not be recorded
       &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.definition">definition</a>
                   <a href="http://hl7.org/fhir/R4/datatypes.html#markdown">value</a>=&quot;Presence of a limitation, as a boolean, **without the limitation itself**.
 
-🔑 It is the only limitation element that the EAMR notification carries, and it is a
+It is the only limitation element that the EAMR notification carries, and it is a
 requirement, not a design choice: ARA.MED.160(b)(2) transmits only the &amp;quot;status of
 limitations&amp;quot;, and EDPS notification 2016-0271 specifies &amp;quot;details of the limitations
 will not be recorded in the EAMR&amp;quot;.&quot;/&gt;
@@ -4045,7 +4045,7 @@ will not be recorded in the EAMR&amp;quot;.&quot;/&gt;
       &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.definition">definition</a>
                   <a href="http://hl7.org/fhir/R4/datatypes.html#markdown">value</a>=&quot;Existence of a denial, a suspension or a revocation, **without the reason**.
 
-🔑 Same reason: ARA.MED.160(b)(2) transmits the &amp;quot;status of that certificate (new,
+Same reason: ARA.MED.160(b)(2) transmits the &amp;quot;status of that certificate (new,
 released, suspended or revoked)&amp;quot;, and the EDPS notification specifies &amp;quot;reasons for which a
 medical certificate has been denied, suspended or revoked will not be recorded in the
 EAMR&amp;quot;.
@@ -5612,9 +5612,9 @@ If the section has content (instead of sub-sections), the section.code does not 
 
 
           IG © 2026+ Medcore SAS.  
-          Package org.aeromedical-fhir.easa#0.2.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package org.aeromedical-fhir.easa#0.3.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-01 22:03:00 +0000">
+  <span title="2026-12-01 22:33:00 +0000">
     2026-12-01
   </span>
 

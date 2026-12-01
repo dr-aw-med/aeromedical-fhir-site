@@ -1,4 +1,4 @@
-# Competent or licensing authority - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# Competent or licensing authority - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## Resource Profile: Competent or licensing authority 
 
@@ -30,11 +30,11 @@ Other representations of profile: [CSV](../StructureDefinition-aviation-authorit
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:2.25.337946871179614059502958299119580988825.42.14"
   }],
-  "version" : "0.2.0",
+  "version" : "0.3.0",
   "name" : "AviationAuthority",
   "title" : "Competent or licensing authority",
   "status" : "draft",
-  "date" : "2026-12-01T22:03:34+00:00",
+  "date" : "2026-12-01T22:33:49+00:00",
   "publisher" : "Medcore SAS",
   "description" : "Competent authority, or licensing authority.\n\n⚠️ The text distinguishes the two and the guide must not conflate them: the *licensing\nauthority* suspends and revokes (MED.A.046(a)), receives the class 1 and 2 referrals\n(MED.A.050(a)) and feeds the EAMR (ARA.MED.160); the *competent authority* certifies AMEs\nand receives the notifications concerning cabin crew (MED.A.025(a)(3)).",
   "fhirVersion" : "4.0.1",

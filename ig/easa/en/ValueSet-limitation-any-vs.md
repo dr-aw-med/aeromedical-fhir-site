@@ -1,4 +1,4 @@
-# Limitation Codes — any regulation - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# Limitation Codes — any regulation - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## ValueSet: Limitation Codes — any regulation 
 
@@ -30,11 +30,11 @@
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:2.25.337946871179614059502958299119580988825.48.9"
   }],
-  "version" : "0.2.0",
+  "version" : "0.3.0",
   "name" : "LimitationAnyVS",
   "title" : "Limitation Codes — any regulation",
   "status" : "draft",
-  "date" : "2026-12-01T22:03:34+00:00",
+  "date" : "2026-12-01T22:33:49+00:00",
   "publisher" : "Medcore SAS",
   "description" : "Union of the three official lists, for a consumer that accepts all classes.\n\n⚠️ **This set does not say which code goes with which class.** A shared code — `TML`, `VDL`,\n`CCL`, `HAL`, `SIC`, `SSL` — appears in it several times, once per regulation, and with\nDIFFERENT official labels. The set specific to the regulation is to be preferred as soon as the class\nis known, that is, almost always: the class is mandatory on the document.",
   "compose" : {

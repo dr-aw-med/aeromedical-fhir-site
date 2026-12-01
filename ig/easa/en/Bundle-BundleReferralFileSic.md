@@ -1,4 +1,4 @@
-# Example — complete referral file, with condition and SIC instructions (document Bundle) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# Example — complete referral file, with condition and SIC instructions (document Bundle) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## Example Bundle: Example — complete referral file, with condition and SIC instructions (document Bundle)
 

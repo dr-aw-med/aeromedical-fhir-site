@@ -8,7 +8,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Aeromedical Document - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0</title>
+    <title>Aeromedical Document - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -60,7 +60,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED)</span>
             <br/>
-            <span style="display:inline-block;">0.2.0 - ci-build
+            <span style="display:inline-block;">0.3.0 - ci-build
 
 
             </span>
@@ -150,7 +150,7 @@
 
 <!-- layouts\layout-profile -->
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) - Local Development build (v0.2.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://aeromedical-fhir.org/ig/easa/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) - Local Development build (v0.3.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://aeromedical-fhir.org/ig/easa/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   
 
 
@@ -242,7 +242,7 @@ Aeromedical Document
       <td colspan="4"><i>Official URL</i>: <span class="copy-text">https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document<button title="Click to copy URL" class="btn-copy" data-clipboard-text="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"/></span>
       </td>
       <td><i>Version</i>:
-      <span class="copy-text">0.2.0<button title="Click to copy versioned URL" class="btn-copy" data-clipboard-text="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document|0.2.0"/></span>
+      <span class="copy-text">0.3.0<button title="Click to copy versioned URL" class="btn-copy" data-clipboard-text="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document|0.3.0"/></span>
       </td>
       <td style="text-align: right;border-left-style: hidden" title="Enable this to see changes since the last official release">
         <span id="toggle-change-display"><label style="margin:0;font-weight:normal" for="showChanges">Highlight text changes?</label>
@@ -294,7 +294,7 @@ Aeromedical Document
 disclosure level. What varies is carried by three mandatory extensions: the
 class, the document type, and the level.</p>
 
-<p>🔑 <strong>Does NOT derive from <code class="language-plaintext highlighter-rouge">Composition-uv-ips</code>, and this must be said.</strong> The IPS profile imposes the
+<p><strong>Does NOT derive from <code class="language-plaintext highlighter-rouge">Composition-uv-ips</code>, and this must be said.</strong> The IPS profile imposes the
 sections of a patient summary — allergies, medications, problems — none of which makes
 sense on a fitness document, and it requires some of them. Deriving from it would force a
 fitness document to carry empty clinical sections in order to be valid. <code class="language-plaintext highlighter-rouge">Patient</code>,
@@ -634,7 +634,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0">0..*</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/references.html">Reference</a>(<a href="StructureDefinition-aeromedical-exam-report.html">Aeromedical Examination Report</a>)</td>
 <td style="" class="hierarchy xhtCellBorder0">A reference to data that supports this section<br/></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 5e5b3fbe-79a5-4762-bc07-17857063c5e3
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 59acbb0a-7dee-466d-adac-9c309c14282d
 document.getElementById('cbaeromedical-documentK-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('aeromedical-documentK'), 'binding', document.getElementById('cbaeromedical-documentK-binding').checked, document.getElementById('ppaeromedical-documentK'));
 document.getElementById('cbaeromedical-documentK-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -1173,7 +1173,7 @@ filterDesc(document.getElementById('aeromedical-documentK'), 'obligation', docum
 <td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceDeEmphasized">0</span><span class="xhtPieceDeEmphasized">..</span><span class="xhtPieceDeEmphasized">*</span></td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/references.html">Reference</a>(<a href="StructureDefinition-aeromedical-exam-report.html">Aeromedical Examination Report</a>)</td>
 <td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceDeEmphasized">A reference to data that supports this section</span></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 5e5b3fbe-79a5-4762-bc07-17857063c5e3
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 59acbb0a-7dee-466d-adac-9c309c14282d
 document.getElementById('cbaeromedical-documentD-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('aeromedical-documentD'), 'binding', document.getElementById('cbaeromedical-documentD-binding').checked, document.getElementById('ppaeromedical-documentD'));
 document.getElementById('cbaeromedical-documentD-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -1886,7 +1886,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0">0..*</td>
 <td style="" class="hierarchy xhtCellBorder0">See <a href="http://hl7.org/fhir/R4/composition.html#Composition.section" title="Composition.section">section (Composition)</a></td>
 <td style="" class="hierarchy xhtCellBorder0">Nested Section<br/></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 5e5b3fbe-79a5-4762-bc07-17857063c5e3
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 59acbb0a-7dee-466d-adac-9c309c14282d
 document.getElementById('cbaeromedical-documentS-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('aeromedical-documentS'), 'binding', document.getElementById('cbaeromedical-documentS-binding').checked, document.getElementById('ppaeromedical-documentS'));
 document.getElementById('cbaeromedical-documentS-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -3128,7 +3128,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0">0..*</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/references.html">Reference</a>(<a href="StructureDefinition-aeromedical-exam-report.html">Aeromedical Examination Report</a>)</td>
 <td style="" class="hierarchy xhtCellBorder0">A reference to data that supports this section<br/></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 5e5b3fbe-79a5-4762-bc07-17857063c5e3
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 59acbb0a-7dee-466d-adac-9c309c14282d
 document.getElementById('cbaeromedical-documentKA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('aeromedical-documentKA'), 'binding', document.getElementById('cbaeromedical-documentKA-binding').checked, document.getElementById('ppaeromedical-documentKA'));
 document.getElementById('cbaeromedical-documentKA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -3666,7 +3666,7 @@ filterDesc(document.getElementById('aeromedical-documentKA'), 'obligation', docu
 <td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceDeEmphasized">0</span><span class="xhtPieceDeEmphasized">..</span><span class="xhtPieceDeEmphasized">*</span></td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/references.html">Reference</a>(<a href="StructureDefinition-aeromedical-exam-report.html">Aeromedical Examination Report</a>)</td>
 <td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceDeEmphasized">A reference to data that supports this section</span></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 5e5b3fbe-79a5-4762-bc07-17857063c5e3
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 59acbb0a-7dee-466d-adac-9c309c14282d
 document.getElementById('cbaeromedical-documentDA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('aeromedical-documentDA'), 'binding', document.getElementById('cbaeromedical-documentDA-binding').checked, document.getElementById('ppaeromedical-documentDA'));
 document.getElementById('cbaeromedical-documentDA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -4376,7 +4376,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0">0..*</td>
 <td style="" class="hierarchy xhtCellBorder0">See <a href="http://hl7.org/fhir/R4/composition.html#Composition.section" title="Composition.section">section (Composition)</a></td>
 <td style="" class="hierarchy xhtCellBorder0">Nested Section<br/></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 5e5b3fbe-79a5-4762-bc07-17857063c5e3
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 59acbb0a-7dee-466d-adac-9c309c14282d
 document.getElementById('cbaeromedical-documentSA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('aeromedical-documentSA'), 'binding', document.getElementById('cbaeromedical-documentSA-binding').checked, document.getElementById('ppaeromedical-documentSA'));
 document.getElementById('cbaeromedical-documentSA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -5378,9 +5378,9 @@ Summary
 
 
           IG © 2026+ Medcore SAS.  
-          Package org.aeromedical-fhir.easa#0.2.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package org.aeromedical-fhir.easa#0.3.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-01 22:03:00 +0000">
+  <span title="2026-12-01 22:33:00 +0000">
     2026-12-01
   </span>
 

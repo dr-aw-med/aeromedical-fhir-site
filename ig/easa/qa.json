@@ -5,9 +5,9 @@
   "description" : "FHIR profiles, extensions and terminologies for European aeromedical fitness data. Covers classes 1, 2 and 3, the LAPL and the cabin crew medical report. Describes the data that the software of the examining doctor (AME, GMP or OHMP) transmits to the licensing authority or, for the cabin crew medical report, to the competent authority — not the document that the authority then issues.",
   "status" : "draft",
   "package-id" : "org.aeromedical-fhir.easa",
-  "ig-ver" : "0.2.0",
-  "date" : "Tue, 01 Dec, 2026 22:03:34 +0000",
-  "dateISO8601" : "2026-12-01T22:03:34+00:00",
+  "ig-ver" : "0.3.0",
+  "date" : "Tue, 01 Dec, 2026 22:33:49 +0000",
+  "dateISO8601" : "2026-12-01T22:33:49+00:00",
   "errs" : 0,
   "warnings" : 56,
   "hints" : 142,
@@ -16,5 +16,5 @@
   "suppressed-warnings" : 0,
   "version" : "4.0.1",
   "tool" : "6.0.0-snapshot1 (3)",
-  "maxMemory" : 1450549952
+  "maxMemory" : 1681770976
 }

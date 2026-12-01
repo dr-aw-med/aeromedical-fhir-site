@@ -5,7 +5,7 @@
   <text>
     <status value="extensions"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: StructureDefinition limitation-presence</b></p><a name="limitation-presence"> </a><a name="hclimitation-presence"> </a><table border="0" cellpadding="0" cellspacing="0" class="xhtTableBorder0"><tr class="xhtRowBorder1"><th scope="col" style="" class="hierarchy xhtCellBorder0"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="The logical name of the element">Name</a></th><th scope="col" style="" class="hierarchy xhtCellBorder0"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Information about the use of the element">Flags</a></th><th scope="col" style="" class="hierarchy xhtCellBorder0"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Minimum and Maximum # of times the element can appear in the instance">Card.</a></th><th scope="col" style="; width: 100px" class="hierarchy xhtCellBorder0"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Reference to the type of the element">Type</a></th><th scope="col" style="" class="hierarchy xhtCellBorder0"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Additional information about the element">Description &amp; Constraints</a><span style="float: right"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH3goXBCwdPqAP0wAAAldJREFUOMuNk0tIlFEYhp9z/vE2jHkhxXA0zJCMitrUQlq4lnSltEqCFhFG2MJFhIvIFpkEWaTQqjaWZRkp0g26URZkTpbaaOJkDqk10szoODP//7XIMUe0elcfnPd9zsfLOYplGrpRwZaqTtw3K7PtGem7Q6FoidbGgqHVy/HRb669R+56zx7eRV1L31JGxYbBtjKK93cxeqfyQHbehkZbUkK20goELEuIzEd+dHS+qz/Y8PTSif0FnGkbiwcAjHaU1+QWOptFiyCLp/LnKptpqIuXHx6rbR26kJcBX3yLgBfnd7CxwJmflpP2wUg0HIAoUUpZBmKzELGWcN8nAr6Gpu7tLU/CkwAaoKTWRSQyt89Q8w6J+oVQkKnBoblH7V0PPvUOvDYXfopE/SJmALsxnVm6LbkotrUtNowMeIrVrBcBpaMmdS0j9df7abpSuy7HWehwJdt1lhVwi/J58U5beXGAF6c3UXLycw1wdFklArBn87xdh0ZsZtArghBdAA3+OEDVubG4UEzP6x1FOWneHh2VDAHBAt80IbdXDcesNoCvs3E5AFyNSU5nbrDPZpcUEQQTFZiEVx+51fxMhhyJEAgvlriadIJZZksRuwBYMOPBbO3hePVVqgEJhFeUuFLhIPkRP6BQLIBrmMenujm/3g4zc398awIe90Zb5A1vREALqneMcYgP/xVQWlG+Ncu5vgwwlaUNx+3799rfe96u9K0JSDXcOzOTJg4B6IgmXfsygc7/Bvg9g9E58/cDVmGIBOP/zT8Bz1zqWqpbXIsd0O9hajXfL6u4BaOS6SeWAAAAAElFTkSuQmCC" alt="doco" style="background-color: inherit"/></a></span></th></tr><tr class="xhtRowBorder0 xhtRowEven"><td style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_element.gif" alt="" style="background-color: white; background-color: inherit" title="Element" class="hierarchy"/> <a href="StructureDefinition-limitation-presence-definitions.html#Extension" title="Presence of a limitation, as a boolean, **without the limitation itself**.
 
-🔑 It is the only limitation element that the EAMR notification carries, and it is a
+It is the only limitation element that the EAMR notification carries, and it is a
 requirement, not a design choice: ARA.MED.160(b)(2) transmits only the &quot;status of
 limitations&quot;, and EDPS notification 2016-0271 specifies &quot;details of the limitations
 will not be recorded in the EAMR&quot;.">Extension</a><a name="Extension"> </a></td><td style="" class="hierarchy xhtCellBorder0"/><td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceDeEmphasized">0</span><span class="xhtPieceDeEmphasized">..</span><span class="xhtPieceDeEmphasized">*</span></td><td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/extensibility.html#Extension">Extension</a></td><td style="" class="hierarchy xhtCellBorder0">Limitation Presence<br/>Other Changes: <a style="background-color: black; color: white; border-radius: 3px; padding: 0px 3px; text-decoration: none" href="StructureDefinition-limitation-presence-definitions.html#Extension" title="This profile changes the documentation of this element, which is not shown in this table. See the full definition for details">documentation</a></td></tr>
@@ -19,13 +19,13 @@ will not be recorded in the EAMR&quot;.">Extension</a><a name="Extension"> </a><
     <system value="urn:ietf:rfc:3986"/>
     <value value="urn:oid:2.25.337946871179614059502958299119580988825.42.22"/>
   </identifier>
-  <version value="0.2.0"/>
+  <version value="0.3.0"/>
   <name value="LimitationPresence"/>
   <title value="Limitation Presence"/>
   <status value="draft"/>
-  <date value="2026-12-01T22:03:34+00:00"/>
+  <date value="2026-12-01T22:33:49+00:00"/>
   <publisher value="Medcore SAS"/>
-  <description value="Presence of a limitation, as a boolean, **without the limitation itself**.&#xA;&#xA;🔑 It is the only limitation element that the EAMR notification carries, and it is a&#xA;requirement, not a design choice: ARA.MED.160(b)(2) transmits only the &quot;status of&#xA;limitations&quot;, and EDPS notification 2016-0271 specifies &quot;details of the limitations&#xA;will not be recorded in the EAMR&quot;."/>
+  <description value="Presence of a limitation, as a boolean, **without the limitation itself**.&#xA;&#xA;It is the only limitation element that the EAMR notification carries, and it is a&#xA;requirement, not a design choice: ARA.MED.160(b)(2) transmits only the &quot;status of&#xA;limitations&quot;, and EDPS notification 2016-0271 specifies &quot;details of the limitations&#xA;will not be recorded in the EAMR&quot;."/>
   <fhirVersion value="4.0.1"/>
   <mapping>
     <identity value="rim"/>
@@ -48,7 +48,7 @@ will not be recorded in the EAMR&quot;.">Extension</a><a name="Extension"> </a><
     <element id="Extension">
       <path value="Extension"/>
       <short value="Limitation Presence"/>
-      <definition value="Presence of a limitation, as a boolean, **without the limitation itself**.&#xA;&#xA;🔑 It is the only limitation element that the EAMR notification carries, and it is a&#xA;requirement, not a design choice: ARA.MED.160(b)(2) transmits only the &quot;status of&#xA;limitations&quot;, and EDPS notification 2016-0271 specifies &quot;details of the limitations&#xA;will not be recorded in the EAMR&quot;."/>
+      <definition value="Presence of a limitation, as a boolean, **without the limitation itself**.&#xA;&#xA;It is the only limitation element that the EAMR notification carries, and it is a&#xA;requirement, not a design choice: ARA.MED.160(b)(2) transmits only the &quot;status of&#xA;limitations&quot;, and EDPS notification 2016-0271 specifies &quot;details of the limitations&#xA;will not be recorded in the EAMR&quot;."/>
       <min value="0"/>
       <max value="*"/>
       <base>
@@ -202,7 +202,7 @@ will not be recorded in the EAMR&quot;.">Extension</a><a name="Extension"> </a><
     <element id="Extension">
       <path value="Extension"/>
       <short value="Limitation Presence"/>
-      <definition value="Presence of a limitation, as a boolean, **without the limitation itself**.&#xA;&#xA;🔑 It is the only limitation element that the EAMR notification carries, and it is a&#xA;requirement, not a design choice: ARA.MED.160(b)(2) transmits only the &quot;status of&#xA;limitations&quot;, and EDPS notification 2016-0271 specifies &quot;details of the limitations&#xA;will not be recorded in the EAMR&quot;."/>
+      <definition value="Presence of a limitation, as a boolean, **without the limitation itself**.&#xA;&#xA;It is the only limitation element that the EAMR notification carries, and it is a&#xA;requirement, not a design choice: ARA.MED.160(b)(2) transmits only the &quot;status of&#xA;limitations&quot;, and EDPS notification 2016-0271 specifies &quot;details of the limitations&#xA;will not be recorded in the EAMR&quot;."/>
     </element>
     <element id="Extension.extension">
       <path value="Extension.extension"/>

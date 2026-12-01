@@ -3,7 +3,7 @@ AeromedicalEU : Validation Results
 
 err = 0, warn = 56, info = 142, broken links = 0
 IG Publisher Version: 3.0.8
-Generated Tue Dec 01 22:05:00 UTC 2026. FHIR version 4.0.1 for org.aeromedical-fhir.easa#0.2.0 (canonical = https://aeromedical-fhir.org/ig/easa)
+Generated Tue Dec 01 22:35:15 UTC 2026. FHIR version 4.0.1 for org.aeromedical-fhir.easa#0.3.0 (canonical = https://aeromedical-fhir.org/ig/easa)
  Build Errors : 0 / 6 / 0
  /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Bundle-BundleCabinCrewReport : 0 / 3 / 17
  /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Bundle-BundleNegativeCabinCrewOutcome : 0 / 0 / 0
@@ -123,14 +123,14 @@ WARNING: 4: The HTML fragment 'globals-table.xhtml' is not included anywhere in 
 == fsh-generated/resources/Bundle-BundleCabinCrewReport.json ==
 WARNING: Bundle/BundleCabinCrewReport: Bundle.identifier.system: No definition could be found for URL value 'urn:example:bundle'
 INFORMATION: Bundle/BundleCabinCrewReport: Bundle.entry[0].resource/*Composition/ExampleCabinCrewReport*/.type: None of the codings provided are in the value set 'FHIR Document Type Codes' (http://hl7.org/fhir/ValueSet/doc-typecodes|4.0.1), and a coding is recommended to come from this value set (codes = https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind#aeromedical-document)
-INFORMATION: Bundle/BundleCabinCrewReport: Bundle.entry[0].resource/*Composition/ExampleCabinCrewReport*/.section[0].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
-INFORMATION: Bundle/BundleCabinCrewReport: Bundle.entry[0].resource/*Composition/ExampleCabinCrewReport*/.section[1].extension[0].extension[0].value.ofType(Coding): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-cabin-crew|0.2.0
-INFORMATION: Bundle/BundleCabinCrewReport: Bundle.entry[0].resource/*Composition/ExampleCabinCrewReport*/.section[1].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+INFORMATION: Bundle/BundleCabinCrewReport: Bundle.entry[0].resource/*Composition/ExampleCabinCrewReport*/.section[0].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.3.0
+INFORMATION: Bundle/BundleCabinCrewReport: Bundle.entry[0].resource/*Composition/ExampleCabinCrewReport*/.section[1].extension[0].extension[0].value.ofType(Coding): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-cabin-crew|0.3.0
+INFORMATION: Bundle/BundleCabinCrewReport: Bundle.entry[0].resource/*Composition/ExampleCabinCrewReport*/.section[1].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.3.0
 WARNING: Bundle/BundleCabinCrewReport: Bundle.entry[2].resource/*Practitioner/ExampleAME*/.identifier[0].system: No definition could be found for URL value 'urn:example:ame'
 WARNING: Bundle/BundleCabinCrewReport: Bundle.entry[2].resource/*Practitioner/ExampleAME*/.qualification[0].identifier[0].system: No definition could be found for URL value 'urn:example:ame'
-INFORMATION: Bundle/BundleCabinCrewReport: Bundle.entry[2].resource/*Practitioner/ExampleAME*/.qualification[0].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-role|0.2.0
-INFORMATION: Bundle/BundleCabinCrewReport: Bundle.entry[3].resource/*Observation/ExampleFitnessCabinCrew*/.code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
-INFORMATION: Bundle/BundleCabinCrewReport: Bundle.entry[3].resource/*Observation/ExampleFitnessCabinCrew*/.value.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/fitness-outcome|0.2.0
+INFORMATION: Bundle/BundleCabinCrewReport: Bundle.entry[2].resource/*Practitioner/ExampleAME*/.qualification[0].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-role|0.3.0
+INFORMATION: Bundle/BundleCabinCrewReport: Bundle.entry[3].resource/*Observation/ExampleFitnessCabinCrew*/.code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.3.0
+INFORMATION: Bundle/BundleCabinCrewReport: Bundle.entry[3].resource/*Observation/ExampleFitnessCabinCrew*/.value.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/fitness-outcome|0.3.0
 INFORMATION: Bundle/BundleCabinCrewReport: Bundle: Can't find 'Organization/ExampleAuthority' in the bundle (Bundle.entry[2].resource.qualification[0].issuer)
 
 
@@ -158,15 +158,15 @@ INFORMATION: Bundle/BundleCabinCrewReport: Bundle: Can't find 'Organization/Exam
 == fsh-generated/resources/Bundle-BundleReferralFileSic.json ==
 WARNING: Bundle/BundleReferralFileSic: Bundle.identifier.system: No definition could be found for URL value 'urn:example:bundle'
 INFORMATION: Bundle/BundleReferralFileSic: Bundle.entry[0].resource/*Composition/ExampleReferralFileSic*/.type: None of the codings provided are in the value set 'FHIR Document Type Codes' (http://hl7.org/fhir/ValueSet/doc-typecodes|4.0.1), and a coding is recommended to come from this value set (codes = https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind#aeromedical-document)
-INFORMATION: Bundle/BundleReferralFileSic: Bundle.entry[0].resource/*Composition/ExampleReferralFileSic*/.section[0].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+INFORMATION: Bundle/BundleReferralFileSic: Bundle.entry[0].resource/*Composition/ExampleReferralFileSic*/.section[0].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.3.0
 WARNING: Bundle/BundleReferralFileSic: Bundle.entry[1].resource/*Patient/ExamplePilotClass1*/.identifier[0].system: No definition could be found for URL value 'urn:example:licence'
 WARNING: Bundle/BundleReferralFileSic: Bundle.entry[2].resource/*Practitioner/ExampleAME*/.identifier[0].system: No definition could be found for URL value 'urn:example:ame'
 WARNING: Bundle/BundleReferralFileSic: Bundle.entry[2].resource/*Practitioner/ExampleAME*/.qualification[0].identifier[0].system: No definition could be found for URL value 'urn:example:ame'
-INFORMATION: Bundle/BundleReferralFileSic: Bundle.entry[2].resource/*Practitioner/ExampleAME*/.qualification[0].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-role|0.2.0
-INFORMATION: Bundle/BundleReferralFileSic: Bundle.entry[4].resource/*Observation/ExampleFitnessClass1Sic*/.extension[3].extension[0].value.ofType(Coding): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med|0.2.0
-INFORMATION: Bundle/BundleReferralFileSic: Bundle.entry[4].resource/*Observation/ExampleFitnessClass1Sic*/.extension[4].extension[0].value.ofType(Coding): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med|0.2.0
-INFORMATION: Bundle/BundleReferralFileSic: Bundle.entry[4].resource/*Observation/ExampleFitnessClass1Sic*/.code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
-INFORMATION: Bundle/BundleReferralFileSic: Bundle.entry[4].resource/*Observation/ExampleFitnessClass1Sic*/.value.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/fitness-outcome|0.2.0
+INFORMATION: Bundle/BundleReferralFileSic: Bundle.entry[2].resource/*Practitioner/ExampleAME*/.qualification[0].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-role|0.3.0
+INFORMATION: Bundle/BundleReferralFileSic: Bundle.entry[4].resource/*Observation/ExampleFitnessClass1Sic*/.extension[3].extension[0].value.ofType(Coding): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med|0.3.0
+INFORMATION: Bundle/BundleReferralFileSic: Bundle.entry[4].resource/*Observation/ExampleFitnessClass1Sic*/.extension[4].extension[0].value.ofType(Coding): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med|0.3.0
+INFORMATION: Bundle/BundleReferralFileSic: Bundle.entry[4].resource/*Observation/ExampleFitnessClass1Sic*/.code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.3.0
+INFORMATION: Bundle/BundleReferralFileSic: Bundle.entry[4].resource/*Observation/ExampleFitnessClass1Sic*/.value.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/fitness-outcome|0.3.0
 
 
 == fsh-generated/resources/CodeSystem-aeromedical-class.json ==
@@ -224,43 +224,43 @@ WARNING: CodeSystem/sic-examination: CodeSystem: When a CodeSystem has content =
 
 == fsh-generated/resources/Composition-ExampleCabinCrewReport.json ==
 INFORMATION: Composition/ExampleCabinCrewReport: Composition.type: None of the codings provided are in the value set 'FHIR Document Type Codes' (http://hl7.org/fhir/ValueSet/doc-typecodes|4.0.1), and a coding is recommended to come from this value set (codes = https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind#aeromedical-document)
-INFORMATION: Composition/ExampleCabinCrewReport: Composition.section[0].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
-INFORMATION: Composition/ExampleCabinCrewReport: Composition.section[1].extension[0].extension[0].value.ofType(Coding): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-cabin-crew|0.2.0
-INFORMATION: Composition/ExampleCabinCrewReport: Composition.section[1].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+INFORMATION: Composition/ExampleCabinCrewReport: Composition.section[0].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.3.0
+INFORMATION: Composition/ExampleCabinCrewReport: Composition.section[1].extension[0].extension[0].value.ofType(Coding): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-cabin-crew|0.3.0
+INFORMATION: Composition/ExampleCabinCrewReport: Composition.section[1].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.3.0
 
 
 == fsh-generated/resources/Composition-ExampleCertificateClass1.json ==
 WARNING: Composition/ExampleCertificateClass1: Composition.identifier.system: No definition could be found for URL value 'urn:example:certificate'
 INFORMATION: Composition/ExampleCertificateClass1: Composition.type: None of the codings provided are in the value set 'FHIR Document Type Codes' (http://hl7.org/fhir/ValueSet/doc-typecodes|4.0.1), and a coding is recommended to come from this value set (codes = https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind#aeromedical-document)
-INFORMATION: Composition/ExampleCertificateClass1: Composition.section[0].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
-INFORMATION: Composition/ExampleCertificateClass1: Composition.section[1].extension[0].extension[0].value.ofType(Coding): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med|0.2.0
-INFORMATION: Composition/ExampleCertificateClass1: Composition.section[1].extension[1].extension[0].value.ofType(Coding): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med|0.2.0
-INFORMATION: Composition/ExampleCertificateClass1: Composition.section[1].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+INFORMATION: Composition/ExampleCertificateClass1: Composition.section[0].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.3.0
+INFORMATION: Composition/ExampleCertificateClass1: Composition.section[1].extension[0].extension[0].value.ofType(Coding): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med|0.3.0
+INFORMATION: Composition/ExampleCertificateClass1: Composition.section[1].extension[1].extension[0].value.ofType(Coding): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med|0.3.0
+INFORMATION: Composition/ExampleCertificateClass1: Composition.section[1].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.3.0
 
 
 == fsh-generated/resources/Composition-ExampleCertificateClass3.json ==
 INFORMATION: Composition/ExampleCertificateClass3: Composition.type: None of the codings provided are in the value set 'FHIR Document Type Codes' (http://hl7.org/fhir/ValueSet/doc-typecodes|4.0.1), and a coding is recommended to come from this value set (codes = https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind#aeromedical-document)
-INFORMATION: Composition/ExampleCertificateClass3: Composition.section[0].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
-INFORMATION: Composition/ExampleCertificateClass3: Composition.section[1].extension[0].extension[0].value.ofType(Coding): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-atco-med|0.2.0
-INFORMATION: Composition/ExampleCertificateClass3: Composition.section[1].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+INFORMATION: Composition/ExampleCertificateClass3: Composition.section[0].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.3.0
+INFORMATION: Composition/ExampleCertificateClass3: Composition.section[1].extension[0].extension[0].value.ofType(Coding): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-atco-med|0.3.0
+INFORMATION: Composition/ExampleCertificateClass3: Composition.section[1].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.3.0
 
 
 == fsh-generated/resources/Composition-ExampleEamrNotification.json ==
 WARNING: Composition/ExampleEamrNotification: Composition.identifier.system: No definition could be found for URL value 'urn:example:certificate'
 INFORMATION: Composition/ExampleEamrNotification: Composition.type: None of the codings provided are in the value set 'FHIR Document Type Codes' (http://hl7.org/fhir/ValueSet/doc-typecodes|4.0.1), and a coding is recommended to come from this value set (codes = https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind#aeromedical-document)
-INFORMATION: Composition/ExampleEamrNotification: Composition.section[0].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
-INFORMATION: Composition/ExampleEamrNotification: Composition.section[1].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+INFORMATION: Composition/ExampleEamrNotification: Composition.section[0].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.3.0
+INFORMATION: Composition/ExampleEamrNotification: Composition.section[1].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.3.0
 
 
 == fsh-generated/resources/Composition-ExampleReferralFile.json ==
 INFORMATION: Composition/ExampleReferralFile: Composition.type: None of the codings provided are in the value set 'FHIR Document Type Codes' (http://hl7.org/fhir/ValueSet/doc-typecodes|4.0.1), and a coding is recommended to come from this value set (codes = https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind#aeromedical-document)
-INFORMATION: Composition/ExampleReferralFile: Composition.section[0].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
-INFORMATION: Composition/ExampleReferralFile: Composition.section[1].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+INFORMATION: Composition/ExampleReferralFile: Composition.section[0].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.3.0
+INFORMATION: Composition/ExampleReferralFile: Composition.section[1].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.3.0
 
 
 == fsh-generated/resources/Composition-ExampleReferralFileSic.json ==
 INFORMATION: Composition/ExampleReferralFileSic: Composition.type: None of the codings provided are in the value set 'FHIR Document Type Codes' (http://hl7.org/fhir/ValueSet/doc-typecodes|4.0.1), and a coding is recommended to come from this value set (codes = https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind#aeromedical-document)
-INFORMATION: Composition/ExampleReferralFileSic: Composition.section[0].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+INFORMATION: Composition/ExampleReferralFileSic: Composition.section[0].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.3.0
 
 
 == fsh-generated/resources/Composition-NegativeCabinCrewReportWithLimitedFit.json ==
@@ -299,25 +299,25 @@ WARNING: ImplementationGuide/org.aeromedical-fhir.easa: ImplementationGuide.depe
 
 
 == fsh-generated/resources/Observation-ExampleFitnessCabinCrew.json ==
-INFORMATION: Observation/ExampleFitnessCabinCrew: Observation.code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+INFORMATION: Observation/ExampleFitnessCabinCrew: Observation.code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.3.0
 
 
 == fsh-generated/resources/Observation-ExampleFitnessClass1.json ==
-INFORMATION: Observation/ExampleFitnessClass1: Observation.code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+INFORMATION: Observation/ExampleFitnessClass1: Observation.code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.3.0
 
 
 == fsh-generated/resources/Observation-ExampleFitnessClass1Sic.json ==
-INFORMATION: Observation/ExampleFitnessClass1Sic: Observation.extension[3].extension[0].value.ofType(Coding): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med|0.2.0
-INFORMATION: Observation/ExampleFitnessClass1Sic: Observation.extension[4].extension[0].value.ofType(Coding): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med|0.2.0
-INFORMATION: Observation/ExampleFitnessClass1Sic: Observation.code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+INFORMATION: Observation/ExampleFitnessClass1Sic: Observation.extension[3].extension[0].value.ofType(Coding): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med|0.3.0
+INFORMATION: Observation/ExampleFitnessClass1Sic: Observation.extension[4].extension[0].value.ofType(Coding): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med|0.3.0
+INFORMATION: Observation/ExampleFitnessClass1Sic: Observation.code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.3.0
 
 
 == fsh-generated/resources/Observation-ExampleFitnessClass3.json ==
-INFORMATION: Observation/ExampleFitnessClass3: Observation.code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+INFORMATION: Observation/ExampleFitnessClass3: Observation.code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.3.0
 
 
 == fsh-generated/resources/Observation-NegativeFitnessCabinCrewWithLimitations.json ==
-INFORMATION: Observation/NegativeFitnessCabinCrewWithLimitations: Observation.code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+INFORMATION: Observation/NegativeFitnessCabinCrewWithLimitations: Observation.code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.3.0
 
 
 == fsh-generated/resources/Organization-ExampleAuthority.json ==
@@ -337,13 +337,13 @@ WARNING: Patient/ExamplePilotClass1: Patient.identifier[0].system: No definition
 == fsh-generated/resources/Practitioner-ExampleAME.json ==
 WARNING: Practitioner/ExampleAME: Practitioner.identifier[0].system: No definition could be found for URL value 'urn:example:ame'
 WARNING: Practitioner/ExampleAME: Practitioner.qualification[0].identifier[0].system: No definition could be found for URL value 'urn:example:ame'
-INFORMATION: Practitioner/ExampleAME: Practitioner.qualification[0].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-role|0.2.0
+INFORMATION: Practitioner/ExampleAME: Practitioner.qualification[0].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-role|0.3.0
 
 
 == fsh-generated/resources/Practitioner-ExampleAssessor.json ==
-INFORMATION: Practitioner/ExampleAssessor: Practitioner.qualification[0]: This element does not match any known slice defined in the profile https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-examiner|0.2.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Practitioner/ExampleAssessor: Practitioner.qualification[0]: This element does not match any known slice defined in the profile https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-examiner|0.3.0 (this may not be a problem, but you should check that it's not intended to match a slice)
 WARNING: Practitioner/ExampleAssessor: Practitioner.identifier[0].system: No definition could be found for URL value 'urn:example:assessor'
-INFORMATION: Practitioner/ExampleAssessor: Practitioner.qualification[0].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-role|0.2.0
+INFORMATION: Practitioner/ExampleAssessor: Practitioner.qualification[0].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-role|0.3.0
 
 
 == fsh-generated/resources/Questionnaire-ApplicationFormQuestionnaire.json ==
@@ -368,7 +368,7 @@ INFORMATION: Practitioner/ExampleAssessor: Practitioner.qualification[0].code: R
 
 
 == fsh-generated/resources/QuestionnaireResponse-ExampleCabinCrewMedicalReportResponse.json ==
-INFORMATION: QuestionnaireResponse/ExampleCabinCrewMedicalReportResponse: QuestionnaireResponse.item[3].item[0].answer[0].value.ofType(Coding): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-cabin-crew|0.2.0
+INFORMATION: QuestionnaireResponse/ExampleCabinCrewMedicalReportResponse: QuestionnaireResponse.item[3].item[0].answer[0].value.ofType(Coding): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-cabin-crew|0.3.0
 
 
 == fsh-generated/resources/QuestionnaireResponse-ExampleExaminationReportLaplResponse.json ==
@@ -399,14 +399,14 @@ WARNING: StructureDefinition.where(url = 'https://aeromedical-fhir.org/ig/easa/S
 
 
 == fsh-generated/resources/StructureDefinition-aeromedical-document.json ==
-INFORMATION: StructureDefinition/aeromedical-document: StructureDefinition.snapshot.element[16].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind|0.2.0
-INFORMATION: StructureDefinition/aeromedical-document: StructureDefinition.snapshot.element[64].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
-INFORMATION: StructureDefinition/aeromedical-document: StructureDefinition.snapshot.element[81].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
-INFORMATION: StructureDefinition/aeromedical-document: StructureDefinition.snapshot.element[95].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
-INFORMATION: StructureDefinition/aeromedical-document: StructureDefinition.differential.element[8].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind|0.2.0
-INFORMATION: StructureDefinition/aeromedical-document: StructureDefinition.differential.element[16].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
-INFORMATION: StructureDefinition/aeromedical-document: StructureDefinition.differential.element[23].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
-INFORMATION: StructureDefinition/aeromedical-document: StructureDefinition.differential.element[25].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+INFORMATION: StructureDefinition/aeromedical-document: StructureDefinition.snapshot.element[16].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind|0.3.0
+INFORMATION: StructureDefinition/aeromedical-document: StructureDefinition.snapshot.element[64].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.3.0
+INFORMATION: StructureDefinition/aeromedical-document: StructureDefinition.snapshot.element[81].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.3.0
+INFORMATION: StructureDefinition/aeromedical-document: StructureDefinition.snapshot.element[95].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.3.0
+INFORMATION: StructureDefinition/aeromedical-document: StructureDefinition.differential.element[8].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind|0.3.0
+INFORMATION: StructureDefinition/aeromedical-document: StructureDefinition.differential.element[16].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.3.0
+INFORMATION: StructureDefinition/aeromedical-document: StructureDefinition.differential.element[23].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.3.0
+INFORMATION: StructureDefinition/aeromedical-document: StructureDefinition.differential.element[25].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.3.0
 INFORMATION: StructureDefinition/aeromedical-document: StructureDefinition.differential.element[14].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 WARNING: StructureDefinition/aeromedical-document: StructureDefinition.snapshot.element[0].constraint[5]: pnc-report: The left side is inherently a collection, and so the expression 'extension.where(url.endsWith('/aeromedical-document-type')).value = 'cabin-crew-medical-report'' may fail or return false if there is more than one item in the content being evaluated
 WARNING: StructureDefinition/aeromedical-document: StructureDefinition.snapshot.element[0].constraint[6]: pnc-outcome-fit-or-unfit: The left side is inherently a collection, and so the expression 'code.coding.code = 'fitness'' may fail or return false if there is more than one item in the content being evaluated
@@ -431,8 +431,8 @@ INFORMATION: StructureDefinition/aeromedical-document: StructureDefinition.snaps
 
 
 == fsh-generated/resources/StructureDefinition-aeromedical-exam-report.json ==
-INFORMATION: StructureDefinition/aeromedical-exam-report: StructureDefinition.snapshot.element[14].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind|0.2.0
-INFORMATION: StructureDefinition/aeromedical-exam-report: StructureDefinition.differential.element[4].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind|0.2.0
+INFORMATION: StructureDefinition/aeromedical-exam-report: StructureDefinition.snapshot.element[14].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind|0.3.0
+INFORMATION: StructureDefinition/aeromedical-exam-report: StructureDefinition.differential.element[4].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind|0.3.0
 
 
 == fsh-generated/resources/StructureDefinition-aeromedical-examination-type.json ==
@@ -455,8 +455,8 @@ INFORMATION: StructureDefinition/aeromedical-examiner: StructureDefinition.snaps
 INFORMATION: StructureDefinition/aeromedical-examiner: StructureDefinition.snapshot.element[22].extension[0].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/aeromedical-examiner: StructureDefinition.snapshot.element[22].extension[1].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/aeromedical-examiner: StructureDefinition.snapshot.element[22].extension[2].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
-INFORMATION: StructureDefinition/aeromedical-examiner: StructureDefinition.snapshot.element[39].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-role|0.2.0
-INFORMATION: StructureDefinition/aeromedical-examiner: StructureDefinition.differential.element[5].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-role|0.2.0
+INFORMATION: StructureDefinition/aeromedical-examiner: StructureDefinition.snapshot.element[39].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-role|0.3.0
+INFORMATION: StructureDefinition/aeromedical-examiner: StructureDefinition.differential.element[5].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-role|0.3.0
 INFORMATION: StructureDefinition/aeromedical-examiner: StructureDefinition.differential.element[2].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: StructureDefinition/aeromedical-examiner: StructureDefinition.snapshot.element[26].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 
@@ -537,8 +537,8 @@ INFORMATION: StructureDefinition/aviation-authority: StructureDefinition.snapsho
 
 
 == fsh-generated/resources/StructureDefinition-fitness-assessment.json ==
-INFORMATION: StructureDefinition/fitness-assessment: StructureDefinition.snapshot.element[18].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
-INFORMATION: StructureDefinition/fitness-assessment: StructureDefinition.differential.element[7].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+INFORMATION: StructureDefinition/fitness-assessment: StructureDefinition.snapshot.element[18].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.3.0
+INFORMATION: StructureDefinition/fitness-assessment: StructureDefinition.differential.element[7].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.3.0
 
 
 == fsh-generated/resources/StructureDefinition-form-item.json ==

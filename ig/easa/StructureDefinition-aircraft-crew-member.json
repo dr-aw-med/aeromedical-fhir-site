@@ -10,11 +10,11 @@
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:2.25.337946871179614059502958299119580988825.42.13"
   }],
-  "version" : "0.2.0",
+  "version" : "0.3.0",
   "name" : "AircraftCrewMember",
   "title" : "Aircraft Crew Member",
   "status" : "draft",
-  "date" : "2026-12-01T22:03:34+00:00",
+  "date" : "2026-12-01T22:33:49+00:00",
   "publisher" : "Medcore SAS",
   "description" : "Applicant or certificate holder — pilot, air traffic controller or cabin crew member — subject to an\naeromedical fitness assessment.\n\nDerives from `Patient-uv-ips`: the identity constraints of the international patient summary\nare those the authority needs, and deriving from it makes the data reusable by\nany system that already reads the IPS.",
   "fhirVersion" : "4.0.1",

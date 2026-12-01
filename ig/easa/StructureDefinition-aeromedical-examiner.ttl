@@ -18,13 +18,13 @@
      fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
      fhir:Identifier.value [ fhir:value "urn:oid:2.25.337946871179614059502958299119580988825.42.9" ]
   ] ;
-  fhir:StructureDefinition.version [ fhir:value "0.2.0"] ;
+  fhir:StructureDefinition.version [ fhir:value "0.3.0"] ;
   fhir:StructureDefinition.name [ fhir:value "AeromedicalExaminer"] ;
   fhir:StructureDefinition.title [ fhir:value "Aeromedical Examiner (AME) or medical assessor"] ;
   fhir:StructureDefinition.status [ fhir:value "draft"] ;
-  fhir:StructureDefinition.date [ fhir:value "2026-12-01T22:03:34+00:00"^^xsd:dateTime] ;
+  fhir:StructureDefinition.date [ fhir:value "2026-12-01T22:33:49+00:00"^^xsd:dateTime] ;
   fhir:StructureDefinition.publisher [ fhir:value "Medcore SAS"] ;
-  fhir:StructureDefinition.description [ fhir:value "Physician who conducts the assessment or who issues the document: AME (MED.D.011), physician of an AeMC,\nauthorised general medical practitioner (GMP, MED.D.035), occupational health medical practitioner (OHMP, MED.D.040), or\n**medical assessor of the licensing authority** — the term of the text, used 67 times in\nPart-MED.\n\n🔑 **No extension for the authorisation.** `Practitioner.qualification` already carries everything\nneeded: `code` (what is authorised), `identifier` (the number of the AME\ncertificate), `period` (its validity — 3 years at most, MED.D.030) and `issuer` (the competent\nauthority). The previous version duplicated it as an extension, hence a second source\nof truth."] ;
+  fhir:StructureDefinition.description [ fhir:value "Physician who conducts the assessment or who issues the document: AME (MED.D.011), physician of an AeMC,\nauthorised general medical practitioner (GMP, MED.D.035), occupational health medical practitioner (OHMP, MED.D.040), or\n**medical assessor of the licensing authority** — the term of the text, used 67 times in\nPart-MED.\n\n**No extension for the authorisation.** `Practitioner.qualification` already carries everything\nneeded: `code` (what is authorised), `identifier` (the number of the AME\ncertificate), `period` (its validity — 3 years at most, MED.D.030) and `issuer` (the competent\nauthority). The previous version duplicated it as an extension, hence a second source\nof truth."] ;
   fhir:StructureDefinition.fhirVersion [ fhir:value "4.0.1"] ;
   fhir:StructureDefinition.mapping [
      fhir:index 0 ;

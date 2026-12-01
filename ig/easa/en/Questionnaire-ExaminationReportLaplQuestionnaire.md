@@ -1,4 +1,4 @@
-# Medical examination report form for LAPL applicants - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# Medical examination report form for LAPL applicants - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## Questionnaire: Medical examination report form for LAPL applicants 
 
@@ -32,13 +32,13 @@
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:2.25.337946871179614059502958299119580988825.35.4"
   }],
-  "version" : "0.2.0",
+  "version" : "0.3.0",
   "name" : "ExaminationReportLapl",
   "title" : "Medical examination report form for LAPL applicants",
   "status" : "draft",
   "experimental" : false,
   "subjectType" : ["Patient"],
-  "date" : "2026-12-01T22:03:34+00:00",
+  "date" : "2026-12-01T22:33:49+00:00",
   "publisher" : "Medcore SAS",
   "description" : "LAPL variant of the medical examination report. Differences from classes 1, 2 and 3: 225 \"Psychiatric\", no 236a, AME/GMP at items 247 and 249.",
   "copyright" : "Form wording © European Union Aviation Safety Agency (EASA). Reproduction authorised, provided the source is acknowledged. Source: Easy Access Rules for Aircrew (Regulation (EU) No 1178/2011), AMC1 ARA.MED.135(b);(c), November 2025.",

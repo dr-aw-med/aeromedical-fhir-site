@@ -16,11 +16,11 @@ referral file (designated medical assessor).">Extension</a><a name="Extension"> 
     <system value="urn:ietf:rfc:3986"/>
     <value value="urn:oid:2.25.337946871179614059502958299119580988825.42.15"/>
   </identifier>
-  <version value="0.2.0"/>
+  <version value="0.3.0"/>
   <name value="DisclosureLevel"/>
   <title value="Disclosure Level"/>
   <status value="draft"/>
-  <date value="2026-12-01T22:03:34+00:00"/>
+  <date value="2026-12-01T22:33:49+00:00"/>
   <publisher value="Medcore SAS"/>
   <description value="Disclosure level, and therefore recipient. Three levels: EAMR notification (class 1&#xA;only, no medical data), certificate or report (licensing authority; competent authority for the cabin crew report),&#xA;referral file (designated medical assessor)."/>
   <fhirVersion value="4.0.1"/>

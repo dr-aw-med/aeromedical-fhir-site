@@ -1,4 +1,4 @@
-# NEGATIVE — certificate with an additional section carrying a Condition (must fail) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# NEGATIVE — certificate with an additional section carrying a Condition (must fail) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## Example Composition: NEGATIVE — certificate with an additional section carrying a Condition (must fail)
 

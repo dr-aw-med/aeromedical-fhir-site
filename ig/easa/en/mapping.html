@@ -6,7 +6,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Examination form items - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0</title>
+    <title>Examination form items - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -58,7 +58,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED)</span>
             <br/>
-            <span style="display:inline-block;">0.2.0 - ci-build
+            <span style="display:inline-block;">0.3.0 - ci-build
 
 
             </span>
@@ -154,7 +154,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) - Local Development build (v0.2.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://aeromedical-fhir.org/ig/easa/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) - Local Development build (v0.3.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://aeromedical-fhir.org/ig/easa/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Examination form items</h2>
   
 
@@ -236,7 +236,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   </tbody>
 </table>
 
-<p>🔑 <strong>What to retain for the model</strong>: an item number designates the same item in the three forms, which justifies the single <code class="language-plaintext highlighter-rouge">FormItem</code> extension. But <strong>236a exists on the pilot side only</strong>, and the label of 225 depends on the form. <strong>245 and 246 exist in none of the three.</strong> And 313 is outside the 2xx sequence because it is <strong>borrowed from the ophthalmology form</strong> (series 301-323 of <code class="language-plaintext highlighter-rouge">GM1 ARA.MED.135(b);(c)</code>, where "(313) Colour perception" also appears): it is the official numbering, not a typo. The 4xx series is that of the otorhinolaryngology form.</p>
+<p><strong>What to retain for the model</strong>: an item number designates the same item in the three forms, which justifies the single <code class="language-plaintext highlighter-rouge">FormItem</code> extension. But <strong>236a exists on the pilot side only</strong>, and the label of 225 depends on the form. <strong>245 and 246 exist in none of the three.</strong> And 313 is outside the 2xx sequence because it is <strong>borrowed from the ophthalmology form</strong> (series 301-323 of <code class="language-plaintext highlighter-rouge">GM1 ARA.MED.135(b);(c)</code>, where "(313) Colour perception" also appears): it is the official numbering, not a typo. The 4xx series is that of the otorhinolaryngology form.</p>
 
 <h4 id="no-loinc-code-on-this-page">No LOINC code on this page</h4>
 
@@ -252,7 +252,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 | <strong>201</strong> | "EXAMINATION CATEGORY – Tick appropriate box. Initial – Initial examination for either LAPL, class 1, 2 or 3; also initial examination for upgrading from LAPL to class 2, or from class 2 to 1 (insert ‘upgrading’ in box 248). …" | <code class="language-plaintext highlighter-rouge">ExaminationType</code> (extension of <code class="language-plaintext highlighter-rouge">FitnessAssessment</code> and <code class="language-plaintext highlighter-rouge">AeromedicalExamReport</code>): <code class="language-plaintext highlighter-rouge">initial</code>, <code class="language-plaintext highlighter-rouge">revalidation</code>, <code class="language-plaintext highlighter-rouge">renewal</code>, <code class="language-plaintext highlighter-rouge">special-referral</code>: the four boxes of the form, and "Extended Renewal/Revalidation" is not one of them — see gap no. 2 |
 | <strong>202</strong> | "HEIGHT – Measure height, without shoes, in centimetres to nearest cm." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code>, <code class="language-plaintext highlighter-rouge">valueQuantity</code> in cm |
 | <strong>203</strong> | "WEIGHT – Measure weight, in indoor clothes, in kilograms to nearest kg." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code>, <code class="language-plaintext highlighter-rouge">valueQuantity</code> in kg |
-| <strong>204</strong> | "COLOUR EYE – State colour of applicant’s eyes from the following list: brown, blue, green, hazel, grey, multi." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code>, value taken from the closed list of the instruction — 🔑 identification data, not fitness data |
+| <strong>204</strong> | "COLOUR EYE – State colour of applicant’s eyes from the following list: brown, blue, green, hazel, grey, multi." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code>, value taken from the closed list of the instruction — identification data, not fitness data |
 | <strong>205</strong> | "COLOUR HAIR – State colour of applicant’s hair from the following list: brown, black, red, fair, bald." | idem 204 |
 | <strong>206</strong> | "BLOOD PRESSURE – Blood pressure readings should be recorded as Phase 1 for Systolic pressure and Phase 5 for Diastolic pressure. The applicant should be seated and rested. Recordings in mm Hg." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code> with two <code class="language-plaintext highlighter-rouge">component</code> (systolic, diastolic), mm Hg |
 | <strong>207</strong> | "PULSE (RESTING) – The pulse rate should be recorded in beats per minute and the rhythm should be recorded as regular or irregular. Further comments if necessary may be written in section 228, 248 or separately." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code>: rate (<code class="language-plaintext highlighter-rouge">component</code>, /min) and rhythm (<code class="language-plaintext highlighter-rouge">component</code>, regular / irregular) |
@@ -291,7 +291,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 | <strong>237</strong> | "HAEMOGLOBIN – Enter actual haemoglobin test result and state units used. Then state whether normal value or not, by ticking appropriate box." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code>, <code class="language-plaintext highlighter-rouge">valueQuantity</code> with the declared unit |
 | <strong>238–244</strong> | "ACCOMPANYING REPORTS – One box opposite each of these sections must be ticked. If the test is not required and has not been performed, then tick the NOT PERFORMED box. If the test has been performed (whether required or on …" | one <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code> per attached report: not performed / normal / abnormal |
 | <strong>247</strong> | "AME RECOMMENDATION – The applicant’s name, date of birth and reference number, should be entered here in block capitals. The applicable class of medical certificate should be indicated by a tick in the appropriate box. If a fit …" | <code class="language-plaintext highlighter-rouge">FitnessAssessment.valueCodeableConcept</code> (outcome) + <code class="language-plaintext highlighter-rouge">AeromedicalValidity</code> per class — ⚠️ see gap no. 4 |
-| <strong>248</strong> | "COMMENTS, LIMITATIONS, ETC. – The AME’s findings and assessment of any abnormality in the history or examination, should be entered here. The AME should also state any limitation required." | <code class="language-plaintext highlighter-rouge">limitations</code> section of the document — 🔑 <strong>the only place</strong> where the limitation codes live |
+| <strong>248</strong> | "COMMENTS, LIMITATIONS, ETC. – The AME’s findings and assessment of any abnormality in the history or examination, should be entered here. The AME should also state any limitation required." | <code class="language-plaintext highlighter-rouge">limitations</code> section of the document — <strong>the only place</strong> where the limitation codes live |
 | <strong>249</strong> | "AME DETAILS – The AME should sign the declaration, complete his or her name and address in block capitals, contact details and lastly stamp the relevant section with his or her designated AME stamp incorporating his or her AME …" | <code class="language-plaintext highlighter-rouge">AeromedicalExaminer</code> (qualification <code class="language-plaintext highlighter-rouge">ameCertificate</code>) and <code class="language-plaintext highlighter-rouge">Composition.attester</code> |
 | <strong>250</strong> | "PLACE AND DATE – The place (town or city) and the date of examination should be entered here. The date of examination is the date of the general examination and not the date of finalisation of the form. If the medical examination …" | <code class="language-plaintext highlighter-rouge">FitnessAssessment.effectiveDateTime</code> (date of the general examination, not of the finalisation); place: <code class="language-plaintext highlighter-rouge">ExaminationEvent.place</code> |
 <!-- /GÉNÉRÉ:items --></p>
@@ -331,9 +331,9 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
           IG © 2026+ Medcore SAS.  
-          Package org.aeromedical-fhir.easa#0.2.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package org.aeromedical-fhir.easa#0.3.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-01 22:03:00 +0000">
+  <span title="2026-12-01 22:33:00 +0000">
     2026-12-01
   </span>
 

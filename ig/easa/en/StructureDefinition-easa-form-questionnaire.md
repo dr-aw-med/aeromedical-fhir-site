@@ -1,4 +1,4 @@
-# EASA Form Questionnaire - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# EASA Form Questionnaire - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## Resource Profile: EASA Form Questionnaire 
 
@@ -29,11 +29,11 @@ Other representations of profile: [CSV](../StructureDefinition-easa-form-questio
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:2.25.337946871179614059502958299119580988825.42.16"
   }],
-  "version" : "0.2.0",
+  "version" : "0.3.0",
   "name" : "EasaFormQuestionnaire",
   "title" : "EASA Form Questionnaire",
   "status" : "draft",
-  "date" : "2026-12-01T22:03:34+00:00",
+  "date" : "2026-12-01T22:33:49+00:00",
   "publisher" : "Medcore SAS",
   "description" : "An EASA form described as a `Questionnaire`: `linkId` = box number, verbatim\nlabel, and each question either **coded** (`item.code`) or **marked as not coded**\n(`ItemCodingStatus`).",
   "fhirVersion" : "4.0.1",

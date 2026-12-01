@@ -1,4 +1,4 @@
-# Aeromedical Document Status (code system) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# Aeromedical Document Status (code system) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## CodeSystem: Aeromedical Document Status (code system) 
 
@@ -23,12 +23,12 @@ This Code system is referenced in the definition of the following value sets:
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:2.25.337946871179614059502958299119580988825.16.3"
   }],
-  "version" : "0.2.0",
+  "version" : "0.3.0",
   "name" : "DocumentStatusCS",
   "title" : "Aeromedical Document Status (code system)",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-01T22:03:34+00:00",
+  "date" : "2026-12-01T22:33:49+00:00",
   "publisher" : "Medcore SAS",
   "description" : "Status of the fitness document. Values taken from ARA.MED.160(b)(2).",
   "caseSensitive" : true,

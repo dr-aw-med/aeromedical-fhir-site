@@ -1,4 +1,4 @@
-# Limitation Presence - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# Limitation Presence - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## Extension: Limitation Presence 
 
@@ -34,13 +34,13 @@ Other representations of profile: [CSV](../StructureDefinition-limitation-presen
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:2.25.337946871179614059502958299119580988825.42.22"
   }],
-  "version" : "0.2.0",
+  "version" : "0.3.0",
   "name" : "LimitationPresence",
   "title" : "Limitation Presence",
   "status" : "draft",
-  "date" : "2026-12-01T22:03:34+00:00",
+  "date" : "2026-12-01T22:33:49+00:00",
   "publisher" : "Medcore SAS",
-  "description" : "Presence of a limitation, as a boolean, **without the limitation itself**.\n\n🔑 It is the only limitation element that the EAMR notification carries, and it is a\nrequirement, not a design choice: ARA.MED.160(b)(2) transmits only the \"status of\nlimitations\", and EDPS notification 2016-0271 specifies \"details of the limitations\nwill not be recorded in the EAMR\".",
+  "description" : "Presence of a limitation, as a boolean, **without the limitation itself**.\n\nIt is the only limitation element that the EAMR notification carries, and it is a\nrequirement, not a design choice: ARA.MED.160(b)(2) transmits only the \"status of\nlimitations\", and EDPS notification 2016-0271 specifies \"details of the limitations\nwill not be recorded in the EAMR\".",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "rim",
@@ -61,7 +61,7 @@ Other representations of profile: [CSV](../StructureDefinition-limitation-presen
       "id" : "Extension",
       "path" : "Extension",
       "short" : "Limitation Presence",
-      "definition" : "Presence of a limitation, as a boolean, **without the limitation itself**.\n\n🔑 It is the only limitation element that the EAMR notification carries, and it is a\nrequirement, not a design choice: ARA.MED.160(b)(2) transmits only the \"status of\nlimitations\", and EDPS notification 2016-0271 specifies \"details of the limitations\nwill not be recorded in the EAMR\"."
+      "definition" : "Presence of a limitation, as a boolean, **without the limitation itself**.\n\nIt is the only limitation element that the EAMR notification carries, and it is a\nrequirement, not a design choice: ARA.MED.160(b)(2) transmits only the \"status of\nlimitations\", and EDPS notification 2016-0271 specifies \"details of the limitations\nwill not be recorded in the EAMR\"."
     },
     {
       "id" : "Extension.extension",

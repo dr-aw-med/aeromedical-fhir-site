@@ -1,4 +1,4 @@
-# Example — class 1 medical certificate ("certificate" level) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# Example — class 1 medical certificate ("certificate" level) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## Example Composition: Example — class 1 medical certificate ("certificate" level)
 

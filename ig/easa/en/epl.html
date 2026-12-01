@@ -6,7 +6,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Electronic personnel licence (XVa-XVd) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0</title>
+    <title>Electronic personnel licence (XVa-XVd) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -58,7 +58,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED)</span>
             <br/>
-            <span style="display:inline-block;">0.2.0 - ci-build
+            <span style="display:inline-block;">0.3.0 - ci-build
 
 
             </span>
@@ -154,7 +154,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) - Local Development build (v0.2.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://aeromedical-fhir.org/ig/easa/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) - Local Development build (v0.3.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://aeromedical-fhir.org/ig/easa/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Electronic personnel licence (XVa-XVd)</h2>
   
 
@@ -196,7 +196,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>Cabin crew are not concerned: <strong>inferred</strong>, not read. The NPA contains no occurrence of "cabin crew"; the inference rests on the fact that cabin crew hold an <strong>attestation</strong> and not a licence ("This Part establishes the requirements for the issue of cabin crew attestations", <em>Easy Access Rules for Aircrew</em>, Regulation (EU) No 1178/2011, Nov 2025, Annex V (Part-CC), <a href="https://www.easa.europa.eu/en/downloads/115485/en">https://www.easa.europa.eu/en/downloads/115485/en</a>).</p>
 
-<p>🔑 Three medical data items, then, according to the NPA's quotation of Annex 1: the <strong>class</strong>, the <strong>expiry date</strong>, and <strong>the limitations that the authority deems relevant</strong>. No diagnosis, no examination result. In this guide, these are the elements of the <code class="language-plaintext highlighter-rouge">certificate</code> level: <code class="language-plaintext highlighter-rouge">AeromedicalClass</code>, <code class="language-plaintext highlighter-rouge">AeromedicalValidity</code>, the <code class="language-plaintext highlighter-rouge">limitations</code> section.</p>
+<p>Three medical data items, then, according to the NPA's quotation of Annex 1: the <strong>class</strong>, the <strong>expiry date</strong>, and <strong>the limitations that the authority deems relevant</strong>. No diagnosis, no examination result. In this guide, these are the elements of the <code class="language-plaintext highlighter-rouge">certificate</code> level: <code class="language-plaintext highlighter-rouge">AeromedicalClass</code>, <code class="language-plaintext highlighter-rouge">AeromedicalValidity</code>, the <code class="language-plaintext highlighter-rouge">limitations</code> section.</p>
 
 <p>⚠️ This is a <strong>proposal</strong>: the NPA is not an adopted text.</p>
 
@@ -222,7 +222,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <tr>
       <td>XVa</td>
       <td>"Class (1, 2 or 3);"</td>
-      <td><code class="language-plaintext highlighter-rouge">AeromedicalClass</code> for classes 1, 2 and 3. 🔴 <strong>The LAPL and cabin crew have no XVa value</strong>: the item provides for only three, and no code is forced here</td>
+      <td><code class="language-plaintext highlighter-rouge">AeromedicalClass</code> for classes 1, 2 and 3. <strong>The LAPL and cabin crew have no XVa value</strong>: the item provides for only three, and no code is forced here</td>
     </tr>
     <tr>
       <td>XVb</td>
@@ -272,9 +272,9 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
           IG © 2026+ Medcore SAS.  
-          Package org.aeromedical-fhir.easa#0.2.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package org.aeromedical-fhir.easa#0.3.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-01 22:03:00 +0000">
+  <span title="2026-12-01 22:33:00 +0000">
     2026-12-01
   </span>
 

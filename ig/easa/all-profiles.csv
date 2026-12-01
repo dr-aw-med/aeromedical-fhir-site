@@ -1,7 +1,7 @@
 "Profile","Id","Path","Slice Name","Alias(s)","Label","Min","Max","Must Support?","Is Modifier?","Is Summary?","Type(s)","Short","Definition","Comments","Requirements","Default Value","Meaning When Missing","Fixed Value","Pattern","Example","Minimum Value","Maximum Value","Maximum Length","Binding Strength","Binding Description","Binding Value Set","Code","Slicing Discriminator","Slicing Description","Slicing Ordered","Slicing Rules","Base Path","Base Min","Base Max","Condition(s)","Constraint(s)"
 "adverse-decision-presence","Extension","Extension","","","",0,*,"","","","","Adverse Decision Presence","Existence of a denial, a suspension or a revocation, **without the reason**.
 
-🔑 Same reason: ARA.MED.160(b)(2) transmits the ""status of that certificate (new,
+Same reason: ARA.MED.160(b)(2) transmits the ""status of that certificate (new,
 released, suspended or revoked)"", and the EDPS notification specifies ""reasons for which a
 medical certificate has been denied, suspended or revoked will not be recorded in the
 EAMR"".
@@ -92,7 +92,7 @@ ext-1:Must have either extensions or value[x], not both {extension.exists() != v
 "aeromedical-document-status-ext","Extension.value[x]","Extension.value[x]","","","",0,1,"","","","code","Value of extension","Value of extension - must be one of a constrained set of the data types (see [Extensibility](http://hl7.org/fhir/R4/extensibility.html) for a list).","","","","","","","","","",,"required","","https://aeromedical-fhir.org/ig/easa/ValueSet/aeromedical-document-status-vs","",,,,"Extension.value[x]",0,1,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}"
 "aeromedical-document-type","Extension","Extension","","","",0,*,"","","","","Aeromedical Document Type","Nature of the document: medical certificate, or cabin crew medical report (MED.C.030).
 
-🔑 **Determined by the class, not chosen.** Classes 1, 2, 3 and LAPL → certificate;
+**Determined by the class, not chosen.** Classes 1, 2, 3 and LAPL → certificate;
 cabin crew → report. An invariant of the profile checks it.","","","","","","","","","",,,,,"",,,,"Extension",0,*,"ele-1","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
 ext-1:Must have either extensions or value[x], not both {extension.exists() != value.exists()}"
 "aeromedical-document-type","Extension.id","Extension.id","","","",0,1,"","","","string","Unique id for inter-element referencing","Unique id for the element within a resource (for internal references). This may be any string value that does not contain spaces.","","","","","","","","","",,,,,"",,,,"Element.id",0,1,"",""
@@ -128,7 +128,7 @@ contained resources","",0,*,"","","","Resource","Contained, inline Resources","T
 ext-1:Must have either extensions or value[x], not both {extension.exists() != value.exists()}"
 "aeromedical-document","Composition.extension:documentType","Composition.extension","documentType","","",1,1,"","","","Extension {https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document-type}","Aeromedical Document Type","Nature of the document: medical certificate, or cabin crew medical report (MED.C.030).
 
-🔑 **Determined by the class, not chosen.** Classes 1, 2, 3 and LAPL → certificate;
+**Determined by the class, not chosen.** Classes 1, 2, 3 and LAPL → certificate;
 cabin crew → report. An invariant of the profile checks it.","","","","","","","","","",,,,,"",,,,"DomainResource.extension",0,*,"ele-1","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
 ext-1:Must have either extensions or value[x], not both {extension.exists() != value.exists()}"
 "aeromedical-document","Composition.extension:disclosureLevel","Composition.extension","disclosureLevel","","",1,1,"","","","Extension {https://aeromedical-fhir.org/ig/easa/StructureDefinition/disclosure-level}","Disclosure Level","Disclosure level, and therefore recipient. Three levels: EAMR notification (class 1
@@ -141,7 +141,7 @@ is determined.","","","","","","","","","",,,,,"",,,,"DomainResource.extension",
 ext-1:Must have either extensions or value[x], not both {extension.exists() != value.exists()}"
 "aeromedical-document","Composition.extension:validity","Composition.extension","validity","","",0,*,"","","","Extension {https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-validity}","One entry per class covered — ARA.MED.130(a)(9) provides for up to four","A validity period, for ONE class.
 
-🔴 **Repeatable, and it is the official format that requires it.** `ARA.MED.130(a)(9)` asks for
+**Repeatable, and it is the official format that requires it.** `ARA.MED.130(a)(9)` asks for
 the expiry date ""for: (i) Class 1, (ii) **Class 1 single-pilot commercial
 operations carrying passengers**, (iii) Class 2, (iv) LAPL"" — that is, up to **four**
 dates on a single certificate, one of them for the single-pilot commercial case, which is
@@ -153,12 +153,12 @@ one class, each with its validity.","","","","","","","","","",,,,,"",,,,"Domain
 ext-1:Must have either extensions or value[x], not both {extension.exists() != value.exists()}"
 "aeromedical-document","Composition.extension:examination","Composition.extension","examination","","",0,1,"","","","Extension {https://aeromedical-fhir.org/ig/easa/StructureDefinition/examination-event}","Examination Event","Place of the examination — required by ARA.MED.160(b)(2) for the EAMR notification, and by ARA.MED.130(a)(10) on the certificate.
 
-🔑 **The State of the assessment** (`state`) is an element separate from the place (`place`, a string) — editor's decision (Medcore SAS),
+**The State of the assessment** (`state`) is an element separate from the place (`place`, a string) — editor's decision (Medcore SAS),
 25 November 2026, an element common to pilots and cabin crew. AMC1 MED.C.030(b)(1): ""The
 State where the aero-medical assessment of the Cabin Crew Attestation (CCA) applicant/holder was
 conducted (I)"".
 
-🔑 **Confirmed by editor's decision (Medcore SAS), 26 November 2026**: `state` is the State in which the certificate was
+**Confirmed by editor's decision (Medcore SAS), 26 November 2026**: `state` is the State in which the certificate was
 made, the State of the assessment, for pilots as for cabin crew.
 
 ⚠️ **Still open: item (I) of the pilot certificate does not say the same thing.** ARA.MED.130(a)(1)
@@ -300,7 +300,7 @@ ext-1:Must have either extensions or value[x], not both {extension.exists() != v
 "aeromedical-document","Composition.section:limitations.extension:limitation","Composition.section.extension","limitation","","",0,*,"","","","Extension {https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-limitation}","Aeromedical Limitation","A limitation borne by the document. The code comes from the official list of the regulation
 applicable to the class — three lists, see `LimitationAnyVS`.
 
-🔑 **Set in ONE place only**: the ""limitations"" section of the document. The previous
+**Set in ONE place only**: the ""limitations"" section of the document. The previous
 version set it on `Composition` AND on `ClinicalImpression`, that is, two sources of
 truth for the same fact.
 
@@ -311,14 +311,14 @@ ARA.MED.160(b)(2), and ""details of the limitations will not be recorded in the 
 ext-1:Must have either extensions or value[x], not both {extension.exists() != value.exists()}"
 "aeromedical-document","Composition.section:limitations.extension:limitationPresence","Composition.section.extension","limitationPresence","","",0,1,"","","","Extension {https://aeromedical-fhir.org/ig/easa/StructureDefinition/limitation-presence}","Limitation Presence","Presence of a limitation, as a boolean, **without the limitation itself**.
 
-🔑 It is the only limitation element that the EAMR notification carries, and it is a
+It is the only limitation element that the EAMR notification carries, and it is a
 requirement, not a design choice: ARA.MED.160(b)(2) transmits only the ""status of
 limitations"", and EDPS notification 2016-0271 specifies ""details of the limitations
 will not be recorded in the EAMR"".","","","","","","","","","",,,,,"",,,,"Element.extension",0,*,"ele-1","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
 ext-1:Must have either extensions or value[x], not both {extension.exists() != value.exists()}"
 "aeromedical-document","Composition.section:limitations.extension:adverseDecisionPresence","Composition.section.extension","adverseDecisionPresence","","",0,1,"","","","Extension {https://aeromedical-fhir.org/ig/easa/StructureDefinition/adverse-decision-presence}","Adverse Decision Presence","Existence of a denial, a suspension or a revocation, **without the reason**.
 
-🔑 Same reason: ARA.MED.160(b)(2) transmits the ""status of that certificate (new,
+Same reason: ARA.MED.160(b)(2) transmits the ""status of that certificate (new,
 released, suspended or revoked)"", and the EDPS notification specifies ""reasons for which a
 medical certificate has been denied, suspended or revoked will not be recorded in the
 EAMR"".
@@ -568,7 +568,7 @@ ext-1:Must have either extensions or value[x], not both {extension.exists() != v
 "aeromedical-limitation","Extension","Extension","","","",0,*,"","","","","Aeromedical Limitation","A limitation borne by the document. The code comes from the official list of the regulation
 applicable to the class — three lists, see `LimitationAnyVS`.
 
-🔑 **Set in ONE place only**: the ""limitations"" section of the document. The previous
+**Set in ONE place only**: the ""limitations"" section of the document. The previous
 version set it on `Composition` AND on `ClinicalImpression`, that is, two sources of
 truth for the same fact.
 
@@ -685,7 +685,7 @@ ext-1:Must have either extensions or value[x], not both {extension.exists() != v
 "aeromedical-observation","Observation.extension:formItem","Observation.extension","formItem","","",0,1,"","","","Extension {https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item}","Examination Form Item","The item number of the EASA aero-medical examination form — for example `206` for
 blood pressure.
 
-🔑 **The numbering comes from the FORM, not from the Part-MED text.** The pilot examination
+**The numbering comes from the FORM, not from the Part-MED text.** The pilot examination
 form is in `AMC1 ARA.MED.135(b);(c)` (Part-ARA, Annex VI), that of the controller in
 `AMC1 ATCO.AR.F.020`. Compared item by item (see the `mapping` page): **same numbering**
 201-244, 247-250 and 313 in both, and in the LAPL form. Three differences: `236a`
@@ -795,7 +795,7 @@ The alternate way is to use the value element for actual observations and use th
 "aeromedical-observation","Observation.component.referenceRange","Observation.component.referenceRange","","","",0,*,"","","","","Provides guide for interpretation of component result","Guidance on how to interpret the value by comparison to a normal or recommended range.","Most observations only have one generic reference range. Systems MAY choose to restrict to only supplying the relevant reference range based on knowledge about the patient (e.g., specific to the patient's age, gender, weight and other factors), but this might not be possible or appropriate. Whenever more than one reference range is supplied, the differences between them SHOULD be provided in the reference range and/or age properties.","Knowing what values are considered ""normal"" can help evaluate the significance of a particular result. Need to be able to provide multiple reference ranges for different contexts.","","","","","","","",,,,,"",,,,"Observation.component.referenceRange",0,*,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}"
 "aeromedical-validity","Extension","Extension","","","",0,*,"","","","","Aeromedical Validity","A validity period, for ONE class.
 
-🔴 **Repeatable, and it is the official format that requires it.** `ARA.MED.130(a)(9)` asks for
+**Repeatable, and it is the official format that requires it.** `ARA.MED.130(a)(9)` asks for
 the expiry date ""for: (i) Class 1, (ii) **Class 1 single-pilot commercial
 operations carrying passengers**, (iii) Class 2, (iv) LAPL"" — that is, up to **four**
 dates on a single certificate, one of them for the single-pilot commercial case, which is
@@ -1320,12 +1320,12 @@ Reference {http://hl7.org/fhir/StructureDefinition/Resource|4.0.1}","Actual valu
 "easa-form-questionnaire","Questionnaire.item.item","Questionnaire.item.item","","","",0,*,"","","","","Nested questionnaire items","Text, questions and other groups to be nested beneath a question or group.","There is no specified limit to the depth of nesting.  However, Questionnaire authors are encouraged to consider the impact on the user and user interface of overly deep nesting.","Reports can consist of complex nested groups.","","","","","","","",,,,,"",,,,"Questionnaire.item.item",0,*,"que-1","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}"
 "examination-event","Extension","Extension","","","",0,*,"","","","","Examination Event","Place of the examination — required by ARA.MED.160(b)(2) for the EAMR notification, and by ARA.MED.130(a)(10) on the certificate.
 
-🔑 **The State of the assessment** (`state`) is an element separate from the place (`place`, a string) — editor's decision (Medcore SAS),
+**The State of the assessment** (`state`) is an element separate from the place (`place`, a string) — editor's decision (Medcore SAS),
 25 November 2026, an element common to pilots and cabin crew. AMC1 MED.C.030(b)(1): ""The
 State where the aero-medical assessment of the Cabin Crew Attestation (CCA) applicant/holder was
 conducted (I)"".
 
-🔑 **Confirmed by editor's decision (Medcore SAS), 26 November 2026**: `state` is the State in which the certificate was
+**Confirmed by editor's decision (Medcore SAS), 26 November 2026**: `state` is the State in which the certificate was
 made, the State of the assessment, for pilots as for cabin crew.
 
 ⚠️ **Still open: item (I) of the pilot certificate does not say the same thing.** ARA.MED.130(a)(1)
@@ -1445,7 +1445,7 @@ References: the SIC code is defined by **AMC2 MED.B.001(b)(8)**; the instruction
 condition and any associated instructions"" from the *medical assessor of the applicant's
 licensing authority*.
 
-🔑 **Three elements, all closed — no free string.**
+**Three elements, all closed — no free string.**
 - `limitation`: the SIC code, in `LimitationAnyVS` — the same code as on the certificate,
   not a second copy of the label;
 - the **examination**: the item number of the examination form (201 to 250) when the item exists,
@@ -1556,7 +1556,7 @@ The alternate way is to use the value element for actual observations and use th
 "form-item","Extension","Extension","","","",0,*,"","","","","Examination Form Item","The item number of the EASA aero-medical examination form — for example `206` for
 blood pressure.
 
-🔑 **The numbering comes from the FORM, not from the Part-MED text.** The pilot examination
+**The numbering comes from the FORM, not from the Part-MED text.** The pilot examination
 form is in `AMC1 ARA.MED.135(b);(c)` (Part-ARA, Annex VI), that of the controller in
 `AMC1 ATCO.AR.F.020`. Compared item by item (see the `mapping` page): **same numbering**
 201-244, 247-250 and 313 in both, and in the LAPL form. Three differences: `236a`
@@ -1593,7 +1593,7 @@ ext-1:Must have either extensions or value[x], not both {extension.exists() != v
 "licence-type-ext","Extension.value[x]","Extension.value[x]","","","",0,1,"","","","code","Value of extension","Value of extension - must be one of a constrained set of the data types (see [Extensibility](http://hl7.org/fhir/R4/extensibility.html) for a list).","","","","","","","","","",,"required","","https://aeromedical-fhir.org/ig/easa/ValueSet/licence-type-vs","",,,,"Extension.value[x]",0,1,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}"
 "limitation-presence","Extension","Extension","","","",0,*,"","","","","Limitation Presence","Presence of a limitation, as a boolean, **without the limitation itself**.
 
-🔑 It is the only limitation element that the EAMR notification carries, and it is a
+It is the only limitation element that the EAMR notification carries, and it is a
 requirement, not a design choice: ARA.MED.160(b)(2) transmits only the ""status of
 limitations"", and EDPS notification 2016-0271 specifies ""details of the limitations
 will not be recorded in the EAMR"".","","","","","","","","","",,,,,"",,,,"Extension",0,*,"ele-1","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
@@ -1623,7 +1623,7 @@ References: the SIC code is defined by **AMC2 MED.B.001(b)(8)**; the instruction
 condition and any associated instructions"" from the *medical assessor of the applicant's
 licensing authority*.
 
-🔑 **Three elements, all closed — no free string.**
+**Three elements, all closed — no free string.**
 - `limitation`: the SIC code, in `LimitationAnyVS` — the same code as on the certificate,
   not a second copy of the label;
 - the **examination**: the item number of the examination form (201 to 250) when the item exists,

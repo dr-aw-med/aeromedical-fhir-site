@@ -1,4 +1,4 @@
-# org.aeromedical-fhir.easa#0.2.0: Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED)(en)
+# org.aeromedical-fhir.easa#0.3.0: Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED)(en)
 
 ## Pages
 

@@ -2,7 +2,7 @@
 "Extension","Extension","","","",0,*,"","","","","Aeromedical Limitation","A limitation borne by the document. The code comes from the official list of the regulation
 applicable to the class — three lists, see `LimitationAnyVS`.
 
-🔑 **Set in ONE place only**: the ""limitations"" section of the document. The previous
+**Set in ONE place only**: the ""limitations"" section of the document. The previous
 version set it on `Composition` AND on `ClinicalImpression`, that is, two sources of
 truth for the same fact.
 

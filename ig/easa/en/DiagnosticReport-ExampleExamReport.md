@@ -1,4 +1,4 @@
-# Example — examination report ("referral-file" level only) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# Example — examination report ("referral-file" level only) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## Example DiagnosticReport: Example — examination report ("referral-file" level only)
 

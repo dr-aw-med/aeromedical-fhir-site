@@ -19,13 +19,13 @@
      fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
      fhir:Identifier.value [ fhir:value "urn:oid:2.25.337946871179614059502958299119580988825.42.11" ]
   ] ;
-  fhir:StructureDefinition.version [ fhir:value "0.2.0"] ;
+  fhir:StructureDefinition.version [ fhir:value "0.3.0"] ;
   fhir:StructureDefinition.name [ fhir:value "AeromedicalObservation"] ;
   fhir:StructureDefinition.title [ fhir:value "Aeromedical Observation"] ;
   fhir:StructureDefinition.status [ fhir:value "draft"] ;
-  fhir:StructureDefinition.date [ fhir:value "2026-12-01T22:03:34+00:00"^^xsd:dateTime] ;
+  fhir:StructureDefinition.date [ fhir:value "2026-12-01T22:33:49+00:00"^^xsd:dateTime] ;
   fhir:StructureDefinition.publisher [ fhir:value "Medcore SAS"] ;
-  fhir:StructureDefinition.description [ fhir:value "The result of an item of the aero-medical examination form.\n\n🔑 Derives from no IPS observation profile, and this is deliberate: the observation\nprofiles of IPS 2.0.1 are **specific** — `Observation-results-laboratory-pathology`,\n`Observation-results-radiology`, pregnancy, tobacco, alcohol. None covers a visual\nacuity, an audiometric threshold or an examination category. The base profile\n`Observation` is the right parent, and the observations that DO FALL under an IPS category\n(a laboratory test, for example) can derive from it in a later lot."] ;
+  fhir:StructureDefinition.description [ fhir:value "The result of an item of the aero-medical examination form.\n\nDerives from no IPS observation profile, and this is deliberate: the observation\nprofiles of IPS 2.0.1 are **specific** — `Observation-results-laboratory-pathology`,\n`Observation-results-radiology`, pregnancy, tobacco, alcohol. None covers a visual\nacuity, an audiometric threshold or an examination category. The base profile\n`Observation` is the right parent, and the observations that DO FALL under an IPS category\n(a laboratory test, for example) can derive from it in a later lot."] ;
   fhir:StructureDefinition.fhirVersion [ fhir:value "4.0.1"] ;
   fhir:StructureDefinition.mapping [
      fhir:index -1 ;
@@ -544,7 +544,7 @@
        fhir:ElementDefinition.path [ fhir:value "Observation.extension" ] ;
        fhir:ElementDefinition.sliceName [ fhir:value "formItem" ] ;
        fhir:ElementDefinition.short [ fhir:value "Examination Form Item" ] ;
-       fhir:ElementDefinition.definition [ fhir:value "The item number of the EASA aero-medical examination form — for example `206` for\nblood pressure.\n\n🔑 **The numbering comes from the FORM, not from the Part-MED text.** The pilot examination\nform is in `AMC1 ARA.MED.135(b);(c)` (Part-ARA, Annex VI), that of the controller in\n`AMC1 ATCO.AR.F.020`. Compared item by item (see the `mapping` page): **same numbering**\n201-244, 247-250 and 313 in both, and in the LAPL form. Three differences: `236a`\n(OSA screening) exists on the pilot side only, classes 1-3; the label of 225 varies\n(\"Mental health\" / \"Psychiatric\"); and 245-246 exist nowhere.\n\n⚠️ The previous version based the \"common form\" on box (2) \"Class 1 / Class 2 /\nClass 3\": that is a box of the APPLICATION form (`AMC1 ATCO.AR.F.020`;\nthe ophthalmology and otorhinolaryngology forms have one too), absent from the examination form. And it\npresented these numbers as \"Part-MED examination items\", which is wrong." ] ;
+       fhir:ElementDefinition.definition [ fhir:value "The item number of the EASA aero-medical examination form — for example `206` for\nblood pressure.\n\n**The numbering comes from the FORM, not from the Part-MED text.** The pilot examination\nform is in `AMC1 ARA.MED.135(b);(c)` (Part-ARA, Annex VI), that of the controller in\n`AMC1 ATCO.AR.F.020`. Compared item by item (see the `mapping` page): **same numbering**\n201-244, 247-250 and 313 in both, and in the LAPL form. Three differences: `236a`\n(OSA screening) exists on the pilot side only, classes 1-3; the label of 225 varies\n(\"Mental health\" / \"Psychiatric\"); and 245-246 exist nowhere.\n\n⚠️ The previous version based the \"common form\" on box (2) \"Class 1 / Class 2 /\nClass 3\": that is a box of the APPLICATION form (`AMC1 ATCO.AR.F.020`;\nthe ophthalmology and otorhinolaryngology forms have one too), absent from the examination form. And it\npresented these numbers as \"Part-MED examination items\", which is wrong." ] ;
        fhir:ElementDefinition.min [ fhir:value "0"^^xsd:nonNegativeInteger ] ;
        fhir:ElementDefinition.max [ fhir:value "1" ] ;
        fhir:ElementDefinition.base [

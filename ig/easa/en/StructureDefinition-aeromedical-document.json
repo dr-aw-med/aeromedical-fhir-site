@@ -11,13 +11,13 @@
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:2.25.337946871179614059502958299119580988825.42.6"
   }],
-  "version" : "0.2.0",
+  "version" : "0.3.0",
   "name" : "AeromedicalDocument",
   "title" : "Aeromedical Document",
   "status" : "draft",
-  "date" : "2026-12-01T22:03:34+00:00",
+  "date" : "2026-12-01T22:33:49+00:00",
   "publisher" : "Medcore SAS",
-  "description" : "**A single fitness document profile**, whatever the class and whatever the\ndisclosure level. What varies is carried by three mandatory extensions: the\nclass, the document type, and the level.\n\n🔑 **Does NOT derive from `Composition-uv-ips`, and this must be said.** The IPS profile imposes the\nsections of a patient summary — allergies, medications, problems — none of which makes\nsense on a fitness document, and it requires some of them. Deriving from it would force a\nfitness document to carry empty clinical sections in order to be valid. `Patient`,\n`Practitioner` and `Organization`, for their part, do derive from it: their IPS constraints are\nexactly those the authority needs.\n\n⚠️ **`status` is NOT fixed to `#final`.** The previous version imposed it, making\na corrected document (`amended`) or one issued in error\n(`entered-in-error`) inexpressible — although both states exist in the life of a certificate.",
+  "description" : "**A single fitness document profile**, whatever the class and whatever the\ndisclosure level. What varies is carried by three mandatory extensions: the\nclass, the document type, and the level.\n\n**Does NOT derive from `Composition-uv-ips`, and this must be said.** The IPS profile imposes the\nsections of a patient summary — allergies, medications, problems — none of which makes\nsense on a fitness document, and it requires some of them. Deriving from it would force a\nfitness document to carry empty clinical sections in order to be valid. `Patient`,\n`Practitioner` and `Organization`, for their part, do derive from it: their IPS constraints are\nexactly those the authority needs.\n\n⚠️ **`status` is NOT fixed to `#final`.** The previous version imposed it, making\na corrected document (`amended`) or one issued in error\n(`entered-in-error`) inexpressible — although both states exist in the life of a certificate.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "workflow",
@@ -419,7 +419,7 @@
       "path" : "Composition.extension",
       "sliceName" : "documentType",
       "short" : "Aeromedical Document Type",
-      "definition" : "Nature of the document: medical certificate, or cabin crew medical report (MED.C.030).\n\n🔑 **Determined by the class, not chosen.** Classes 1, 2, 3 and LAPL → certificate;\ncabin crew → report. An invariant of the profile checks it.",
+      "definition" : "Nature of the document: medical certificate, or cabin crew medical report (MED.C.030).\n\n**Determined by the class, not chosen.** Classes 1, 2, 3 and LAPL → certificate;\ncabin crew → report. An invariant of the profile checks it.",
       "min" : 1,
       "max" : "1",
       "base" : {
@@ -530,7 +530,7 @@
       "path" : "Composition.extension",
       "sliceName" : "validity",
       "short" : "One entry per class covered — ARA.MED.130(a)(9) provides for up to four",
-      "definition" : "A validity period, for ONE class.\n\n🔴 **Repeatable, and it is the official format that requires it.** `ARA.MED.130(a)(9)` asks for\nthe expiry date \"for: (i) Class 1, (ii) **Class 1 single-pilot commercial\noperations carrying passengers**, (iii) Class 2, (iv) LAPL\" — that is, up to **four**\ndates on a single certificate, one of them for the single-pilot commercial case, which is\n6 months for holders having reached the age of 40 (MED.A.045(a)(2)(i)) when the general case is 12 months.\n\n⚠️ A cardinality of `1..1` on the class, taken literally, would make this certificate\ninexpressible. The mandate asked for \"a mandatory class field\": it is — at least\none class, each with its validity.",
+      "definition" : "A validity period, for ONE class.\n\n**Repeatable, and it is the official format that requires it.** `ARA.MED.130(a)(9)` asks for\nthe expiry date \"for: (i) Class 1, (ii) **Class 1 single-pilot commercial\noperations carrying passengers**, (iii) Class 2, (iv) LAPL\" — that is, up to **four**\ndates on a single certificate, one of them for the single-pilot commercial case, which is\n6 months for holders having reached the age of 40 (MED.A.045(a)(2)(i)) when the general case is 12 months.\n\n⚠️ A cardinality of `1..1` on the class, taken literally, would make this certificate\ninexpressible. The mandate asked for \"a mandatory class field\": it is — at least\none class, each with its validity.",
       "min" : 0,
       "max" : "*",
       "base" : {
@@ -567,7 +567,7 @@
       "path" : "Composition.extension",
       "sliceName" : "examination",
       "short" : "Examination Event",
-      "definition" : "Place of the examination — required by ARA.MED.160(b)(2) for the EAMR notification, and by ARA.MED.130(a)(10) on the certificate.\n\n🔑 **The State of the assessment** (`state`) is an element separate from the place (`place`, a string) — editor's decision (Medcore SAS),\n25 November 2026, an element common to pilots and cabin crew. AMC1 MED.C.030(b)(1): \"The\nState where the aero-medical assessment of the Cabin Crew Attestation (CCA) applicant/holder was\nconducted (I)\".\n\n🔑 **Confirmed by editor's decision (Medcore SAS), 26 November 2026**: `state` is the State in which the certificate was\nmade, the State of the assessment, for pilots as for cabin crew.\n\n⚠️ **Still open: item (I) of the pilot certificate does not say the same thing.** ARA.MED.130(a)(1)\nwrites \"State where the pilot licence has been issued or applied for (I)\", the State of the licence, not\nthat of the assessment. This element therefore does NOT carry item (I) of the pilot certificate: putting it there\nwould assert what the text does not say. If the State of the licence must appear, it needs its own\nelement, to be decided by the editor (Medcore SAS).",
+      "definition" : "Place of the examination — required by ARA.MED.160(b)(2) for the EAMR notification, and by ARA.MED.130(a)(10) on the certificate.\n\n**The State of the assessment** (`state`) is an element separate from the place (`place`, a string) — editor's decision (Medcore SAS),\n25 November 2026, an element common to pilots and cabin crew. AMC1 MED.C.030(b)(1): \"The\nState where the aero-medical assessment of the Cabin Crew Attestation (CCA) applicant/holder was\nconducted (I)\".\n\n**Confirmed by editor's decision (Medcore SAS), 26 November 2026**: `state` is the State in which the certificate was\nmade, the State of the assessment, for pilots as for cabin crew.\n\n⚠️ **Still open: item (I) of the pilot certificate does not say the same thing.** ARA.MED.130(a)(1)\nwrites \"State where the pilot licence has been issued or applied for (I)\", the State of the licence, not\nthat of the assessment. This element therefore does NOT carry item (I) of the pilot certificate: putting it there\nwould assert what the text does not say. If the State of the licence must appear, it needs its own\nelement, to be decided by the editor (Medcore SAS).",
       "min" : 0,
       "max" : "1",
       "base" : {
@@ -3258,7 +3258,7 @@
       "path" : "Composition.section.extension",
       "sliceName" : "limitation",
       "short" : "Aeromedical Limitation",
-      "definition" : "A limitation borne by the document. The code comes from the official list of the regulation\napplicable to the class — three lists, see `LimitationAnyVS`.\n\n🔑 **Set in ONE place only**: the \"limitations\" section of the document. The previous\nversion set it on `Composition` AND on `ClinicalImpression`, that is, two sources of\ntruth for the same fact.\n\n⚠️ At the `eamr-notification` level, this extension IS NOT used: the EAMR receives\nonly the PRESENCE of a limitation, as a boolean — \"status of limitations\",\nARA.MED.160(b)(2), and \"details of the limitations will not be recorded in the EAMR\"\n(EDPS notification 2016-0271, note \\*\\*).",
+      "definition" : "A limitation borne by the document. The code comes from the official list of the regulation\napplicable to the class — three lists, see `LimitationAnyVS`.\n\n**Set in ONE place only**: the \"limitations\" section of the document. The previous\nversion set it on `Composition` AND on `ClinicalImpression`, that is, two sources of\ntruth for the same fact.\n\n⚠️ At the `eamr-notification` level, this extension IS NOT used: the EAMR receives\nonly the PRESENCE of a limitation, as a boolean — \"status of limitations\",\nARA.MED.160(b)(2), and \"details of the limitations will not be recorded in the EAMR\"\n(EDPS notification 2016-0271, note \\*\\*).",
       "min" : 0,
       "max" : "*",
       "base" : {
@@ -3295,7 +3295,7 @@
       "path" : "Composition.section.extension",
       "sliceName" : "limitationPresence",
       "short" : "Limitation Presence",
-      "definition" : "Presence of a limitation, as a boolean, **without the limitation itself**.\n\n🔑 It is the only limitation element that the EAMR notification carries, and it is a\nrequirement, not a design choice: ARA.MED.160(b)(2) transmits only the \"status of\nlimitations\", and EDPS notification 2016-0271 specifies \"details of the limitations\nwill not be recorded in the EAMR\".",
+      "definition" : "Presence of a limitation, as a boolean, **without the limitation itself**.\n\nIt is the only limitation element that the EAMR notification carries, and it is a\nrequirement, not a design choice: ARA.MED.160(b)(2) transmits only the \"status of\nlimitations\", and EDPS notification 2016-0271 specifies \"details of the limitations\nwill not be recorded in the EAMR\".",
       "min" : 0,
       "max" : "1",
       "base" : {
@@ -3332,7 +3332,7 @@
       "path" : "Composition.section.extension",
       "sliceName" : "adverseDecisionPresence",
       "short" : "Adverse Decision Presence",
-      "definition" : "Existence of a denial, a suspension or a revocation, **without the reason**.\n\n🔑 Same reason: ARA.MED.160(b)(2) transmits the \"status of that certificate (new,\nreleased, suspended or revoked)\", and the EDPS notification specifies \"reasons for which a\nmedical certificate has been denied, suspended or revoked will not be recorded in the\nEAMR\".\n\n⚠️ The regulation names \"suspended or revoked\"; the EDPS notification adds \"denied\".\nThe difference is real and not resolved here: the extension carries all three, and the\naudit document reports it.",
+      "definition" : "Existence of a denial, a suspension or a revocation, **without the reason**.\n\nSame reason: ARA.MED.160(b)(2) transmits the \"status of that certificate (new,\nreleased, suspended or revoked)\", and the EDPS notification specifies \"reasons for which a\nmedical certificate has been denied, suspended or revoked will not be recorded in the\nEAMR\".\n\n⚠️ The regulation names \"suspended or revoked\"; the EDPS notification adds \"denied\".\nThe difference is real and not resolved here: the extension carries all three, and the\naudit document reports it.",
       "min" : 0,
       "max" : "1",
       "base" : {

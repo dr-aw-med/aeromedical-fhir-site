@@ -1,4 +1,4 @@
-# Aeromedical Validity - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# Aeromedical Validity - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## Extension: Aeromedical Validity 
 
@@ -34,13 +34,13 @@ Other representations of profile: [CSV](../StructureDefinition-aeromedical-valid
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:2.25.337946871179614059502958299119580988825.42.12"
   }],
-  "version" : "0.2.0",
+  "version" : "0.3.0",
   "name" : "AeromedicalValidity",
   "title" : "Aeromedical Validity",
   "status" : "draft",
-  "date" : "2026-12-01T22:03:34+00:00",
+  "date" : "2026-12-01T22:33:49+00:00",
   "publisher" : "Medcore SAS",
-  "description" : "A validity period, for ONE class.\n\n🔴 **Repeatable, and it is the official format that requires it.** `ARA.MED.130(a)(9)` asks for\nthe expiry date \"for: (i) Class 1, (ii) **Class 1 single-pilot commercial\noperations carrying passengers**, (iii) Class 2, (iv) LAPL\" — that is, up to **four**\ndates on a single certificate, one of them for the single-pilot commercial case, which is\n6 months for holders having reached the age of 40 (MED.A.045(a)(2)(i)) when the general case is 12 months.\n\n⚠️ A cardinality of `1..1` on the class, taken literally, would make this certificate\ninexpressible. The mandate asked for \"a mandatory class field\": it is — at least\none class, each with its validity.",
+  "description" : "A validity period, for ONE class.\n\n**Repeatable, and it is the official format that requires it.** `ARA.MED.130(a)(9)` asks for\nthe expiry date \"for: (i) Class 1, (ii) **Class 1 single-pilot commercial\noperations carrying passengers**, (iii) Class 2, (iv) LAPL\" — that is, up to **four**\ndates on a single certificate, one of them for the single-pilot commercial case, which is\n6 months for holders having reached the age of 40 (MED.A.045(a)(2)(i)) when the general case is 12 months.\n\n⚠️ A cardinality of `1..1` on the class, taken literally, would make this certificate\ninexpressible. The mandate asked for \"a mandatory class field\": it is — at least\none class, each with its validity.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "rim",
@@ -61,7 +61,7 @@ Other representations of profile: [CSV](../StructureDefinition-aeromedical-valid
       "id" : "Extension",
       "path" : "Extension",
       "short" : "Aeromedical Validity",
-      "definition" : "A validity period, for ONE class.\n\n🔴 **Repeatable, and it is the official format that requires it.** `ARA.MED.130(a)(9)` asks for\nthe expiry date \"for: (i) Class 1, (ii) **Class 1 single-pilot commercial\noperations carrying passengers**, (iii) Class 2, (iv) LAPL\" — that is, up to **four**\ndates on a single certificate, one of them for the single-pilot commercial case, which is\n6 months for holders having reached the age of 40 (MED.A.045(a)(2)(i)) when the general case is 12 months.\n\n⚠️ A cardinality of `1..1` on the class, taken literally, would make this certificate\ninexpressible. The mandate asked for \"a mandatory class field\": it is — at least\none class, each with its validity."
+      "definition" : "A validity period, for ONE class.\n\n**Repeatable, and it is the official format that requires it.** `ARA.MED.130(a)(9)` asks for\nthe expiry date \"for: (i) Class 1, (ii) **Class 1 single-pilot commercial\noperations carrying passengers**, (iii) Class 2, (iv) LAPL\" — that is, up to **four**\ndates on a single certificate, one of them for the single-pilot commercial case, which is\n6 months for holders having reached the age of 40 (MED.A.045(a)(2)(i)) when the general case is 12 months.\n\n⚠️ A cardinality of `1..1` on the class, taken literally, would make this certificate\ninexpressible. The mandate asked for \"a mandatory class field\": it is — at least\none class, each with its validity."
     },
     {
       "id" : "Extension.extension",

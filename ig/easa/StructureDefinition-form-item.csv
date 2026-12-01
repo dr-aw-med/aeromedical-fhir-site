@@ -2,7 +2,7 @@
 "Extension","Extension","","","",0,*,"","","","","Examination Form Item","The item number of the EASA aero-medical examination form — for example `206` for
 blood pressure.
 
-🔑 **The numbering comes from the FORM, not from the Part-MED text.** The pilot examination
+**The numbering comes from the FORM, not from the Part-MED text.** The pilot examination
 form is in `AMC1 ARA.MED.135(b);(c)` (Part-ARA, Annex VI), that of the controller in
 `AMC1 ATCO.AR.F.020`. Compared item by item (see the `mapping` page): **same numbering**
 201-244, 247-250 and 313 in both, and in the LAPL form. Three differences: `236a`

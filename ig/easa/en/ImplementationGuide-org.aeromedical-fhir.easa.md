@@ -17,11 +17,11 @@
     }
   }],
   "url" : "https://aeromedical-fhir.org/ig/easa/ImplementationGuide/org.aeromedical-fhir.easa",
-  "version" : "0.2.0",
+  "version" : "0.3.0",
   "name" : "AeromedicalEU",
   "title" : "Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED)",
   "status" : "draft",
-  "date" : "2026-12-01T22:03:34+00:00",
+  "date" : "2026-12-01T22:33:49+00:00",
   "publisher" : "Medcore SAS",
   "description" : "FHIR profiles, extensions and terminologies for European aeromedical fitness data. Covers classes 1, 2 and 3, the LAPL and the cabin crew medical report. Describes the data that the software of the examining doctor (AME, GMP or OHMP) transmits to the licensing authority or, for the cabin crew medical report, to the competent authority — not the document that the authority then issues.",
   "packageId" : "org.aeromedical-fhir.easa",
@@ -574,7 +574,7 @@
         "reference" : "StructureDefinition/adverse-decision-presence"
       },
       "name" : "Adverse Decision Presence",
-      "description" : "Existence of a denial, a suspension or a revocation, **without the reason**.\n\n🔑 Same reason: ARA.MED.160(b)(2) transmits the \"status of that certificate (new,\nreleased, suspended or revoked)\", and the EDPS notification specifies \"reasons for which a\nmedical certificate has been denied, suspended or revoked will not be recorded in the\nEAMR\".\n\n⚠️ The regulation names \"suspended or revoked\"; the EDPS notification adds \"denied\".\nThe difference is real and not resolved here: the extension carries all three, and the\naudit document reports it.",
+      "description" : "Existence of a denial, a suspension or a revocation, **without the reason**.\n\nSame reason: ARA.MED.160(b)(2) transmits the \"status of that certificate (new,\nreleased, suspended or revoked)\", and the EDPS notification specifies \"reasons for which a\nmedical certificate has been denied, suspended or revoked will not be recorded in the\nEAMR\".\n\n⚠️ The regulation names \"suspended or revoked\"; the EDPS notification adds \"denied\".\nThe difference is real and not resolved here: the extension carries all three, and the\naudit document reports it.",
       "exampleBoolean" : false
     },
     {
@@ -654,7 +654,7 @@
         "reference" : "StructureDefinition/aeromedical-document"
       },
       "name" : "Aeromedical Document",
-      "description" : "**A single fitness document profile**, whatever the class and whatever the\ndisclosure level. What varies is carried by three mandatory extensions: the\nclass, the document type, and the level.\n\n🔑 **Does NOT derive from `Composition-uv-ips`, and this must be said.** The IPS profile imposes the\nsections of a patient summary — allergies, medications, problems — none of which makes\nsense on a fitness document, and it requires some of them. Deriving from it would force a\nfitness document to carry empty clinical sections in order to be valid. `Patient`,\n`Practitioner` and `Organization`, for their part, do derive from it: their IPS constraints are\nexactly those the authority needs.\n\n⚠️ **`status` is NOT fixed to `#final`.** The previous version imposed it, making\na corrected document (`amended`) or one issued in error\n(`entered-in-error`) inexpressible — although both states exist in the life of a certificate.",
+      "description" : "**A single fitness document profile**, whatever the class and whatever the\ndisclosure level. What varies is carried by three mandatory extensions: the\nclass, the document type, and the level.\n\n**Does NOT derive from `Composition-uv-ips`, and this must be said.** The IPS profile imposes the\nsections of a patient summary — allergies, medications, problems — none of which makes\nsense on a fitness document, and it requires some of them. Deriving from it would force a\nfitness document to carry empty clinical sections in order to be valid. `Patient`,\n`Practitioner` and `Organization`, for their part, do derive from it: their IPS constraints are\nexactly those the authority needs.\n\n⚠️ **`status` is NOT fixed to `#final`.** The previous version imposed it, making\na corrected document (`amended`) or one issued in error\n(`entered-in-error`) inexpressible — although both states exist in the life of a certificate.",
       "exampleBoolean" : false
     },
     {
@@ -750,7 +750,7 @@
         "reference" : "StructureDefinition/aeromedical-document-type"
       },
       "name" : "Aeromedical Document Type",
-      "description" : "Nature of the document: medical certificate, or cabin crew medical report (MED.C.030).\n\n🔑 **Determined by the class, not chosen.** Classes 1, 2, 3 and LAPL → certificate;\ncabin crew → report. An invariant of the profile checks it.",
+      "description" : "Nature of the document: medical certificate, or cabin crew medical report (MED.C.030).\n\n**Determined by the class, not chosen.** Classes 1, 2, 3 and LAPL → certificate;\ncabin crew → report. An invariant of the profile checks it.",
       "exampleBoolean" : false
     },
     {
@@ -798,7 +798,7 @@
         "reference" : "StructureDefinition/aeromedical-exam-report"
       },
       "name" : "Aeromedical Examination Report",
-      "description" : "The examination report, which groups the findings of the aero-medical examination form.\n\n⚠️ **`referral-file` level only.** This report goes neither to the EAMR nor onto the\ncertificate: it goes only to the medical assessor designated by the class — MED.A.050,\nATCO.MED.A.050.\n\n🔑 Does not derive from `DiagnosticReport-uv-ips`, which is profiled for the laboratory and\nimaging reports of a patient summary. A fitness examination report covers some\nforty heterogeneous items — biometrics, vision, hearing, ECG, spirometry,\nlaboratory tests — and fits in neither of these two categories.\n\n⚠️ **The code is LOCAL**, for the same reason as the document type: LOINC `51848-0`\n\"Assessment note\" was set in the previous version without verification. This is recorded\nas an open question.",
+      "description" : "The examination report, which groups the findings of the aero-medical examination form.\n\n⚠️ **`referral-file` level only.** This report goes neither to the EAMR nor onto the\ncertificate: it goes only to the medical assessor designated by the class — MED.A.050,\nATCO.MED.A.050.\n\nDoes not derive from `DiagnosticReport-uv-ips`, which is profiled for the laboratory and\nimaging reports of a patient summary. A fitness examination report covers some\nforty heterogeneous items — biometrics, vision, hearing, ECG, spirometry,\nlaboratory tests — and fits in neither of these two categories.\n\n⚠️ **The code is LOCAL**, for the same reason as the document type: LOINC `51848-0`\n\"Assessment note\" was set in the previous version without verification. This is recorded\nas an open question.",
       "exampleBoolean" : false
     },
     {
@@ -846,7 +846,7 @@
         "reference" : "StructureDefinition/aeromedical-examiner"
       },
       "name" : "Aeromedical Examiner (AME) or medical assessor",
-      "description" : "Physician who conducts the assessment or who issues the document: AME (MED.D.011), physician of an AeMC,\nauthorised general medical practitioner (GMP, MED.D.035), occupational health medical practitioner (OHMP, MED.D.040), or\n**medical assessor of the licensing authority** — the term of the text, used 67 times in\nPart-MED.\n\n🔑 **No extension for the authorisation.** `Practitioner.qualification` already carries everything\nneeded: `code` (what is authorised), `identifier` (the number of the AME\ncertificate), `period` (its validity — 3 years at most, MED.D.030) and `issuer` (the competent\nauthority). The previous version duplicated it as an extension, hence a second source\nof truth.",
+      "description" : "Physician who conducts the assessment or who issues the document: AME (MED.D.011), physician of an AeMC,\nauthorised general medical practitioner (GMP, MED.D.035), occupational health medical practitioner (OHMP, MED.D.040), or\n**medical assessor of the licensing authority** — the term of the text, used 67 times in\nPart-MED.\n\n**No extension for the authorisation.** `Practitioner.qualification` already carries everything\nneeded: `code` (what is authorised), `identifier` (the number of the AME\ncertificate), `period` (its validity — 3 years at most, MED.D.030) and `issuer` (the competent\nauthority). The previous version duplicated it as an extension, hence a second source\nof truth.",
       "exampleBoolean" : false
     },
     {
@@ -862,7 +862,7 @@
         "reference" : "StructureDefinition/aeromedical-limitation"
       },
       "name" : "Aeromedical Limitation",
-      "description" : "A limitation borne by the document. The code comes from the official list of the regulation\napplicable to the class — three lists, see `LimitationAnyVS`.\n\n🔑 **Set in ONE place only**: the \"limitations\" section of the document. The previous\nversion set it on `Composition` AND on `ClinicalImpression`, that is, two sources of\ntruth for the same fact.\n\n⚠️ At the `eamr-notification` level, this extension IS NOT used: the EAMR receives\nonly the PRESENCE of a limitation, as a boolean — \"status of limitations\",\nARA.MED.160(b)(2), and \"details of the limitations will not be recorded in the EAMR\"\n(EDPS notification 2016-0271, note \\*\\*).",
+      "description" : "A limitation borne by the document. The code comes from the official list of the regulation\napplicable to the class — three lists, see `LimitationAnyVS`.\n\n**Set in ONE place only**: the \"limitations\" section of the document. The previous\nversion set it on `Composition` AND on `ClinicalImpression`, that is, two sources of\ntruth for the same fact.\n\n⚠️ At the `eamr-notification` level, this extension IS NOT used: the EAMR receives\nonly the PRESENCE of a limitation, as a boolean — \"status of limitations\",\nARA.MED.160(b)(2), and \"details of the limitations will not be recorded in the EAMR\"\n(EDPS notification 2016-0271, note \\*\\*).",
       "exampleBoolean" : false
     },
     {
@@ -878,7 +878,7 @@
         "reference" : "StructureDefinition/aeromedical-observation"
       },
       "name" : "Aeromedical Observation",
-      "description" : "The result of an item of the aero-medical examination form.\n\n🔑 Derives from no IPS observation profile, and this is deliberate: the observation\nprofiles of IPS 2.0.1 are **specific** — `Observation-results-laboratory-pathology`,\n`Observation-results-radiology`, pregnancy, tobacco, alcohol. None covers a visual\nacuity, an audiometric threshold or an examination category. The base profile\n`Observation` is the right parent, and the observations that DO FALL under an IPS category\n(a laboratory test, for example) can derive from it in a later lot.",
+      "description" : "The result of an item of the aero-medical examination form.\n\nDerives from no IPS observation profile, and this is deliberate: the observation\nprofiles of IPS 2.0.1 are **specific** — `Observation-results-laboratory-pathology`,\n`Observation-results-radiology`, pregnancy, tobacco, alcohol. None covers a visual\nacuity, an audiometric threshold or an examination category. The base profile\n`Observation` is the right parent, and the observations that DO FALL under an IPS category\n(a laboratory test, for example) can derive from it in a later lot.",
       "exampleBoolean" : false
     },
     {
@@ -910,7 +910,7 @@
         "reference" : "StructureDefinition/aeromedical-validity"
       },
       "name" : "Aeromedical Validity",
-      "description" : "A validity period, for ONE class.\n\n🔴 **Repeatable, and it is the official format that requires it.** `ARA.MED.130(a)(9)` asks for\nthe expiry date \"for: (i) Class 1, (ii) **Class 1 single-pilot commercial\noperations carrying passengers**, (iii) Class 2, (iv) LAPL\" — that is, up to **four**\ndates on a single certificate, one of them for the single-pilot commercial case, which is\n6 months for holders having reached the age of 40 (MED.A.045(a)(2)(i)) when the general case is 12 months.\n\n⚠️ A cardinality of `1..1` on the class, taken literally, would make this certificate\ninexpressible. The mandate asked for \"a mandatory class field\": it is — at least\none class, each with its validity.",
+      "description" : "A validity period, for ONE class.\n\n**Repeatable, and it is the official format that requires it.** `ARA.MED.130(a)(9)` asks for\nthe expiry date \"for: (i) Class 1, (ii) **Class 1 single-pilot commercial\noperations carrying passengers**, (iii) Class 2, (iv) LAPL\" — that is, up to **four**\ndates on a single certificate, one of them for the single-pilot commercial case, which is\n6 months for holders having reached the age of 40 (MED.A.045(a)(2)(i)) when the general case is 12 months.\n\n⚠️ A cardinality of `1..1` on the class, taken literally, would make this certificate\ninexpressible. The mandate asked for \"a mandatory class field\": it is — at least\none class, each with its validity.",
       "exampleBoolean" : false
     },
     {
@@ -1062,7 +1062,7 @@
         "reference" : "StructureDefinition/examination-event"
       },
       "name" : "Examination Event",
-      "description" : "Place of the examination — required by ARA.MED.160(b)(2) for the EAMR notification, and by ARA.MED.130(a)(10) on the certificate.\n\n🔑 **The State of the assessment** (`state`) is an element separate from the place (`place`, a string) — editor's decision (Medcore SAS),\n25 November 2026, an element common to pilots and cabin crew. AMC1 MED.C.030(b)(1): \"The\nState where the aero-medical assessment of the Cabin Crew Attestation (CCA) applicant/holder was\nconducted (I)\".\n\n🔑 **Confirmed by editor's decision (Medcore SAS), 26 November 2026**: `state` is the State in which the certificate was\nmade, the State of the assessment, for pilots as for cabin crew.\n\n⚠️ **Still open: item (I) of the pilot certificate does not say the same thing.** ARA.MED.130(a)(1)\nwrites \"State where the pilot licence has been issued or applied for (I)\", the State of the licence, not\nthat of the assessment. This element therefore does NOT carry item (I) of the pilot certificate: putting it there\nwould assert what the text does not say. If the State of the licence must appear, it needs its own\nelement, to be decided by the editor (Medcore SAS).",
+      "description" : "Place of the examination — required by ARA.MED.160(b)(2) for the EAMR notification, and by ARA.MED.130(a)(10) on the certificate.\n\n**The State of the assessment** (`state`) is an element separate from the place (`place`, a string) — editor's decision (Medcore SAS),\n25 November 2026, an element common to pilots and cabin crew. AMC1 MED.C.030(b)(1): \"The\nState where the aero-medical assessment of the Cabin Crew Attestation (CCA) applicant/holder was\nconducted (I)\".\n\n**Confirmed by editor's decision (Medcore SAS), 26 November 2026**: `state` is the State in which the certificate was\nmade, the State of the assessment, for pilots as for cabin crew.\n\n⚠️ **Still open: item (I) of the pilot certificate does not say the same thing.** ARA.MED.130(a)(1)\nwrites \"State where the pilot licence has been issued or applied for (I)\", the State of the licence, not\nthat of the assessment. This element therefore does NOT carry item (I) of the pilot certificate: putting it there\nwould assert what the text does not say. If the State of the licence must appear, it needs its own\nelement, to be decided by the editor (Medcore SAS).",
       "exampleBoolean" : false
     },
     {
@@ -1078,7 +1078,7 @@
         "reference" : "StructureDefinition/form-item"
       },
       "name" : "Examination Form Item",
-      "description" : "The item number of the EASA aero-medical examination form — for example `206` for\nblood pressure.\n\n🔑 **The numbering comes from the FORM, not from the Part-MED text.** The pilot examination\nform is in `AMC1 ARA.MED.135(b);(c)` (Part-ARA, Annex VI), that of the controller in\n`AMC1 ATCO.AR.F.020`. Compared item by item (see the `mapping` page): **same numbering**\n201-244, 247-250 and 313 in both, and in the LAPL form. Three differences: `236a`\n(OSA screening) exists on the pilot side only, classes 1-3; the label of 225 varies\n(\"Mental health\" / \"Psychiatric\"); and 245-246 exist nowhere.\n\n⚠️ The previous version based the \"common form\" on box (2) \"Class 1 / Class 2 /\nClass 3\": that is a box of the APPLICATION form (`AMC1 ATCO.AR.F.020`;\nthe ophthalmology and otorhinolaryngology forms have one too), absent from the examination form. And it\npresented these numbers as \"Part-MED examination items\", which is wrong.",
+      "description" : "The item number of the EASA aero-medical examination form — for example `206` for\nblood pressure.\n\n**The numbering comes from the FORM, not from the Part-MED text.** The pilot examination\nform is in `AMC1 ARA.MED.135(b);(c)` (Part-ARA, Annex VI), that of the controller in\n`AMC1 ATCO.AR.F.020`. Compared item by item (see the `mapping` page): **same numbering**\n201-244, 247-250 and 313 in both, and in the LAPL form. Three differences: `236a`\n(OSA screening) exists on the pilot side only, classes 1-3; the label of 225 varies\n(\"Mental health\" / \"Psychiatric\"); and 245-246 exist nowhere.\n\n⚠️ The previous version based the \"common form\" on box (2) \"Class 1 / Class 2 /\nClass 3\": that is a box of the APPLICATION form (`AMC1 ATCO.AR.F.020`;\nthe ophthalmology and otorhinolaryngology forms have one too), absent from the examination form. And it\npresented these numbers as \"Part-MED examination items\", which is wrong.",
       "exampleBoolean" : false
     },
     {
@@ -1174,7 +1174,7 @@
         "reference" : "Observation/ExampleBloodPressure"
       },
       "name" : "Example — blood pressure (item 206 of the form)",
-      "description" : "Fictitious blood pressure: systolic 128 mmHg, diastolic 78 mmHg.\n\n🔑 The item of the form is **(206) \"Blood pressure — seated resting\"**, and not (204)\nas the previous version of the mapping page stated — verified in\n`AMC1 ATCO.AR.F.020`.",
+      "description" : "Fictitious blood pressure: systolic 128 mmHg, diastolic 78 mmHg.\n\nThe item of the form is **(206) \"Blood pressure — seated resting\"**, and not (204)\nas the previous version of the mapping page stated — verified in\n`AMC1 ATCO.AR.F.020`.",
       "exampleCanonical" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-observation"
     },
     {
@@ -1190,7 +1190,7 @@
         "reference" : "Composition/ExampleCabinCrewReport"
       },
       "name" : "Example — cabin crew medical report",
-      "description" : "Fictitious cabin crew medical report — MED.C.030, format GM1 MED.C.030(b).\n\n🔑 **The document type is `cabin-crew-medical-report`, not `medical-certificate`**, and\nthe invariant `pnc-report` makes it mandatory. Cabin crew hold a *cabin crew attestation*\n(CC.CCA.100) and receive a *report*: the text does not issue them a medical certificate.\n\n⚠️ The validity is **60 months**, the ceiling of MED.C.005(b) — \"at intervals of\n**maximum** 60 months\". It is a CEILING: a national authority may require less, and\nseveral do. The example uses the ceiling because it is the only figure that the\nEuropean text gives.\n\n🔑 The limitation used is **`MCL`**, specific to cabin crew — AMC1 MED.C.035(a).",
+      "description" : "Fictitious cabin crew medical report — MED.C.030, format GM1 MED.C.030(b).\n\n**The document type is `cabin-crew-medical-report`, not `medical-certificate`**, and\nthe invariant `pnc-report` makes it mandatory. Cabin crew hold a *cabin crew attestation*\n(CC.CCA.100) and receive a *report*: the text does not issue them a medical certificate.\n\n⚠️ The validity is **60 months**, the ceiling of MED.C.005(b) — \"at intervals of\n**maximum** 60 months\". It is a CEILING: a national authority may require less, and\nseveral do. The example uses the ceiling because it is the only figure that the\nEuropean text gives.\n\nThe limitation used is **`MCL`**, specific to cabin crew — AMC1 MED.C.035(a).",
       "exampleCanonical" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"
     },
     {
@@ -1238,7 +1238,7 @@
         "reference" : "Composition/ExampleCertificateClass3"
       },
       "name" : "Example — class 3 medical certificate (air traffic controller)",
-      "description" : "Fictitious class 3 certificate. Validity of **12 months** and not 24: the holder has\nreached the age of 40 — ATCO.MED.A.045(a)(2).\n\n🔑 The limitation used is **`VXL`**, which **does not exist** in the list for pilots:\n\"Correction for defective distant vision depending on the working environment\",\nAMC2 ATCO.MED.B.001(a). It is the demonstration that a flat, single set of limitations\nwould be wrong.",
+      "description" : "Fictitious class 3 certificate. Validity of **12 months** and not 24: the holder has\nreached the age of 40 — ATCO.MED.A.045(a)(2).\n\nThe limitation used is **`VXL`**, which **does not exist** in the list for pilots:\n\"Correction for defective distant vision depending on the working environment\",\nAMC2 ATCO.MED.B.001(a). It is the demonstration that a flat, single set of limitations\nwould be wrong.",
       "exampleCanonical" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"
     },
     {
@@ -1286,7 +1286,7 @@
         "reference" : "Composition/ExampleEamrNotification"
       },
       "name" : "Example — EAMR notification (\"eamr-notification\" level)",
-      "description" : "The SAME fact as the previous example, seen by the EAMR. Class 1 only — ARA.MED.160(b).\n\n🔑 Comparing the two instances is the best way to see what the level removes:\nhere, **the presence of a limitation as a boolean and nothing more**. No `VDL` code, no\n`OML`, no examination result, no reason. It is a requirement of the text, not a\ndesign precaution — \"details of the limitations will not be recorded in the EAMR\",\nEDPS notification 2016-0271.",
+      "description" : "The SAME fact as the previous example, seen by the EAMR. Class 1 only — ARA.MED.160(b).\n\nComparing the two instances is the best way to see what the level removes:\nhere, **the presence of a limitation as a boolean and nothing more**. No `VDL` code, no\n`OML`, no examination result, no reason. It is a requirement of the text, not a\ndesign precaution — \"details of the limitations will not be recorded in the EAMR\",\nEDPS notification 2016-0271.",
       "exampleCanonical" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"
     },
     {
@@ -1350,7 +1350,7 @@
         "reference" : "Observation/ExampleFitnessClass1Sic"
       },
       "name" : "Example — fitness assessment, class 1, with condition and SIC instructions",
-      "description" : "Fit with SIC limitation. Carries the condition (`focus`) and **two** instructions, to show\nthe two forms of timing: an interval, and \"at the next revalidation\". The examination is\nitem **206** of the form (blood pressure).\n\n🔑 To be referenced only from a document of the `referral-file` level. See the negative\nexamples.",
+      "description" : "Fit with SIC limitation. Carries the condition (`focus`) and **two** instructions, to show\nthe two forms of timing: an interval, and \"at the next revalidation\". The examination is\nitem **206** of the form (blood pressure).\n\nTo be referenced only from a document of the `referral-file` level. See the negative\nexamples.",
       "exampleCanonical" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/fitness-assessment"
     },
     {
@@ -1414,7 +1414,7 @@
         "reference" : "Composition/ExampleReferralFile"
       },
       "name" : "Example — referral file (\"referral-file\" level)",
-      "description" : "Fictitious referral file, class 1. Recipient: **the medical assessor of the licensing\nauthority** — MED.A.050(a), and not \"the AMS\", a term that has zero occurrences in the text.\n\n🔑 It is the only level that carries the `exam-results` section. The invariant\n`eamr-no-medical-data` forbids it from appearing on an EAMR notification.",
+      "description" : "Fictitious referral file, class 1. Recipient: **the medical assessor of the licensing\nauthority** — MED.A.050(a), and not \"the AMS\", a term that has zero occurrences in the text.\n\nIt is the only level that carries the `exam-results` section. The invariant\n`eamr-no-medical-data` forbids it from appearing on an EAMR notification.",
       "exampleCanonical" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"
     },
     {
@@ -1718,7 +1718,7 @@
         "reference" : "StructureDefinition/limitation-presence"
       },
       "name" : "Limitation Presence",
-      "description" : "Presence of a limitation, as a boolean, **without the limitation itself**.\n\n🔑 It is the only limitation element that the EAMR notification carries, and it is a\nrequirement, not a design choice: ARA.MED.160(b)(2) transmits only the \"status of\nlimitations\", and EDPS notification 2016-0271 specifies \"details of the limitations\nwill not be recorded in the EAMR\".",
+      "description" : "Presence of a limitation, as a boolean, **without the limitation itself**.\n\nIt is the only limitation element that the EAMR notification carries, and it is a\nrequirement, not a design choice: ARA.MED.160(b)(2) transmits only the \"status of\nlimitations\", and EDPS notification 2016-0271 specifies \"details of the limitations\nwill not be recorded in the EAMR\".",
       "exampleBoolean" : false
     },
     {
@@ -1822,7 +1822,7 @@
         "reference" : "Bundle/BundleNegativeCabinCrewOutcome"
       },
       "name" : "NEGATIVE — Bundle: cabin crew report whose outcome is \"fit-with-limitations\" (must fail)",
-      "description" : "🔴 **INVALID ON PURPOSE.** `NegativeCabinCrewReportWithLimitedFit` with the resources it cites, in a `document` Bundle:\nit is in this form that the invariant can read the outcome. Must fail on `pnc-outcome-fit-or-unfit`.",
+      "description" : "**INVALID ON PURPOSE.** `NegativeCabinCrewReportWithLimitedFit` with the resources it cites, in a `document` Bundle:\nit is in this form that the invariant can read the outcome. Must fail on `pnc-outcome-fit-or-unfit`.",
       "exampleBoolean" : true
     },
     {
@@ -1838,7 +1838,7 @@
         "reference" : "Bundle/BundleNegativeCertificateExamResults"
       },
       "name" : "NEGATIVE — Bundle: certificate carrying exam-results (must fail)",
-      "description" : "🔴 **INVALID ON PURPOSE.** `NegativeCertificateExamResults` and what it cites, as a `document` Bundle. Must fail on `certificate-no-exam-results`.",
+      "description" : "**INVALID ON PURPOSE.** `NegativeCertificateExamResults` and what it cites, as a `document` Bundle. Must fail on `certificate-no-exam-results`.",
       "exampleBoolean" : true
     },
     {
@@ -1854,7 +1854,7 @@
         "reference" : "Bundle/BundleNegativeCertificate"
       },
       "name" : "NEGATIVE — Bundle: certificate carrying the condition and the SIC instructions (must fail)",
-      "description" : "🔴 **INVALID ON PURPOSE.** `NegativeCertificateWithAssessmentDetail` with the resources it cites, in a `document` Bundle:\nit is in this form that the invariant can read the fitness assessment. Must fail.",
+      "description" : "**INVALID ON PURPOSE.** `NegativeCertificateWithAssessmentDetail` with the resources it cites, in a `document` Bundle:\nit is in this form that the invariant can read the fitness assessment. Must fail.",
       "exampleBoolean" : true
     },
     {
@@ -1870,7 +1870,7 @@
         "reference" : "Bundle/BundleNegativeCertificateExtraSectionCondition"
       },
       "name" : "NEGATIVE — Bundle: certificate, additional section carrying a Condition (must fail)",
-      "description" : "🔴 **INVALID ON PURPOSE.** `NegativeCertificateExtraSectionCondition` and what it cites, as a `document` Bundle. Must fail on `certificate-no-assessment-detail`.",
+      "description" : "**INVALID ON PURPOSE.** `NegativeCertificateExtraSectionCondition` and what it cites, as a `document` Bundle. Must fail on `certificate-no-assessment-detail`.",
       "exampleBoolean" : true
     },
     {
@@ -1886,7 +1886,7 @@
         "reference" : "Bundle/BundleNegativeCertificateSubsectionCondition"
       },
       "name" : "NEGATIVE — Bundle: certificate, subsection carrying a Condition (must fail)",
-      "description" : "🔴 **INVALID ON PURPOSE.** `NegativeCertificateSubsectionCondition` and what it cites, as a `document` Bundle. Must fail on `certificate-no-assessment-detail`.",
+      "description" : "**INVALID ON PURPOSE.** `NegativeCertificateSubsectionCondition` and what it cites, as a `document` Bundle. Must fail on `certificate-no-assessment-detail`.",
       "exampleBoolean" : true
     },
     {
@@ -1902,7 +1902,7 @@
         "reference" : "Bundle/BundleNegativeEamr"
       },
       "name" : "NEGATIVE — Bundle: EAMR notification carrying the condition and the SIC instructions (must fail)",
-      "description" : "🔴 **INVALID ON PURPOSE.** `NegativeEamrWithAssessmentDetail` with the resources it cites, in a `document` Bundle:\nit is in this form that the invariant can read the fitness assessment. Must fail.",
+      "description" : "**INVALID ON PURPOSE.** `NegativeEamrWithAssessmentDetail` with the resources it cites, in a `document` Bundle:\nit is in this form that the invariant can read the fitness assessment. Must fail.",
       "exampleBoolean" : true
     },
     {
@@ -1918,7 +1918,7 @@
         "reference" : "Bundle/BundleNegativeEamrSubsectionCondition"
       },
       "name" : "NEGATIVE — Bundle: EAMR notification, subsection carrying a Condition (must fail)",
-      "description" : "🔴 **INVALID ON PURPOSE.** `NegativeEamrSubsectionCondition` and what it cites, as a `document` Bundle. Must fail on `eamr-no-assessment-detail`.",
+      "description" : "**INVALID ON PURPOSE.** `NegativeEamrSubsectionCondition` and what it cites, as a `document` Bundle. Must fail on `eamr-no-assessment-detail`.",
       "exampleBoolean" : true
     },
     {
@@ -1934,7 +1934,7 @@
         "reference" : "Composition/NegativeCabinCrewReportWithLimitedFit"
       },
       "name" : "NEGATIVE — cabin crew report whose outcome is \"fit-with-limitations\" (must fail)",
-      "description" : "🔴 **INVALID ON PURPOSE.** Cabin crew report whose fitness assessment (`NegativeFitnessCabinCrewWithLimitations`)\ncarries `fit-with-limitations`. The text says \"fit or unfit\"; the limitations are a separate element.\nMust fail on `pnc-outcome-fit-or-unfit`.",
+      "description" : "**INVALID ON PURPOSE.** Cabin crew report whose fitness assessment (`NegativeFitnessCabinCrewWithLimitations`)\ncarries `fit-with-limitations`. The text says \"fit or unfit\"; the limitations are a separate element.\nMust fail on `pnc-outcome-fit-or-unfit`.",
       "exampleCanonical" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"
     },
     {
@@ -1950,7 +1950,7 @@
         "reference" : "Composition/NegativeCertificateWithAssessmentDetail"
       },
       "name" : "NEGATIVE — certificate carrying the condition and the SIC instructions (must fail)",
-      "description" : "🔴 **INVALID ON PURPOSE.** Certificate of the `certificate` level whose fitness assessment\n(`ExampleFitnessClass1Sic`) carries `focus` and `SicInstruction`. Must fail on\n`certificate-no-assessment-detail`.",
+      "description" : "**INVALID ON PURPOSE.** Certificate of the `certificate` level whose fitness assessment\n(`ExampleFitnessClass1Sic`) carries `focus` and `SicInstruction`. Must fail on\n`certificate-no-assessment-detail`.",
       "exampleCanonical" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"
     },
     {
@@ -1966,7 +1966,7 @@
         "reference" : "Composition/NegativeCertificateExamResults"
       },
       "name" : "NEGATIVE — certificate carrying the exam-results section (must fail)",
-      "description" : "🔴 **INVALID ON PURPOSE.** Certificate of the `certificate` level carrying the `exam-results` section, reserved for the `referral-file` level. Must fail on `certificate-no-exam-results`.",
+      "description" : "**INVALID ON PURPOSE.** Certificate of the `certificate` level carrying the `exam-results` section, reserved for the `referral-file` level. Must fail on `certificate-no-exam-results`.",
       "exampleCanonical" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"
     },
     {
@@ -1982,7 +1982,7 @@
         "reference" : "Composition/NegativeCertificateSubsectionCondition"
       },
       "name" : "NEGATIVE — certificate in which a subsection carries a Condition (must fail)",
-      "description" : "🔴 **INVALID ON PURPOSE.** Certificate whose `fitness` section has a **subsection** that cites a `Condition`. Must fail on `certificate-no-assessment-detail`.",
+      "description" : "**INVALID ON PURPOSE.** Certificate whose `fitness` section has a **subsection** that cites a `Condition`. Must fail on `certificate-no-assessment-detail`.",
       "exampleCanonical" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"
     },
     {
@@ -1998,7 +1998,7 @@
         "reference" : "Composition/NegativeCertificateExtraSectionCondition"
       },
       "name" : "NEGATIVE — certificate with an additional section carrying a Condition (must fail)",
-      "description" : "🔴 **INVALID ON PURPOSE.** Certificate in which an **additional** section (the slicing of `section` is open) cites a `Condition`. Must fail on `certificate-no-assessment-detail`.",
+      "description" : "**INVALID ON PURPOSE.** Certificate in which an **additional** section (the slicing of `section` is open) cites a `Condition`. Must fail on `certificate-no-assessment-detail`.",
       "exampleCanonical" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"
     },
     {
@@ -2014,7 +2014,7 @@
         "reference" : "Composition/NegativeEamrWithAssessmentDetail"
       },
       "name" : "NEGATIVE — EAMR notification carrying the condition and the SIC instructions (must fail)",
-      "description" : "🔴 **INVALID ON PURPOSE.** EAMR notification whose fitness assessment\n(`ExampleFitnessClass1Sic`) carries `focus` and `SicInstruction`. Must fail on\n`eamr-no-assessment-detail`.",
+      "description" : "**INVALID ON PURPOSE.** EAMR notification whose fitness assessment\n(`ExampleFitnessClass1Sic`) carries `focus` and `SicInstruction`. Must fail on\n`eamr-no-assessment-detail`.",
       "exampleCanonical" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"
     },
     {
@@ -2030,7 +2030,7 @@
         "reference" : "Composition/NegativeEamrSubsectionCondition"
       },
       "name" : "NEGATIVE — EAMR notification in which a subsection carries a Condition (must fail)",
-      "description" : "🔴 **INVALID ON PURPOSE.** EAMR notification whose `limitations` section has a **subsection** that cites a `Condition`. Must fail on `eamr-no-assessment-detail`.",
+      "description" : "**INVALID ON PURPOSE.** EAMR notification whose `limitations` section has a **subsection** that cites a `Condition`. Must fail on `eamr-no-assessment-detail`.",
       "exampleCanonical" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"
     },
     {
@@ -2046,7 +2046,7 @@
         "reference" : "Questionnaire/NegativeQuestionnaireCodeAndMark"
       },
       "name" : "NEGATIVE — question both coded and marked as not coded (must fail)",
-      "description" : "🔴 **INVALID ON PURPOSE.** Question 202 carries an `item.code` AND `ItemCodingStatus`: contradictory, rejected by `item-coded-or-marked-uncoded`. FICTITIOUS DATA.",
+      "description" : "**INVALID ON PURPOSE.** Question 202 carries an `item.code` AND `ItemCodingStatus`: contradictory, rejected by `item-coded-or-marked-uncoded`. FICTITIOUS DATA.",
       "exampleCanonical" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/easa-form-questionnaire"
     },
     {
@@ -2062,7 +2062,7 @@
         "reference" : "Questionnaire/NegativeQuestionnaireNeitherCodeNorMark"
       },
       "name" : "NEGATIVE — question neither coded nor marked as not coded (must fail)",
-      "description" : "🔴 **INVALID ON PURPOSE.** Question 202 has neither `item.code` nor the `ItemCodingStatus` extension: the invariant `item-coded-or-marked-uncoded` must reject it. FICTITIOUS DATA.",
+      "description" : "**INVALID ON PURPOSE.** Question 202 has neither `item.code` nor the `ItemCodingStatus` extension: the invariant `item-coded-or-marked-uncoded` must reject it. FICTITIOUS DATA.",
       "exampleCanonical" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/easa-form-questionnaire"
     },
     {
@@ -2174,7 +2174,7 @@
         "reference" : "ValueSet/sic-examination-vs"
       },
       "name" : "SIC Examination (closed list)",
-      "description" : "Examinations or tests requested by a SIC instruction and **absent from the examination form**.\n\n🔴 **LIST EMPTY ON PURPOSE.** Editor's decision (Medcore SAS), 13 November 2026: the item of the form (201 to\n250) first; otherwise a closed list **that the editor completes**. No code is invented\nhere — neither SNOMED CT nor LOINC cited from memory. As long as it is empty, only an item of the\nform is valid.",
+      "description" : "Examinations or tests requested by a SIC instruction and **absent from the examination form**.\n\n**LIST EMPTY ON PURPOSE.** Editor's decision (Medcore SAS), 13 November 2026: the item of the form (201 to\n250) first; otherwise a closed list **that the editor completes**. No code is invented\nhere — neither SNOMED CT nor LOINC cited from memory. As long as it is empty, only an item of the\nform is valid.",
       "exampleBoolean" : false
     },
     {
@@ -2206,7 +2206,7 @@
         "reference" : "StructureDefinition/sic-instruction"
       },
       "name" : "SIC Instruction",
-      "description" : "An instruction associated with a **SIC** limitation (specific medical examination(s)): which\nexamination or test is requested, and by when. One instance per instruction.\n\nReferences: the SIC code is defined by **AMC2 MED.B.001(b)(8)**; the instruction is defined by\n**GM1 MED.A.025(a)(4)** — the AME or the AeMC must obtain \"details of the specific medical\ncondition and any associated instructions\" from the *medical assessor of the applicant's\nlicensing authority*.\n\n🔑 **Three elements, all closed — no free string.**\n- `limitation`: the SIC code, in `LimitationAnyVS` — the same code as on the certificate,\n  not a second copy of the label;\n- the **examination**: the item number of the examination form (201 to 250) when the item exists,\n  otherwise a code from the `SicExaminationVS` set. Exactly one of the two;\n- the **timing**: a date, an interval, or \"at the next revalidation\". These three\n  only, exactly one.\n\n⚠️ **The condition is not carried here**: it is `FitnessAssessment.focus`.\n\n⚠️ **`referral-file` level or complete file only.** Neither the certificate nor the\nEAMR notification carries it — invariants `certificate-no-assessment-detail` and\n`eamr-no-assessment-detail`. The format of the certificate (ARA.MED.130(a)(8)) lists only the\nlimitations; neither the condition nor the instruction has an item there.\n\n⚠️ **An instruction that fits no code is not represented here.** This is not\na defect of this extension: it does not accept a free string. The assessor's\nletter travels as a document, outside this extension.",
+      "description" : "An instruction associated with a **SIC** limitation (specific medical examination(s)): which\nexamination or test is requested, and by when. One instance per instruction.\n\nReferences: the SIC code is defined by **AMC2 MED.B.001(b)(8)**; the instruction is defined by\n**GM1 MED.A.025(a)(4)** — the AME or the AeMC must obtain \"details of the specific medical\ncondition and any associated instructions\" from the *medical assessor of the applicant's\nlicensing authority*.\n\n**Three elements, all closed — no free string.**\n- `limitation`: the SIC code, in `LimitationAnyVS` — the same code as on the certificate,\n  not a second copy of the label;\n- the **examination**: the item number of the examination form (201 to 250) when the item exists,\n  otherwise a code from the `SicExaminationVS` set. Exactly one of the two;\n- the **timing**: a date, an interval, or \"at the next revalidation\". These three\n  only, exactly one.\n\n⚠️ **The condition is not carried here**: it is `FitnessAssessment.focus`.\n\n⚠️ **`referral-file` level or complete file only.** Neither the certificate nor the\nEAMR notification carries it — invariants `certificate-no-assessment-detail` and\n`eamr-no-assessment-detail`. The format of the certificate (ARA.MED.130(a)(8)) lists only the\nlimitations; neither the condition nor the instruction has an item there.\n\n⚠️ **An instruction that fits no code is not represented here.** This is not\na defect of this extension: it does not accept a free string. The assessor's\nletter travels as a document, outside this extension.",
       "exampleBoolean" : false
     },
     {

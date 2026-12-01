@@ -41,7 +41,7 @@ References: the SIC code is defined by **AMC2 MED.B.001(b)(8)**; the instruction
 condition and any associated instructions"" from the *medical assessor of the applicant's
 licensing authority*.
 
-🔑 **Three elements, all closed — no free string.**
+**Three elements, all closed — no free string.**
 - `limitation`: the SIC code, in `LimitationAnyVS` — the same code as on the certificate,
   not a second copy of the label;
 - the **examination**: the item number of the examination form (201 to 250) when the item exists,

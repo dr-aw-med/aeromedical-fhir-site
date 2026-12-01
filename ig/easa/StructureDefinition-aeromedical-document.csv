@@ -27,7 +27,7 @@ contained resources","",0,*,"","","","Resource","Contained, inline Resources","T
 ext-1:Must have either extensions or value[x], not both {extension.exists() != value.exists()}"
 "Composition.extension:documentType","Composition.extension","documentType","","",1,1,"","","","Extension {https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document-type}","Aeromedical Document Type","Nature of the document: medical certificate, or cabin crew medical report (MED.C.030).
 
-🔑 **Determined by the class, not chosen.** Classes 1, 2, 3 and LAPL → certificate;
+**Determined by the class, not chosen.** Classes 1, 2, 3 and LAPL → certificate;
 cabin crew → report. An invariant of the profile checks it.","","","","","","","","","",,,,,"",,,,"DomainResource.extension",0,*,"ele-1","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
 ext-1:Must have either extensions or value[x], not both {extension.exists() != value.exists()}"
 "Composition.extension:disclosureLevel","Composition.extension","disclosureLevel","","",1,1,"","","","Extension {https://aeromedical-fhir.org/ig/easa/StructureDefinition/disclosure-level}","Disclosure Level","Disclosure level, and therefore recipient. Three levels: EAMR notification (class 1
@@ -40,7 +40,7 @@ is determined.","","","","","","","","","",,,,,"",,,,"DomainResource.extension",
 ext-1:Must have either extensions or value[x], not both {extension.exists() != value.exists()}"
 "Composition.extension:validity","Composition.extension","validity","","",0,*,"","","","Extension {https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-validity}","One entry per class covered — ARA.MED.130(a)(9) provides for up to four","A validity period, for ONE class.
 
-🔴 **Repeatable, and it is the official format that requires it.** `ARA.MED.130(a)(9)` asks for
+**Repeatable, and it is the official format that requires it.** `ARA.MED.130(a)(9)` asks for
 the expiry date ""for: (i) Class 1, (ii) **Class 1 single-pilot commercial
 operations carrying passengers**, (iii) Class 2, (iv) LAPL"" — that is, up to **four**
 dates on a single certificate, one of them for the single-pilot commercial case, which is
@@ -52,12 +52,12 @@ one class, each with its validity.","","","","","","","","","",,,,,"",,,,"Domain
 ext-1:Must have either extensions or value[x], not both {extension.exists() != value.exists()}"
 "Composition.extension:examination","Composition.extension","examination","","",0,1,"","","","Extension {https://aeromedical-fhir.org/ig/easa/StructureDefinition/examination-event}","Examination Event","Place of the examination — required by ARA.MED.160(b)(2) for the EAMR notification, and by ARA.MED.130(a)(10) on the certificate.
 
-🔑 **The State of the assessment** (`state`) is an element separate from the place (`place`, a string) — editor's decision (Medcore SAS),
+**The State of the assessment** (`state`) is an element separate from the place (`place`, a string) — editor's decision (Medcore SAS),
 25 November 2026, an element common to pilots and cabin crew. AMC1 MED.C.030(b)(1): ""The
 State where the aero-medical assessment of the Cabin Crew Attestation (CCA) applicant/holder was
 conducted (I)"".
 
-🔑 **Confirmed by editor's decision (Medcore SAS), 26 November 2026**: `state` is the State in which the certificate was
+**Confirmed by editor's decision (Medcore SAS), 26 November 2026**: `state` is the State in which the certificate was
 made, the State of the assessment, for pilots as for cabin crew.
 
 ⚠️ **Still open: item (I) of the pilot certificate does not say the same thing.** ARA.MED.130(a)(1)
@@ -199,7 +199,7 @@ ext-1:Must have either extensions or value[x], not both {extension.exists() != v
 "Composition.section:limitations.extension:limitation","Composition.section.extension","limitation","","",0,*,"","","","Extension {https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-limitation}","Aeromedical Limitation","A limitation borne by the document. The code comes from the official list of the regulation
 applicable to the class — three lists, see `LimitationAnyVS`.
 
-🔑 **Set in ONE place only**: the ""limitations"" section of the document. The previous
+**Set in ONE place only**: the ""limitations"" section of the document. The previous
 version set it on `Composition` AND on `ClinicalImpression`, that is, two sources of
 truth for the same fact.
 
@@ -210,14 +210,14 @@ ARA.MED.160(b)(2), and ""details of the limitations will not be recorded in the 
 ext-1:Must have either extensions or value[x], not both {extension.exists() != value.exists()}"
 "Composition.section:limitations.extension:limitationPresence","Composition.section.extension","limitationPresence","","",0,1,"","","","Extension {https://aeromedical-fhir.org/ig/easa/StructureDefinition/limitation-presence}","Limitation Presence","Presence of a limitation, as a boolean, **without the limitation itself**.
 
-🔑 It is the only limitation element that the EAMR notification carries, and it is a
+It is the only limitation element that the EAMR notification carries, and it is a
 requirement, not a design choice: ARA.MED.160(b)(2) transmits only the ""status of
 limitations"", and EDPS notification 2016-0271 specifies ""details of the limitations
 will not be recorded in the EAMR"".","","","","","","","","","",,,,,"",,,,"Element.extension",0,*,"ele-1","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
 ext-1:Must have either extensions or value[x], not both {extension.exists() != value.exists()}"
 "Composition.section:limitations.extension:adverseDecisionPresence","Composition.section.extension","adverseDecisionPresence","","",0,1,"","","","Extension {https://aeromedical-fhir.org/ig/easa/StructureDefinition/adverse-decision-presence}","Adverse Decision Presence","Existence of a denial, a suspension or a revocation, **without the reason**.
 
-🔑 Same reason: ARA.MED.160(b)(2) transmits the ""status of that certificate (new,
+Same reason: ARA.MED.160(b)(2) transmits the ""status of that certificate (new,
 released, suspended or revoked)"", and the EDPS notification specifies ""reasons for which a
 medical certificate has been denied, suspended or revoked will not be recorded in the
 EAMR"".

@@ -4,18 +4,18 @@
   <id value="limitation-any-vs"/>
   <language value="en"/>
   <text>
-    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: ValueSet limitation-any-vs</b></p><a name="limitation-any-vs"> </a><a name="hclimitation-any-vs"> </a><p>This value set includes codes based on the following rules:</p><ul><li>Include all codes defined in <a href="CodeSystem-limitation-part-med.html"><code>https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;0.2.0</span></li><li>Include all codes defined in <a href="CodeSystem-limitation-part-atco-med.html"><code>https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-atco-med</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;0.2.0</span></li><li>Include all codes defined in <a href="CodeSystem-limitation-cabin-crew.html"><code>https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-cabin-crew</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;0.2.0</span></li></ul></div>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: ValueSet limitation-any-vs</b></p><a name="limitation-any-vs"> </a><a name="hclimitation-any-vs"> </a><p>This value set includes codes based on the following rules:</p><ul><li>Include all codes defined in <a href="CodeSystem-limitation-part-med.html"><code>https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;0.3.0</span></li><li>Include all codes defined in <a href="CodeSystem-limitation-part-atco-med.html"><code>https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-atco-med</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;0.3.0</span></li><li>Include all codes defined in <a href="CodeSystem-limitation-cabin-crew.html"><code>https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-cabin-crew</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;0.3.0</span></li></ul></div>
   </text>
   <url value="https://aeromedical-fhir.org/ig/easa/ValueSet/limitation-any-vs"/>
   <identifier>
     <system value="urn:ietf:rfc:3986"/>
     <value value="urn:oid:2.25.337946871179614059502958299119580988825.48.9"/>
   </identifier>
-  <version value="0.2.0"/>
+  <version value="0.3.0"/>
   <name value="LimitationAnyVS"/>
   <title value="Limitation Codes — any regulation"/>
   <status value="draft"/>
-  <date value="2026-12-01T22:03:34+00:00"/>
+  <date value="2026-12-01T22:33:49+00:00"/>
   <publisher value="Medcore SAS"/>
   <description value="Union of the three official lists, for a consumer that accepts all classes.&#xA;&#xA;⚠️ **This set does not say which code goes with which class.** A shared code — `TML`, `VDL`,&#xA;`CCL`, `HAL`, `SIC`, `SSL` — appears in it several times, once per regulation, and with&#xA;DIFFERENT official labels. The set specific to the regulation is to be preferred as soon as the class&#xA;is known, that is, almost always: the class is mandatory on the document."/>
   <compose>

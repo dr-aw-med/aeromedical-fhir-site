@@ -1,4 +1,4 @@
-# Aeromedical Examination Type (value set) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# Aeromedical Examination Type (value set) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## ValueSet: Aeromedical Examination Type (value set) 
 
@@ -29,11 +29,11 @@
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:2.25.337946871179614059502958299119580988825.48.4"
   }],
-  "version" : "0.2.0",
+  "version" : "0.3.0",
   "name" : "ExaminationTypeVS",
   "title" : "Aeromedical Examination Type (value set)",
   "status" : "draft",
-  "date" : "2026-12-01T22:03:34+00:00",
+  "date" : "2026-12-01T22:33:49+00:00",
   "publisher" : "Medcore SAS",
   "description" : "Initial, revalidation, renewal.",
   "compose" : {

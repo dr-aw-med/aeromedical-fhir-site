@@ -1,4 +1,4 @@
-# Home - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+# Home - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
 
 ## Home
 
@@ -10,9 +10,11 @@ FHIR profiles, extensions and terminologies for **European aeromedical fitness d
 
 **Draft.** Not official. **Neither validated nor endorsed by any authority** — not EASA, not a national authority, not HL7. Comments are welcome: write to [contact@aeromedical-fhir.org](mailto:contact@aeromedical-fhir.org).
 
+Work on this guide started in October 2026; see the [Version history](version-history.md).
+
 #### What this guide describes, and what it does not
 
-🔑 It describes **the data that the software of the examining doctor (AME, GMP or OHMP) transmits to the authority**.
+It describes **the data that the software of the examining doctor (AME, GMP or OHMP) transmits to the authority**.
 
 It **does not describe** the document that the authority then issues to the applicant or certificate holder: neither the paper certificate, whose format is set by `ARA.MED.130` and `ATCO.AR.F.005`, nor the electronic licence, whose format is set by Appendix 4 to ICAO Annex 1. These objects have their official formats, and it is not for an implementation guide to redefine them.
 
@@ -55,7 +57,11 @@ Write to [contact@aeromedical-fhir.org](mailto:contact@aeromedical-fhir.org). Co
 
 #### Licence
 
-The content of this guide is under **CC0-1.0**. 🔴 **Except the EASA texts** it quotes, which remain under the conditions of their publisher: **Easy Access Rules for Aircrew**, Regulation (EU) No 1178/2011, Nov 2025 ([https://www.easa.europa.eu/en/downloads/115485/en](https://www.easa.europa.eu/en/downloads/115485/en)), and **Easy Access Rules for ATCO Licensing**, Regulation (EU) 2015/340, Revision from March 2024 ([https://www.easa.europa.eu/en/downloads/19632/en](https://www.easa.europa.eu/en/downloads/19632/en)). The extracts used to prepare this guide are not published; the documents read are listed on the [Sources](sources.md) page.
+The content of this guide is under **CC0-1.0**. **Except the EASA texts** it quotes, which remain under the conditions of their publisher: **Easy Access Rules for Aircrew**, Regulation (EU) No 1178/2011, Nov 2025 ([https://www.easa.europa.eu/en/downloads/115485/en](https://www.easa.europa.eu/en/downloads/115485/en)), and **Easy Access Rules for ATCO Licensing**, Regulation (EU) 2015/340, Revision from March 2024 ([https://www.easa.europa.eu/en/downloads/19632/en](https://www.easa.europa.eu/en/downloads/19632/en)). The extracts used to prepare this guide are not published; the documents read are listed on the [Sources](sources.md) page.
 
-🔴 **Another exception: the form labels.** The whole guide is under CC0-1.0, except the labels of the EASA forms reproduced in the `Questionnaire` resources: © EASA, reproduced with the publisher's permission, "provided the source is acknowledged". The source is cited in `Questionnaire.copyright` of each questionnaire.
+**Another exception: the form labels.** The whole guide is under CC0-1.0, except the labels of the EASA forms reproduced in the `Questionnaire` resources: © EASA, reproduced with the publisher's permission, "provided the source is acknowledged". The source is cited in `Questionnaire.copyright` of each questionnaire.
+
+#### Publication
+
+First draft: October 2026; first published: 1 December 2026.
 
