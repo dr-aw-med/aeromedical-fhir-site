@@ -1,0 +1,30 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "sic-due-event",
+  "language" : "en",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem sic-due-event</b></p><a name=\"sic-due-event\"> </a><a name=\"hcsic-due-event\"> </a><p>This case-sensitive code system <code>https://aeromedical-fhir.org/ig/easa/CodeSystem/sic-due-event</code> defines the following code:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">at-next-revalidation<a name=\"sic-due-event-at-next-revalidation\"> </a></td><td>At next revalidation</td><td>At the next revalidation of the certificate.</td></tr></table></div>"
+  },
+  "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/sic-due-event",
+  "identifier" : [{
+    "system" : "urn:ietf:rfc:3986",
+    "value" : "urn:oid:2.25.337946871179614059502958299119580988825.16.16"
+  }],
+  "version" : "0.2.0",
+  "name" : "SicDueEventCS",
+  "title" : "SIC Due Event (code system)",
+  "status" : "draft",
+  "experimental" : false,
+  "date" : "2026-12-01T22:03:34+00:00",
+  "publisher" : "Medcore SAS",
+  "description" : "Event-based timing of a SIC instruction. Editor's decision (Medcore SAS), 13 November 2026: a date, an interval, or \"at the next revalidation\" — these three only.",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 1,
+  "concept" : [{
+    "code" : "at-next-revalidation",
+    "display" : "At next revalidation",
+    "definition" : "At the next revalidation of the certificate."
+  }]
+}

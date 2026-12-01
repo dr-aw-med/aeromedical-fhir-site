@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+
+
+
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>Sources - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
+    <link href="assets/css/project.css" rel="stylesheet"/>
+  	<!-- Placeholder for child template CSS declarations -->
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="assets/js/direction-management.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="fhir-logo" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="fhir-logo" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="fhir-logo" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body onload="document.body.style.opacity='1'">
+<div id="draft-banner" role="note" style="position:sticky;top:0;z-index:2147483647;background:#8a1c1c;color:#fff;text-align:center;padding:6px 12px;font:600 14px/1.4 system-ui,sans-serif">Draft — not official, not endorsed by any authority</div>
+
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"9"}
+    h3,h4,h5,h6{--heading-prefix:"9"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <!-- Placeholder for child template header declarations -->
+
+
+        <div id="ig-status" data-fhir="generated">
+          <p><span style="font-size:12pt;font-weight:bold">Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED)</span>
+            <br/>
+            <span style="display:inline-block;">0.2.0 - ci-build
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml  -->
+
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">Home</a>
+  </li>
+  <li>
+    <a href="scope.html">Scope</a>
+  </li>
+  <li>
+    <a href="levels.html">Levels</a>
+  </li>
+  <li>
+    <a href="profiles.html">Profiles</a>
+  </li>
+  <li>
+    <a href="terminology.html">Terminology</a>
+  </li>
+  <li>
+    <a href="mapping.html">Mapping</a>
+  </li>
+  <li>
+    <a href="epl.html">EPL</a>
+  </li>
+  <li>
+    <a href="related-work.html">Related work</a>
+  </li>
+  <li>
+    <a href="sources.html">Sources</a>
+  </li>
+  <li>
+    <a href="version-history.html">Version history</a>
+  </li>
+  <li>
+    <a href="artifacts.html">Artifacts</a>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+
+              
+
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Sources</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<style type="text/css">
+h2:before{color:silver;counter-increment:section;content:var(--heading-prefix) " ";}
+h3:before{color:silver;counter-increment:sub-section;content:var(--heading-prefix) "." counter(sub-section) " ";}
+h4:before{color:silver;counter-increment:composite;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) " ";}
+h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) " ";}
+h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
+</style>
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) - Local Development build (v0.2.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://aeromedical-fhir.org/ig/easa/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <h2>Sources</h2>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <p><!-- white space is critical inside of capture --></p>
+<div>
+<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
+</div>
+<h3 id="regulatory-sources--edition-address-fingerprint">Regulatory sources — edition, address, fingerprint</h3>
+
+<blockquote>
+  <p><strong>No PDF is committed.</strong> This file records what is needed to find and verify each source:
+its edition, its official address, and the SHA-256 fingerprint of the file actually read.
+A fingerprint makes it possible to see that a source has changed edition under the same URL.</p>
+</blockquote>
+
+<h4 id="method">Method</h4>
+
+<p>Each source is retrieved from the <strong>publisher's site</strong> (EASA, EUR-Lex, EDPS), never from a
+mirror. The text is extracted with <code class="language-plaintext highlighter-rouge">pdftotext -layout</code> for PDFs, and the extracts kept
+(not published) bear their provenance and their bounds at the top.</p>
+
+<p>⚠️ <strong>Two extraction artefacts, measured, which apply to all these PDF sources</strong>:</p>
+
+<ol>
+  <li><strong>the paragraph labels</strong> <code class="language-plaintext highlighter-rouge">(a)</code>, <code class="language-plaintext highlighter-rouge">(b)</code>, <code class="language-plaintext highlighter-rouge">(1)</code> are printed in a margin column and land in
+the text stream <strong>before</strong> the paragraph they designate. A paragraph is verified by its
+<strong>text</strong>, never by the position of its label;</li>
+  <li><strong>page breaks</strong> (<code class="language-plaintext highlighter-rouge">\x0c</code>) are counted as line ends by Python's <code class="language-plaintext highlighter-rouge">str.splitlines()</code> and
+ignored by <code class="language-plaintext highlighter-rouge">grep -n</code> / <code class="language-plaintext highlighter-rouge">wc -l</code>. Always split on <code class="language-plaintext highlighter-rouge">\n</code> alone, otherwise the numbering
+drifts with the pagination.</li>
+</ol>
+
+<h4 id="the-sources">The sources</h4>
+
+<table>
+  <thead>
+    <tr>
+      <th>source</th>
+      <th>what it provides</th>
+      <th>edition</th>
+      <th>address</th>
+      <th>SHA-256 of the file read</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Part-MED</strong> — Easy Access Rules for Aircrew, Reg. (EU) No 1178/2011, ANNEX IV</td>
+      <td>classes 1, 2, LAPL; cabin crew (Subpart C); limitation codes (AMC2 MED.B.001)</td>
+      <td><strong>Nov 2025</strong></td>
+      <td>extracts not published, official sources below (same document as the next line)</td>
+      <td><code class="language-plaintext highlighter-rouge">49882376c70245fab3f2fa51d42fb711b3f14ee440dbca74a66e8ce78aec90eb</code> <em>(of the extracted text file, not of a PDF)</em></td>
+    </tr>
+    <tr>
+      <td><strong>Easy Access Rules for Aircrew</strong> — Reg. (EU) No 1178/2011, complete document</td>
+      <td>common source of the next three lines</td>
+      <td><strong>Nov 2025</strong>, 1869 pages (<code class="language-plaintext highlighter-rouge">pdfinfo</code>); the printed folios read "Page … of 1870". This is the only edition this guide refers to</td>
+      <td>https://www.easa.europa.eu/en/downloads/115485/en — ⚠️ on 1 December 2026 this address serves a later edition (folios "Nov 2026", 2094 pages, SHA-256 <code class="language-plaintext highlighter-rouge">03d9a030c060a5bf26acd0fded68ece9c7e734b26d195589a8d6272d087b7352</code>)</td>
+      <td><code class="language-plaintext highlighter-rouge">96ff0e38e48eba950633a70b056a06d8a60548bf097257aa55c134393d0272b7</code></td>
+    </tr>
+    <tr>
+      <td>↳ <strong>Part-ARA, subpart MED</strong> — ANNEX VI</td>
+      <td><code class="language-plaintext highlighter-rouge">ARA.MED.130</code> <strong>format of the certificate</strong> and validity per class (a)(9); <code class="language-plaintext highlighter-rouge">ARA.MED.160</code> EAMR; <code class="language-plaintext highlighter-rouge">ARA.MED.150</code> record-keeping; <code class="language-plaintext highlighter-rouge">ARA.MED.125</code> referral; <strong>AMC1 ARA.MED.135(a) and (b);(c): application and examination forms</strong> (classes 1, 2, 3; LAPL), from which the item numbering comes</td>
+      <td>idem</td>
+      <td>idem — extracts not published, official sources below; lines 77284 to 79070 of the complete text, <strong>verified identical</strong> to the PDF above on 9 October 2026</td>
+      <td>idem</td>
+    </tr>
+    <tr>
+      <td>↳ <strong>Part-CC</strong> — ANNEX V</td>
+      <td><code class="language-plaintext highlighter-rouge">CC.CCA.100</code> issue of the cabin crew <strong>attestation</strong>; <code class="language-plaintext highlighter-rouge">CC.GEN.025(b)(2)</code> compliance with Part-MED in order to exercise</td>
+      <td>idem</td>
+      <td>idem — extracts not published, official sources below</td>
+      <td>idem</td>
+    </tr>
+    <tr>
+      <td>↳ <strong>Part-FCL</strong> — ANNEX I</td>
+      <td>headings of Subparts A to K; <code class="language-plaintext highlighter-rouge">FCL.100</code>, <code class="language-plaintext highlighter-rouge">FCL.200</code>, <code class="language-plaintext highlighter-rouge">FCL.300</code>, <code class="language-plaintext highlighter-rouge">FCL.400.A</code>, <code class="language-plaintext highlighter-rouge">FCL.405.A</code>, <code class="language-plaintext highlighter-rouge">FCL.500</code> — verification of the eight <code class="language-plaintext highlighter-rouge">FCL.*</code> references of the original guide</td>
+      <td>idem</td>
+      <td>idem — extracts not published, official sources below</td>
+      <td>idem</td>
+    </tr>
+    <tr>
+      <td><strong>Part-ATCO.MED</strong> — Easy Access Rules for ATCO Licensing, Reg. (EU) 2015/340, ANNEX IV</td>
+      <td><strong>class 3</strong>: certificate, validity, referral, limitations (AMC2 ATCO.MED.B.001)</td>
+      <td><strong>Revision from March 2024</strong>, corrected on 8 July 2024</td>
+      <td>PDF: https://www.easa.europa.eu/en/downloads/19632/en · page: https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-air-traffic-controllers-licensing-and</td>
+      <td><code class="language-plaintext highlighter-rouge">3e7233b5f0a611a42c6479ce63b2e30b584f4a70de7c0694f115a801230a34cc</code></td>
+    </tr>
+    <tr>
+      <td><strong>Part-ATCO.AR, section F</strong> — same document, ANNEX II</td>
+      <td><strong>format of the class 3 certificate</strong> (ATCO.AR.F.005) and <strong>aero-medical forms</strong> (AMC1 ATCO.AR.F.020), from which the item numbering comes</td>
+      <td>idem</td>
+      <td>idem</td>
+      <td>idem</td>
+    </tr>
+    <tr>
+      <td><strong>EASA, record of processing 082 — EAMR</strong></td>
+      <td>the data categories of the EAMR, on the EASA side</td>
+      <td>last updated <strong>22.09.2021</strong>, ref. Ares(2021)5835925</td>
+      <td>https://www.easa.europa.eu/sites/default/files/dfu/082%20-%20EAMR%20-%20Record%20%26%20Privacy%20Statement.pdf</td>
+      <td><code class="language-plaintext highlighter-rouge">e1c693f3ebec48c1d9dc75729d99a96cd98c019c4c3d5fe0c2bac9319b343a28</code></td>
+    </tr>
+    <tr>
+      <td><strong>EDPS, notification 2016-0271 — EAMR</strong></td>
+      <td><strong>the numbered list of the 14 fields</strong> of the EAMR, and the three restrictions (no photograph, no limitation detail, no reason)</td>
+      <td>initial notification, file 1368</td>
+      <td>https://www.edps.europa.eu/sites/default/files/register/notification_file/1368_-<em>2016-0271</em>-_notification.pdf</td>
+      <td><code class="language-plaintext highlighter-rouge">b10c58e0c2959a985320226fad8f0af0…</code> ⚠️ <strong>truncated</strong>: on 9 October 2026 the EDPS site answered <strong>403</strong> to the download, and the complete fingerprint could not be recomputed</td>
+    </tr>
+    <tr>
+      <td><strong>EASA NPA 2024-08 (A)</strong> — RMT.0737</td>
+      <td>electronic licence: ISO/IEC 18013-5:2021, ICAO Doc 10190, namespace <code class="language-plaintext highlighter-rouge">int.easa.epl</code>, medical content of the EPL, <strong>10-year transition</strong></td>
+      <td>NPA published, comments closed on 19 March 2025</td>
+      <td>https://www.easa.europa.eu/en/downloads/140809/en · page: https://www.easa.europa.eu/en/document-library/notices-of-proposed-amendment/npa-2024-08</td>
+      <td><code class="language-plaintext highlighter-rouge">31f333c13ac1cb65b2f12d5d65197abdce1e29e3fe50531b5053af6544a6669a</code></td>
+    </tr>
+    <tr>
+      <td><strong>ICAO Annex 1, Chapter 5 and Appendix 4 — extract published by the UK CAA</strong></td>
+      <td>labels of items <strong>XVa to XVd</strong> of the electronic licence (<a href="epl.html">Electronic personnel licence</a> page)</td>
+      <td>consultation copy, footers dated <strong>3/11/22</strong>, <strong>with no amendment number</strong>; 6 pages</td>
+      <td>https://consultations.caa.co.uk/flight-operations-policy/consultation-on-changes-to-uk-regulations-recognis/user_uploads/annex-i-chapter-5-and-appendix-4-copyright-icao.pdf — 🔴 <strong>not committed</strong> (ICAO copyright, use limited to the consultation)</td>
+      <td><code class="language-plaintext highlighter-rouge">02fa1e0abb415dc2cf56de65b26376e1e3ca6cb624d99e1ad6cf28e8befe83a3</code></td>
+    </tr>
+    <tr>
+      <td><strong>Regulation (EU) No 1178/2011, consolidated text</strong></td>
+      <td>to settle <code class="language-plaintext highlighter-rouge">MED.D.001</code> / <code class="language-plaintext highlighter-rouge">MED.D.011</code></td>
+      <td>consolidation as of <strong>13 February 2025</strong> (CELEX <code class="language-plaintext highlighter-rouge">02011R1178-20250213</code>, header "13.02.2025 — 022.001", read on the page on 9 October 2026); conclusion re-verified on the current consolidated text of <strong>30 April 2026</strong> (CELEX <code class="language-plaintext highlighter-rouge">02011R1178-20260430</code>, "027.003")</td>
+      <td>https://eur-lex.europa.eu/eli/reg/2011/1178/2025-02-18 (serves the consolidated text of 13 February 2025)</td>
+      <td>⚠️ <strong>no stable fingerprint</strong>: the HTML page embeds a session identifier (<code class="language-plaintext highlighter-rouge">qid</code>), and its SHA-256 changes at each download (<code class="language-plaintext highlighter-rouge">5217b15e…</code> recorded on 8 October 2026, <code class="language-plaintext highlighter-rouge">8512041d…</code> on 9 October 2026). The reliable identifier is the CELEX plus the version number of the header</td>
+    </tr>
+  </tbody>
+</table>
+
+<h4 id="sources-to-acquire--not-yet-done">Sources to acquire — not yet done</h4>
+
+<p>Part-ARA, Part-CC and Part-FCL have been <strong>acquired</strong> since 9 October 2026 (table above).</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>source</th>
+      <th>what is needed from it</th>
+      <th>why it is missing</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>ICAO Annex 1, official text</strong></td>
+      <td>to confirm that the UK CAA extract (3/11/22) corresponds to the current edition (Amendment 179)</td>
+      <td>ICAO document, not freely downloadable; the labels XVa to XVd are <strong>read</strong> in the UK CAA extract (table above), not in the official text</td>
+    </tr>
+  </tbody>
+</table>
+
+<h4 id="️-an-anomaly-noted-in-a-source-and-not-corrected">⚠️ An anomaly noted in a source, and not corrected</h4>
+
+<p>EASA record 082 justifies the retention with: "<em>In accordance with Regulation EU 1178/2011,
+<strong>Annex IV</strong>, ARA.MED.150(b)</em>". Yet <code class="language-plaintext highlighter-rouge">ARA.MED.*</code> belongs to <strong>Part-ARA</strong>, which is <strong>Annex
+VI</strong>; Annex IV is Part-MED. 🩺 <em>Assumed</em>: a drafting error in the EASA form.
+It is reported without being corrected — it is not for this guide to rectify an official source,
+but whoever follows the reference must know where to look.</p>
+
+
+
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+  <script type="text/javascript" src="assets/js/flags.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container" data-fhir="generated">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+
+
+
+          IG © 2026+ Medcore SAS.  
+          Package org.aeromedical-fhir.easa#0.2.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Generated 
+  <span title="2026-12-01 22:03:00 +0000">
+    2026-12-01
+  </span>
+
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

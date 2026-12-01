@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="limitation-cabin-crew-vs"/>
+  <language value="en"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: ValueSet limitation-cabin-crew-vs</b></p><a name="limitation-cabin-crew-vs"> </a><a name="hclimitation-cabin-crew-vs"> </a><ul><li>Include all codes defined in <a href="CodeSystem-limitation-cabin-crew.html"><code>https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-cabin-crew</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;0.2.0</span></li></ul></div>
+  </text>
+  <url value="https://aeromedical-fhir.org/ig/easa/ValueSet/limitation-cabin-crew-vs"/>
+  <identifier>
+    <system value="urn:ietf:rfc:3986"/>
+    <value value="urn:oid:2.25.337946871179614059502958299119580988825.48.10"/>
+  </identifier>
+  <version value="0.2.0"/>
+  <name value="LimitationCabinCrewVS"/>
+  <title value="Limitation Codes — cabin crew medical report"/>
+  <status value="draft"/>
+  <date value="2026-12-01T22:03:34+00:00"/>
+  <publisher value="Medcore SAS"/>
+  <description value="The limitations of AMC1 MED.C.035. Cabin crew. Contains MCL, OOL and CVL, specific to cabin crew."/>
+  <compose>
+    <include>
+      <system value="https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-cabin-crew"/>
+    </include>
+  </compose>
+</ValueSet>

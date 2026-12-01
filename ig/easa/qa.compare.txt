@@ -1,0 +1,626 @@
+AeromedicalEU : Validation Results
+=========================================
+
+err = 0, warn = 56, info = 142, broken links = 0
+$--
+Generated $--. FHIR version $-- for org.aeromedical-fhir.easa#$-- (canonical = https://aeromedical-fhir.org/ig/easa)
+ Build Errors : 0 / 6 / 0
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Bundle-BundleCabinCrewReport : 0 / 3 / 17
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Bundle-BundleNegativeCabinCrewOutcome : 0 / 0 / 0
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Bundle-BundleNegativeCertificate : 0 / 0 / 0
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Bundle-BundleNegativeCertificateExamResults : 0 / 0 / 0
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Bundle-BundleNegativeCertificateExtraSectionCondition : 0 / 0 / 0
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Bundle-BundleNegativeCertificateSubsectionCondition : 0 / 0 / 0
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Bundle-BundleNegativeEamr : 0 / 0 / 0
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Bundle-BundleNegativeEamrSubsectionCondition : 0 / 0 / 0
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Bundle-BundleReferralFileSic : 0 / 4 / 19
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/CodeSystem-aeromedical-class : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/CodeSystem-aeromedical-document-kind : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/CodeSystem-aeromedical-document-status : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/CodeSystem-aeromedical-document-type : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/CodeSystem-aeromedical-examination-type : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/CodeSystem-aeromedical-role : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/CodeSystem-aeromedical-section : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/CodeSystem-disclosure-level : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/CodeSystem-fitness-outcome : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/CodeSystem-item-coding-status-cs : 0 / 1 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/CodeSystem-licence-type : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/CodeSystem-limitation-cabin-crew : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/CodeSystem-limitation-part-atco-med : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/CodeSystem-limitation-part-med : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/CodeSystem-limitation-regulation : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/CodeSystem-sic-due-event : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/CodeSystem-sic-examination : 0 / 1 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Composition-ExampleCabinCrewReport : 0 / 0 / 5
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Composition-ExampleCertificateClass1 : 0 / 1 / 6
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Composition-ExampleCertificateClass3 : 0 / 0 / 5
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Composition-ExampleEamrNotification : 0 / 1 / 4
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Composition-ExampleReferralFile : 0 / 0 / 4
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Composition-ExampleReferralFileSic : 0 / 0 / 3
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Composition-NegativeCabinCrewReportWithLimitedFit : 0 / 0 / 0
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Composition-NegativeCertificateExamResults : 0 / 0 / 0
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Composition-NegativeCertificateExtraSectionCondition : 0 / 0 / 0
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Composition-NegativeCertificateSubsectionCondition : 0 / 0 / 0
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Composition-NegativeCertificateWithAssessmentDetail : 0 / 0 / 0
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Composition-NegativeEamrSubsectionCondition : 0 / 0 / 0
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Composition-NegativeEamrWithAssessmentDetail : 0 / 0 / 0
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Condition-ExampleConditionFictive : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/DiagnosticReport-ExampleExamReport : 0 / 0 / 2
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/ImplementationGuide-org.aeromedical-fhir.easa : 0 / 1 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Observation-ExampleBloodPressure : 0 / 0 / 2
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Observation-ExampleFitnessCabinCrew : 0 / 0 / 2
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Observation-ExampleFitnessClass1 : 0 / 0 / 2
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Observation-ExampleFitnessClass1Sic : 0 / 0 / 4
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Observation-ExampleFitnessClass3 : 0 / 0 / 2
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Observation-NegativeFitnessCabinCrewWithLimitations : 0 / 0 / 2
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Organization-ExampleAuthority : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Patient-ExampleCabinCrew : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Patient-ExampleControllerClass3 : 0 / 1 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Patient-ExamplePilotClass1 : 0 / 1 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Practitioner-ExampleAME : 0 / 2 / 2
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Practitioner-ExampleAssessor : 0 / 1 / 3
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Questionnaire-ApplicationFormQuestionnaire : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Questionnaire-CabinCrewMedicalReportQuestionnaire : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Questionnaire-ExaminationReportClass123Questionnaire : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Questionnaire-ExaminationReportLaplQuestionnaire : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Questionnaire-NegativeQuestionnaireCodeAndMark : 0 / 0 / 0
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/Questionnaire-NegativeQuestionnaireNeitherCodeNorMark : 0 / 0 / 0
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/QuestionnaireResponse-ExampleApplicationFormResponse : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/QuestionnaireResponse-ExampleCabinCrewMedicalReportResponse : 0 / 0 / 2
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/QuestionnaireResponse-ExampleExaminationReportLaplResponse : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/QuestionnaireResponse-ExampleExaminationReportResponse : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/StructureDefinition-adverse-decision-presence : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/StructureDefinition-aeromedical-centre : 0 / 1 / 12
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/StructureDefinition-aeromedical-class : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/StructureDefinition-aeromedical-document : 0 / 13 / 11
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/StructureDefinition-aeromedical-document-status-ext : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/StructureDefinition-aeromedical-document-type : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/StructureDefinition-aeromedical-exam-report : 0 / 0 / 3
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/StructureDefinition-aeromedical-examination-type : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/StructureDefinition-aeromedical-examiner : 0 / 0 / 21
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/StructureDefinition-aeromedical-limitation : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/StructureDefinition-aeromedical-observation : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/StructureDefinition-aeromedical-validity : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/StructureDefinition-aircraft-crew-member : 0 / 2 / 40
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/StructureDefinition-aviation-authority : 0 / 0 / 11
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/StructureDefinition-disclosure-level : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/StructureDefinition-easa-form-questionnaire : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/StructureDefinition-examination-event : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/StructureDefinition-fitness-assessment : 0 / 0 / 3
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/StructureDefinition-form-item : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/StructureDefinition-item-coding-status : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/StructureDefinition-licence-type-ext : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/StructureDefinition-limitation-presence : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/StructureDefinition-regulatory-basis : 0 / 0 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/StructureDefinition-sic-instruction : 0 / 1 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/ValueSet-aeromedical-class-vs : 0 / 1 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/ValueSet-aeromedical-document-status-vs : 0 / 1 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/ValueSet-aeromedical-document-type-vs : 0 / 1 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/ValueSet-aeromedical-examination-type-vs : 0 / 1 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/ValueSet-disclosure-level-vs : 0 / 1 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/ValueSet-fitness-outcome-vs : 0 / 1 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/ValueSet-item-coding-status-vs : 0 / 1 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/ValueSet-licence-type-vs : 0 / 1 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/ValueSet-limitation-any-vs : 0 / 1 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/ValueSet-limitation-cabin-crew-vs : 0 / 1 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/ValueSet-limitation-part-atco-med-vs : 0 / 1 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/ValueSet-limitation-part-med-vs : 0 / 1 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/ValueSet-limitation-regulation-vs : 0 / 1 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/ValueSet-sic-due-event-vs : 0 / 1 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/ValueSet-sic-examination-vs : 0 / 1 / 1
+ /home/runner/work/aeromedical-fhir-ig/aeromedical-fhir-ig/fsh-generated/resources/ValueSet-sic-interval-unit-vs : 0 / 1 / 1
+</table>
+
+== n/a ==
+WARNING: ImplementationGuide: The IG's repository has 6 scripts or programs in sub-folders: scripts/generer_pages.py, scripts/generer_questionnaires.py, scripts/preparer_site.py, scripts/resumer_qa.py, scripts/valider_exemples.py, scripts/verifier_audit.py. The IG Publisher doesn't run them, but they arrive with every pull: don't run them unless you know what they do. Scripts and programs don't belong in an IG's repository
+WARNING: ImplementationGuide: The assigned auto-oid-root value '2.25.337946871179614059502958299119580988825' is not registered in https://github.com/FHIR/ig-registry/blob/master/oid-assignments.json so isn't known to be valid
+WARNING: 1: The HTML fragment 'ip-statements.xhtml' is not included anywhere in the produced implementation guide
+WARNING: 2: An HTML fragment from the set [cross-version-analysis.xhtml, cross-version-analysis-inline.xhtml] is not included anywhere in the produced implementation guide
+WARNING: 3: An HTML fragment from the set [dependency-table.xhtml, dependency-table-short.xhtml, dependency-table-nontech.xhtml] is not included anywhere in the produced implementation guide
+WARNING: 4: The HTML fragment 'globals-table.xhtml' is not included anywhere in the produced implementation guide
+
+
+== fsh-generated/resources/Bundle-BundleCabinCrewReport.json ==
+WARNING: Bundle/BundleCabinCrewReport: Bundle.identifier.system: No definition could be found for URL value 'urn:example:bundle'
+INFORMATION: Bundle/BundleCabinCrewReport: Bundle.entry[0].resource/*Composition/ExampleCabinCrewReport*/.type: None of the codings provided are in the value set 'FHIR Document Type Codes' (http://hl7.org/fhir/ValueSet/doc-typecodes|4.0.1), and a coding is recommended to come from this value set (codes = https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind#aeromedical-document)
+INFORMATION: Bundle/BundleCabinCrewReport: Bundle.entry[0].resource/*Composition/ExampleCabinCrewReport*/.section[0].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+INFORMATION: Bundle/BundleCabinCrewReport: Bundle.entry[0].resource/*Composition/ExampleCabinCrewReport*/.section[1].extension[0].extension[0].value.ofType(Coding): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-cabin-crew|0.2.0
+INFORMATION: Bundle/BundleCabinCrewReport: Bundle.entry[0].resource/*Composition/ExampleCabinCrewReport*/.section[1].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+WARNING: Bundle/BundleCabinCrewReport: Bundle.entry[2].resource/*Practitioner/ExampleAME*/.identifier[0].system: No definition could be found for URL value 'urn:example:ame'
+WARNING: Bundle/BundleCabinCrewReport: Bundle.entry[2].resource/*Practitioner/ExampleAME*/.qualification[0].identifier[0].system: No definition could be found for URL value 'urn:example:ame'
+INFORMATION: Bundle/BundleCabinCrewReport: Bundle.entry[2].resource/*Practitioner/ExampleAME*/.qualification[0].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-role|0.2.0
+INFORMATION: Bundle/BundleCabinCrewReport: Bundle.entry[3].resource/*Observation/ExampleFitnessCabinCrew*/.code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+INFORMATION: Bundle/BundleCabinCrewReport: Bundle.entry[3].resource/*Observation/ExampleFitnessCabinCrew*/.value.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/fitness-outcome|0.2.0
+INFORMATION: Bundle/BundleCabinCrewReport: Bundle: Can't find 'Organization/ExampleAuthority' in the bundle (Bundle.entry[2].resource.qualification[0].issuer)
+
+
+== fsh-generated/resources/Bundle-BundleNegativeCabinCrewOutcome.json ==
+
+
+== fsh-generated/resources/Bundle-BundleNegativeCertificate.json ==
+
+
+== fsh-generated/resources/Bundle-BundleNegativeCertificateExamResults.json ==
+
+
+== fsh-generated/resources/Bundle-BundleNegativeCertificateExtraSectionCondition.json ==
+
+
+== fsh-generated/resources/Bundle-BundleNegativeCertificateSubsectionCondition.json ==
+
+
+== fsh-generated/resources/Bundle-BundleNegativeEamr.json ==
+
+
+== fsh-generated/resources/Bundle-BundleNegativeEamrSubsectionCondition.json ==
+
+
+== fsh-generated/resources/Bundle-BundleReferralFileSic.json ==
+WARNING: Bundle/BundleReferralFileSic: Bundle.identifier.system: No definition could be found for URL value 'urn:example:bundle'
+INFORMATION: Bundle/BundleReferralFileSic: Bundle.entry[0].resource/*Composition/ExampleReferralFileSic*/.type: None of the codings provided are in the value set 'FHIR Document Type Codes' (http://hl7.org/fhir/ValueSet/doc-typecodes|4.0.1), and a coding is recommended to come from this value set (codes = https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind#aeromedical-document)
+INFORMATION: Bundle/BundleReferralFileSic: Bundle.entry[0].resource/*Composition/ExampleReferralFileSic*/.section[0].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+WARNING: Bundle/BundleReferralFileSic: Bundle.entry[1].resource/*Patient/ExamplePilotClass1*/.identifier[0].system: No definition could be found for URL value 'urn:example:licence'
+WARNING: Bundle/BundleReferralFileSic: Bundle.entry[2].resource/*Practitioner/ExampleAME*/.identifier[0].system: No definition could be found for URL value 'urn:example:ame'
+WARNING: Bundle/BundleReferralFileSic: Bundle.entry[2].resource/*Practitioner/ExampleAME*/.qualification[0].identifier[0].system: No definition could be found for URL value 'urn:example:ame'
+INFORMATION: Bundle/BundleReferralFileSic: Bundle.entry[2].resource/*Practitioner/ExampleAME*/.qualification[0].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-role|0.2.0
+INFORMATION: Bundle/BundleReferralFileSic: Bundle.entry[4].resource/*Observation/ExampleFitnessClass1Sic*/.extension[3].extension[0].value.ofType(Coding): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med|0.2.0
+INFORMATION: Bundle/BundleReferralFileSic: Bundle.entry[4].resource/*Observation/ExampleFitnessClass1Sic*/.extension[4].extension[0].value.ofType(Coding): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med|0.2.0
+INFORMATION: Bundle/BundleReferralFileSic: Bundle.entry[4].resource/*Observation/ExampleFitnessClass1Sic*/.code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+INFORMATION: Bundle/BundleReferralFileSic: Bundle.entry[4].resource/*Observation/ExampleFitnessClass1Sic*/.value.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/fitness-outcome|0.2.0
+
+
+== fsh-generated/resources/CodeSystem-aeromedical-class.json ==
+
+
+== fsh-generated/resources/CodeSystem-aeromedical-document-kind.json ==
+
+
+== fsh-generated/resources/CodeSystem-aeromedical-document-status.json ==
+
+
+== fsh-generated/resources/CodeSystem-aeromedical-document-type.json ==
+
+
+== fsh-generated/resources/CodeSystem-aeromedical-examination-type.json ==
+
+
+== fsh-generated/resources/CodeSystem-aeromedical-role.json ==
+
+
+== fsh-generated/resources/CodeSystem-aeromedical-section.json ==
+
+
+== fsh-generated/resources/CodeSystem-disclosure-level.json ==
+
+
+== fsh-generated/resources/CodeSystem-fitness-outcome.json ==
+
+
+== fsh-generated/resources/CodeSystem-item-coding-status-cs.json ==
+WARNING: CodeSystem/item-coding-status-cs: CodeSystem: Published code systems SHOULD conform to the ShareableCodeSystem profile, which says that the element CodeSystem.experimental is mandatory, but it is not present
+
+
+== fsh-generated/resources/CodeSystem-licence-type.json ==
+
+
+== fsh-generated/resources/CodeSystem-limitation-cabin-crew.json ==
+
+
+== fsh-generated/resources/CodeSystem-limitation-part-atco-med.json ==
+
+
+== fsh-generated/resources/CodeSystem-limitation-part-med.json ==
+
+
+== fsh-generated/resources/CodeSystem-limitation-regulation.json ==
+
+
+== fsh-generated/resources/CodeSystem-sic-due-event.json ==
+
+
+== fsh-generated/resources/CodeSystem-sic-examination.json ==
+WARNING: CodeSystem/sic-examination: CodeSystem: When a CodeSystem has content = 'complete', it doesnt make sense for there to be no concepts defined
+
+
+== fsh-generated/resources/Composition-ExampleCabinCrewReport.json ==
+INFORMATION: Composition/ExampleCabinCrewReport: Composition.type: None of the codings provided are in the value set 'FHIR Document Type Codes' (http://hl7.org/fhir/ValueSet/doc-typecodes|4.0.1), and a coding is recommended to come from this value set (codes = https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind#aeromedical-document)
+INFORMATION: Composition/ExampleCabinCrewReport: Composition.section[0].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+INFORMATION: Composition/ExampleCabinCrewReport: Composition.section[1].extension[0].extension[0].value.ofType(Coding): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-cabin-crew|0.2.0
+INFORMATION: Composition/ExampleCabinCrewReport: Composition.section[1].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+
+
+== fsh-generated/resources/Composition-ExampleCertificateClass1.json ==
+WARNING: Composition/ExampleCertificateClass1: Composition.identifier.system: No definition could be found for URL value 'urn:example:certificate'
+INFORMATION: Composition/ExampleCertificateClass1: Composition.type: None of the codings provided are in the value set 'FHIR Document Type Codes' (http://hl7.org/fhir/ValueSet/doc-typecodes|4.0.1), and a coding is recommended to come from this value set (codes = https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind#aeromedical-document)
+INFORMATION: Composition/ExampleCertificateClass1: Composition.section[0].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+INFORMATION: Composition/ExampleCertificateClass1: Composition.section[1].extension[0].extension[0].value.ofType(Coding): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med|0.2.0
+INFORMATION: Composition/ExampleCertificateClass1: Composition.section[1].extension[1].extension[0].value.ofType(Coding): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med|0.2.0
+INFORMATION: Composition/ExampleCertificateClass1: Composition.section[1].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+
+
+== fsh-generated/resources/Composition-ExampleCertificateClass3.json ==
+INFORMATION: Composition/ExampleCertificateClass3: Composition.type: None of the codings provided are in the value set 'FHIR Document Type Codes' (http://hl7.org/fhir/ValueSet/doc-typecodes|4.0.1), and a coding is recommended to come from this value set (codes = https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind#aeromedical-document)
+INFORMATION: Composition/ExampleCertificateClass3: Composition.section[0].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+INFORMATION: Composition/ExampleCertificateClass3: Composition.section[1].extension[0].extension[0].value.ofType(Coding): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-atco-med|0.2.0
+INFORMATION: Composition/ExampleCertificateClass3: Composition.section[1].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+
+
+== fsh-generated/resources/Composition-ExampleEamrNotification.json ==
+WARNING: Composition/ExampleEamrNotification: Composition.identifier.system: No definition could be found for URL value 'urn:example:certificate'
+INFORMATION: Composition/ExampleEamrNotification: Composition.type: None of the codings provided are in the value set 'FHIR Document Type Codes' (http://hl7.org/fhir/ValueSet/doc-typecodes|4.0.1), and a coding is recommended to come from this value set (codes = https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind#aeromedical-document)
+INFORMATION: Composition/ExampleEamrNotification: Composition.section[0].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+INFORMATION: Composition/ExampleEamrNotification: Composition.section[1].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+
+
+== fsh-generated/resources/Composition-ExampleReferralFile.json ==
+INFORMATION: Composition/ExampleReferralFile: Composition.type: None of the codings provided are in the value set 'FHIR Document Type Codes' (http://hl7.org/fhir/ValueSet/doc-typecodes|4.0.1), and a coding is recommended to come from this value set (codes = https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind#aeromedical-document)
+INFORMATION: Composition/ExampleReferralFile: Composition.section[0].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+INFORMATION: Composition/ExampleReferralFile: Composition.section[1].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+
+
+== fsh-generated/resources/Composition-ExampleReferralFileSic.json ==
+INFORMATION: Composition/ExampleReferralFileSic: Composition.type: None of the codings provided are in the value set 'FHIR Document Type Codes' (http://hl7.org/fhir/ValueSet/doc-typecodes|4.0.1), and a coding is recommended to come from this value set (codes = https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind#aeromedical-document)
+INFORMATION: Composition/ExampleReferralFileSic: Composition.section[0].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+
+
+== fsh-generated/resources/Composition-NegativeCabinCrewReportWithLimitedFit.json ==
+
+
+== fsh-generated/resources/Composition-NegativeCertificateExamResults.json ==
+
+
+== fsh-generated/resources/Composition-NegativeCertificateExtraSectionCondition.json ==
+
+
+== fsh-generated/resources/Composition-NegativeCertificateSubsectionCondition.json ==
+
+
+== fsh-generated/resources/Composition-NegativeCertificateWithAssessmentDetail.json ==
+
+
+== fsh-generated/resources/Composition-NegativeEamrSubsectionCondition.json ==
+
+
+== fsh-generated/resources/Composition-NegativeEamrWithAssessmentDetail.json ==
+
+
+== fsh-generated/resources/Condition-ExampleConditionFictive.json ==
+
+
+== fsh-generated/resources/DiagnosticReport-ExampleExamReport.json ==
+INFORMATION: DiagnosticReport/ExampleExamReport: DiagnosticReport.code: None of the codings provided are in the value set 'LOINC Diagnostic Report Codes' (http://hl7.org/fhir/ValueSet/report-codes|4.0.1), and a coding is recommended to come from this value set (codes = https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind#aeromedical-exam-report)
+
+
+== fsh-generated/resources/ImplementationGuide-org.aeromedical-fhir.easa.json ==
+WARNING: ImplementationGuide/org.aeromedical-fhir.easa: ImplementationGuide.dependsOn[3]: The ImplementationGuide uses package hl7.fhir.uv.sdc#3.0.0 released on 2022-03-08, but the most recent appropriate version is 4.0.0. This reference is getting old and the more recent version should be considered
+
+
+== fsh-generated/resources/Observation-ExampleBloodPressure.json ==
+
+
+== fsh-generated/resources/Observation-ExampleFitnessCabinCrew.json ==
+INFORMATION: Observation/ExampleFitnessCabinCrew: Observation.code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+
+
+== fsh-generated/resources/Observation-ExampleFitnessClass1.json ==
+INFORMATION: Observation/ExampleFitnessClass1: Observation.code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+
+
+== fsh-generated/resources/Observation-ExampleFitnessClass1Sic.json ==
+INFORMATION: Observation/ExampleFitnessClass1Sic: Observation.extension[3].extension[0].value.ofType(Coding): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med|0.2.0
+INFORMATION: Observation/ExampleFitnessClass1Sic: Observation.extension[4].extension[0].value.ofType(Coding): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med|0.2.0
+INFORMATION: Observation/ExampleFitnessClass1Sic: Observation.code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+
+
+== fsh-generated/resources/Observation-ExampleFitnessClass3.json ==
+INFORMATION: Observation/ExampleFitnessClass3: Observation.code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+
+
+== fsh-generated/resources/Observation-NegativeFitnessCabinCrewWithLimitations.json ==
+INFORMATION: Observation/NegativeFitnessCabinCrewWithLimitations: Observation.code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+
+
+== fsh-generated/resources/Organization-ExampleAuthority.json ==
+
+
+== fsh-generated/resources/Patient-ExampleCabinCrew.json ==
+
+
+== fsh-generated/resources/Patient-ExampleControllerClass3.json ==
+WARNING: Patient/ExampleControllerClass3: Patient.identifier[0].system: No definition could be found for URL value 'urn:example:licence'
+
+
+== fsh-generated/resources/Patient-ExamplePilotClass1.json ==
+WARNING: Patient/ExamplePilotClass1: Patient.identifier[0].system: No definition could be found for URL value 'urn:example:licence'
+
+
+== fsh-generated/resources/Practitioner-ExampleAME.json ==
+WARNING: Practitioner/ExampleAME: Practitioner.identifier[0].system: No definition could be found for URL value 'urn:example:ame'
+WARNING: Practitioner/ExampleAME: Practitioner.qualification[0].identifier[0].system: No definition could be found for URL value 'urn:example:ame'
+INFORMATION: Practitioner/ExampleAME: Practitioner.qualification[0].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-role|0.2.0
+
+
+== fsh-generated/resources/Practitioner-ExampleAssessor.json ==
+INFORMATION: Practitioner/ExampleAssessor: Practitioner.qualification[0]: This element does not match any known slice defined in the profile https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-examiner|0.2.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+WARNING: Practitioner/ExampleAssessor: Practitioner.identifier[0].system: No definition could be found for URL value 'urn:example:assessor'
+INFORMATION: Practitioner/ExampleAssessor: Practitioner.qualification[0].code: Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-role|0.2.0
+
+
+== fsh-generated/resources/Questionnaire-ApplicationFormQuestionnaire.json ==
+
+
+== fsh-generated/resources/Questionnaire-CabinCrewMedicalReportQuestionnaire.json ==
+
+
+== fsh-generated/resources/Questionnaire-ExaminationReportClass123Questionnaire.json ==
+
+
+== fsh-generated/resources/Questionnaire-ExaminationReportLaplQuestionnaire.json ==
+
+
+== fsh-generated/resources/Questionnaire-NegativeQuestionnaireCodeAndMark.json ==
+
+
+== fsh-generated/resources/Questionnaire-NegativeQuestionnaireNeitherCodeNorMark.json ==
+
+
+== fsh-generated/resources/QuestionnaireResponse-ExampleApplicationFormResponse.json ==
+
+
+== fsh-generated/resources/QuestionnaireResponse-ExampleCabinCrewMedicalReportResponse.json ==
+INFORMATION: QuestionnaireResponse/ExampleCabinCrewMedicalReportResponse: QuestionnaireResponse.item[3].item[0].answer[0].value.ofType(Coding): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-cabin-crew|0.2.0
+
+
+== fsh-generated/resources/QuestionnaireResponse-ExampleExaminationReportLaplResponse.json ==
+
+
+== fsh-generated/resources/QuestionnaireResponse-ExampleExaminationReportResponse.json ==
+
+
+== fsh-generated/resources/StructureDefinition-adverse-decision-presence.json ==
+
+
+== fsh-generated/resources/StructureDefinition-aeromedical-centre.json ==
+INFORMATION: StructureDefinition/aeromedical-centre: StructureDefinition.text.div: Hyperlink scheme 'file' in 'file:///web/publishing/work/task-89/draft/output/StructureDefinition-Organization-uv-ips.html' at 'div/table/tr/td/a' for 'OrganizationUvIps' is not a widely supported protocol and should be checked
+INFORMATION: StructureDefinition/aeromedical-centre: StructureDefinition.snapshot.element[4].binding.extension[0]: The extension http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet|5.4.1 is deprecated with the note: 'Use additionalBinding extension or element instead'
+INFORMATION: StructureDefinition/aeromedical-centre: StructureDefinition.snapshot.element[12].extension[0].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aeromedical-centre: StructureDefinition.snapshot.element[12].extension[1].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aeromedical-centre: StructureDefinition.snapshot.element[12].extension[2].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aeromedical-centre: StructureDefinition.snapshot.element[14].extension[0].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aeromedical-centre: StructureDefinition.snapshot.element[14].extension[1].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aeromedical-centre: StructureDefinition.snapshot.element[14].extension[2].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aeromedical-centre: StructureDefinition.snapshot.element[15].extension[0].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aeromedical-centre: StructureDefinition.snapshot.element[15].extension[1].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aeromedical-centre: StructureDefinition.snapshot.element[15].extension[2].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+WARNING: StructureDefinition.where(url = 'https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-centre'): The Implementation Guide contains no examples for this profile
+
+
+== fsh-generated/resources/StructureDefinition-aeromedical-class.json ==
+
+
+== fsh-generated/resources/StructureDefinition-aeromedical-document.json ==
+INFORMATION: StructureDefinition/aeromedical-document: StructureDefinition.snapshot.element[16].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind|0.2.0
+INFORMATION: StructureDefinition/aeromedical-document: StructureDefinition.snapshot.element[64].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+INFORMATION: StructureDefinition/aeromedical-document: StructureDefinition.snapshot.element[81].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+INFORMATION: StructureDefinition/aeromedical-document: StructureDefinition.snapshot.element[95].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+INFORMATION: StructureDefinition/aeromedical-document: StructureDefinition.differential.element[8].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind|0.2.0
+INFORMATION: StructureDefinition/aeromedical-document: StructureDefinition.differential.element[16].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+INFORMATION: StructureDefinition/aeromedical-document: StructureDefinition.differential.element[23].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+INFORMATION: StructureDefinition/aeromedical-document: StructureDefinition.differential.element[25].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+INFORMATION: StructureDefinition/aeromedical-document: StructureDefinition.differential.element[14].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+WARNING: StructureDefinition/aeromedical-document: StructureDefinition.snapshot.element[0].constraint[5]: pnc-report: The left side is inherently a collection, and so the expression 'extension.where(url.endsWith('/aeromedical-document-type')).value = 'cabin-crew-medical-report'' may fail or return false if there is more than one item in the content being evaluated
+WARNING: StructureDefinition/aeromedical-document: StructureDefinition.snapshot.element[0].constraint[6]: pnc-outcome-fit-or-unfit: The left side is inherently a collection, and so the expression 'code.coding.code = 'fitness'' may fail or return false if there is more than one item in the content being evaluated
+WARNING: StructureDefinition/aeromedical-document: StructureDefinition.snapshot.element[0].constraint[6]: pnc-outcome-fit-or-unfit: The left side is inherently a collection, and so the expression 'value.coding.code = 'fit'' may fail or return false if there is more than one item in the content being evaluated
+WARNING: StructureDefinition/aeromedical-document: StructureDefinition.snapshot.element[0].constraint[6]: pnc-outcome-fit-or-unfit: The left side is inherently a collection, and so the expression 'value.coding.code = 'unfit'' may fail or return false if there is more than one item in the content being evaluated
+WARNING: StructureDefinition/aeromedical-document: StructureDefinition.snapshot.element[0].constraint[7]: certificate-class: The left side is inherently a collection, and so the expression 'extension.where(url.endsWith('/aeromedical-document-type')).value = 'medical-certificate'' may fail or return false if there is more than one item in the content being evaluated
+WARNING: StructureDefinition/aeromedical-document: StructureDefinition.snapshot.element[0].constraint[8]: eamr-class-1-only: The left side is inherently a collection, and so the expression 'extension.where(url.endsWith('/disclosure-level')).value = 'eamr-notification'' may fail or return false if there is more than one item in the content being evaluated
+WARNING: StructureDefinition/aeromedical-document: StructureDefinition.snapshot.element[0].constraint[9]: eamr-no-medical-data: The left side is inherently a collection, and so the expression 'extension.where(url.endsWith('/disclosure-level')).value = 'eamr-notification'' may fail or return false if there is more than one item in the content being evaluated
+WARNING: StructureDefinition/aeromedical-document: StructureDefinition.snapshot.element[0].constraint[9]: eamr-no-medical-data: The left side is inherently a collection, and so the expression 'code.coding.code = 'exam-results'' may fail or return false if there is more than one item in the content being evaluated
+WARNING: StructureDefinition/aeromedical-document: StructureDefinition.snapshot.element[0].constraint[9]: eamr-no-medical-data: The left side is inherently a collection, and so the expression 'code.coding.code = 'limitations'' may fail or return false if there is more than one item in the content being evaluated
+WARNING: StructureDefinition/aeromedical-document: StructureDefinition.snapshot.element[0].constraint[10]: certificate-no-assessment-detail: The left side is inherently a collection, and so the expression 'extension.where(url.endsWith('/disclosure-level')).value = 'certificate'' may fail or return false if there is more than one item in the content being evaluated
+WARNING: StructureDefinition/aeromedical-document: StructureDefinition.snapshot.element[0].constraint[11]: eamr-no-assessment-detail: The left side is inherently a collection, and so the expression 'extension.where(url.endsWith('/disclosure-level')).value = 'eamr-notification'' may fail or return false if there is more than one item in the content being evaluated
+WARNING: StructureDefinition/aeromedical-document: StructureDefinition.snapshot.element[0].constraint[12]: certificate-no-exam-results: The left side is inherently a collection, and so the expression 'extension.where(url.endsWith('/disclosure-level')).value = 'certificate'' may fail or return false if there is more than one item in the content being evaluated
+WARNING: StructureDefinition/aeromedical-document: StructureDefinition.snapshot.element[0].constraint[12]: certificate-no-exam-results: The left side is inherently a collection, and so the expression 'code.coding.code = 'exam-results'' may fail or return false if there is more than one item in the content being evaluated
+INFORMATION: StructureDefinition/aeromedical-document: StructureDefinition.snapshot.element[45].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+
+
+== fsh-generated/resources/StructureDefinition-aeromedical-document-status-ext.json ==
+
+
+== fsh-generated/resources/StructureDefinition-aeromedical-document-type.json ==
+
+
+== fsh-generated/resources/StructureDefinition-aeromedical-exam-report.json ==
+INFORMATION: StructureDefinition/aeromedical-exam-report: StructureDefinition.snapshot.element[14].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind|0.2.0
+INFORMATION: StructureDefinition/aeromedical-exam-report: StructureDefinition.differential.element[4].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind|0.2.0
+
+
+== fsh-generated/resources/StructureDefinition-aeromedical-examination-type.json ==
+
+
+== fsh-generated/resources/StructureDefinition-aeromedical-examiner.json ==
+INFORMATION: StructureDefinition/aeromedical-examiner: StructureDefinition.text.div: Hyperlink scheme 'file' in 'file:///web/publishing/work/task-89/draft/output/StructureDefinition-Practitioner-uv-ips.html' at 'div/table/tr/td/a' for 'PractitionerUvIps' is not a widely supported protocol and should be checked
+INFORMATION: StructureDefinition/aeromedical-examiner: StructureDefinition.snapshot.element[11].extension[0].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aeromedical-examiner: StructureDefinition.snapshot.element[11].extension[1].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aeromedical-examiner: StructureDefinition.snapshot.element[11].extension[2].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aeromedical-examiner: StructureDefinition.snapshot.element[16].extension[0].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aeromedical-examiner: StructureDefinition.snapshot.element[16].extension[1].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aeromedical-examiner: StructureDefinition.snapshot.element[16].extension[2].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aeromedical-examiner: StructureDefinition.snapshot.element[17].extension[0].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aeromedical-examiner: StructureDefinition.snapshot.element[17].extension[1].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aeromedical-examiner: StructureDefinition.snapshot.element[17].extension[2].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aeromedical-examiner: StructureDefinition.snapshot.element[21].extension[0].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aeromedical-examiner: StructureDefinition.snapshot.element[21].extension[1].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aeromedical-examiner: StructureDefinition.snapshot.element[21].extension[2].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aeromedical-examiner: StructureDefinition.snapshot.element[22].extension[0].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aeromedical-examiner: StructureDefinition.snapshot.element[22].extension[1].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aeromedical-examiner: StructureDefinition.snapshot.element[22].extension[2].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aeromedical-examiner: StructureDefinition.snapshot.element[39].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-role|0.2.0
+INFORMATION: StructureDefinition/aeromedical-examiner: StructureDefinition.differential.element[5].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-role|0.2.0
+INFORMATION: StructureDefinition/aeromedical-examiner: StructureDefinition.differential.element[2].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: StructureDefinition/aeromedical-examiner: StructureDefinition.snapshot.element[26].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+
+
+== fsh-generated/resources/StructureDefinition-aeromedical-limitation.json ==
+
+
+== fsh-generated/resources/StructureDefinition-aeromedical-observation.json ==
+
+
+== fsh-generated/resources/StructureDefinition-aeromedical-validity.json ==
+
+
+== fsh-generated/resources/StructureDefinition-aircraft-crew-member.json ==
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.text.div: Hyperlink scheme 'file' in 'file:///web/publishing/work/task-89/draft/output/StructureDefinition-Patient-uv-ips.html' at 'div/table/tr/td/a' for 'PatientUvIps' is not a widely supported protocol and should be checked
+WARNING: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[11].type[0].profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/patient-nationality'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '5.4.1', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 5.2.0 (from hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (from hl7.fhir.uv.extensions.r4#5.3.0), 5.4.1 (from hl7.fhir.uv.extensions.r4#5.4.1). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/patient-nationality' to 'http://hl7.org/fhir/StructureDefinition/patient-nationality|5.4.1'
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[27].extension[0].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[27].extension[1].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[27].extension[2].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[28].extension[0].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[28].extension[1].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[28].extension[2].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[38].extension[0].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[38].extension[1].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[38].extension[2].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[41].extension[0].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[41].extension[1].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[41].extension[2].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[42].extension[0].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[42].extension[1].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[42].extension[2].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[43].extension[0].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[43].extension[1].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[43].extension[2].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[44].extension[0].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[44].extension[1].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[44].extension[2].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[48].extension[0].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[48].extension[1].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[48].extension[2].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[49].extension[0].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[49].extension[1].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[49].extension[2].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[50].extension[0].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[50].extension[1].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[50].extension[2].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[52].extension[0].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[52].extension[1].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[52].extension[2].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[73].extension[0].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[73].extension[1].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[73].extension[2].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+WARNING: StructureDefinition/aircraft-crew-member: StructureDefinition.differential.element[2].type[0].profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/patient-nationality'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '5.4.1', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 5.2.0 (from hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (from hl7.fhir.uv.extensions.r4#5.3.0), 5.4.1 (from hl7.fhir.uv.extensions.r4#5.4.1). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/patient-nationality' to 'http://hl7.org/fhir/StructureDefinition/patient-nationality|5.4.1'
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.differential.element[5].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: StructureDefinition/aircraft-crew-member: StructureDefinition.snapshot.element[27].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+
+
+== fsh-generated/resources/StructureDefinition-aviation-authority.json ==
+INFORMATION: StructureDefinition/aviation-authority: StructureDefinition.text.div: Hyperlink scheme 'file' in 'file:///web/publishing/work/task-89/draft/output/StructureDefinition-Organization-uv-ips.html' at 'div/table/tr/td/a' for 'OrganizationUvIps' is not a widely supported protocol and should be checked
+INFORMATION: StructureDefinition/aviation-authority: StructureDefinition.snapshot.element[12].extension[0].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aviation-authority: StructureDefinition.snapshot.element[12].extension[1].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aviation-authority: StructureDefinition.snapshot.element[12].extension[2].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aviation-authority: StructureDefinition.snapshot.element[14].extension[0].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aviation-authority: StructureDefinition.snapshot.element[14].extension[1].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aviation-authority: StructureDefinition.snapshot.element[14].extension[2].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aviation-authority: StructureDefinition.snapshot.element[15].extension[0].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aviation-authority: StructureDefinition.snapshot.element[15].extension[1].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: StructureDefinition/aviation-authority: StructureDefinition.snapshot.element[15].extension[2].extension[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+
+
+== fsh-generated/resources/StructureDefinition-disclosure-level.json ==
+
+
+== fsh-generated/resources/StructureDefinition-easa-form-questionnaire.json ==
+
+
+== fsh-generated/resources/StructureDefinition-examination-event.json ==
+
+
+== fsh-generated/resources/StructureDefinition-fitness-assessment.json ==
+INFORMATION: StructureDefinition/fitness-assessment: StructureDefinition.snapshot.element[18].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+INFORMATION: StructureDefinition/fitness-assessment: StructureDefinition.differential.element[7].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section|0.2.0
+
+
+== fsh-generated/resources/StructureDefinition-form-item.json ==
+
+
+== fsh-generated/resources/StructureDefinition-item-coding-status.json ==
+
+
+== fsh-generated/resources/StructureDefinition-licence-type-ext.json ==
+
+
+== fsh-generated/resources/StructureDefinition-limitation-presence.json ==
+
+
+== fsh-generated/resources/StructureDefinition-regulatory-basis.json ==
+
+
+== fsh-generated/resources/StructureDefinition-sic-instruction.json ==
+WARNING: StructureDefinition/sic-instruction: StructureDefinition.snapshot.element[0].constraint[2]: sic-limitation-is-sic: The left side is inherently a collection, and so the expression 'extension.where(url = 'limitation').value.code = 'SIC'' may fail or return false if there is more than one item in the content being evaluated
+
+
+== fsh-generated/resources/ValueSet-aeromedical-class-vs.json ==
+WARNING: ValueSet/aeromedical-class-vs: ValueSet: Published value sets SHOULD conform to the ShareableValueSet profile, which says that the element ValueSet.experimental is mandatory, but it is not present
+
+
+== fsh-generated/resources/ValueSet-aeromedical-document-status-vs.json ==
+WARNING: ValueSet/aeromedical-document-status-vs: ValueSet: Published value sets SHOULD conform to the ShareableValueSet profile, which says that the element ValueSet.experimental is mandatory, but it is not present
+
+
+== fsh-generated/resources/ValueSet-aeromedical-document-type-vs.json ==
+WARNING: ValueSet/aeromedical-document-type-vs: ValueSet: Published value sets SHOULD conform to the ShareableValueSet profile, which says that the element ValueSet.experimental is mandatory, but it is not present
+
+
+== fsh-generated/resources/ValueSet-aeromedical-examination-type-vs.json ==
+WARNING: ValueSet/aeromedical-examination-type-vs: ValueSet: Published value sets SHOULD conform to the ShareableValueSet profile, which says that the element ValueSet.experimental is mandatory, but it is not present
+
+
+== fsh-generated/resources/ValueSet-disclosure-level-vs.json ==
+WARNING: ValueSet/disclosure-level-vs: ValueSet: Published value sets SHOULD conform to the ShareableValueSet profile, which says that the element ValueSet.experimental is mandatory, but it is not present
+
+
+== fsh-generated/resources/ValueSet-fitness-outcome-vs.json ==
+WARNING: ValueSet/fitness-outcome-vs: ValueSet: Published value sets SHOULD conform to the ShareableValueSet profile, which says that the element ValueSet.experimental is mandatory, but it is not present
+
+
+== fsh-generated/resources/ValueSet-item-coding-status-vs.json ==
+WARNING: ValueSet/item-coding-status-vs: ValueSet: Published value sets SHOULD conform to the ShareableValueSet profile, which says that the element ValueSet.experimental is mandatory, but it is not present
+
+
+== fsh-generated/resources/ValueSet-licence-type-vs.json ==
+WARNING: ValueSet/licence-type-vs: ValueSet: Published value sets SHOULD conform to the ShareableValueSet profile, which says that the element ValueSet.experimental is mandatory, but it is not present
+
+
+== fsh-generated/resources/ValueSet-limitation-any-vs.json ==
+WARNING: ValueSet/limitation-any-vs: ValueSet: Published value sets SHOULD conform to the ShareableValueSet profile, which says that the element ValueSet.experimental is mandatory, but it is not present
+
+
+== fsh-generated/resources/ValueSet-limitation-cabin-crew-vs.json ==
+WARNING: ValueSet/limitation-cabin-crew-vs: ValueSet: Published value sets SHOULD conform to the ShareableValueSet profile, which says that the element ValueSet.experimental is mandatory, but it is not present
+
+
+== fsh-generated/resources/ValueSet-limitation-part-atco-med-vs.json ==
+WARNING: ValueSet/limitation-part-atco-med-vs: ValueSet: Published value sets SHOULD conform to the ShareableValueSet profile, which says that the element ValueSet.experimental is mandatory, but it is not present
+
+
+== fsh-generated/resources/ValueSet-limitation-part-med-vs.json ==
+WARNING: ValueSet/limitation-part-med-vs: ValueSet: Published value sets SHOULD conform to the ShareableValueSet profile, which says that the element ValueSet.experimental is mandatory, but it is not present
+
+
+== fsh-generated/resources/ValueSet-limitation-regulation-vs.json ==
+WARNING: ValueSet/limitation-regulation-vs: ValueSet: Published value sets SHOULD conform to the ShareableValueSet profile, which says that the element ValueSet.experimental is mandatory, but it is not present
+
+
+== fsh-generated/resources/ValueSet-sic-due-event-vs.json ==
+WARNING: ValueSet/sic-due-event-vs: ValueSet: Published value sets SHOULD conform to the ShareableValueSet profile, which says that the element ValueSet.experimental is mandatory, but it is not present
+
+
+== fsh-generated/resources/ValueSet-sic-examination-vs.json ==
+WARNING: ValueSet/sic-examination-vs: ValueSet: Published value sets SHOULD conform to the ShareableValueSet profile, which says that the element ValueSet.experimental is mandatory, but it is not present
+
+
+== fsh-generated/resources/ValueSet-sic-interval-unit-vs.json ==
+WARNING: ValueSet/sic-interval-unit-vs: ValueSet: Published value sets SHOULD conform to the ShareableValueSet profile, which says that the element ValueSet.experimental is mandatory, but it is not present
+
+

@@ -1,0 +1,46 @@
+# Aeromedical Examination Type (value set) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0
+
+## ValueSet: Aeromedical Examination Type (value set) 
+
+ **References** 
+
+* [Examination Type](StructureDefinition-aeromedical-examination-type.md)
+
+### Logical Definition (CLD)
+
+ 
+
+### Expansion
+
+-------
+
+ [Description of the above table(s)](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#terminology). 
+
+
+
+## Resource Content
+
+```json
+{
+  "resourceType" : "ValueSet",
+  "id" : "aeromedical-examination-type-vs",
+  "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/aeromedical-examination-type-vs",
+  "identifier" : [{
+    "system" : "urn:ietf:rfc:3986",
+    "value" : "urn:oid:2.25.337946871179614059502958299119580988825.48.4"
+  }],
+  "version" : "0.2.0",
+  "name" : "ExaminationTypeVS",
+  "title" : "Aeromedical Examination Type (value set)",
+  "status" : "draft",
+  "date" : "2026-12-01T22:03:34+00:00",
+  "publisher" : "Medcore SAS",
+  "description" : "Initial, revalidation, renewal.",
+  "compose" : {
+    "include" : [{
+      "system" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-examination-type"
+    }]
+  }
+}
+
+```

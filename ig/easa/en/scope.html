@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+
+
+
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>Scope and regulatory basis - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
+    <link href="assets/css/project.css" rel="stylesheet"/>
+  	<!-- Placeholder for child template CSS declarations -->
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="assets/js/direction-management.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="fhir-logo" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="fhir-logo" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="fhir-logo" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body onload="document.body.style.opacity='1'">
+<div id="draft-banner" role="note" style="position:sticky;top:0;z-index:2147483647;background:#8a1c1c;color:#fff;text-align:center;padding:6px 12px;font:600 14px/1.4 system-ui,sans-serif">Draft — not official, not endorsed by any authority</div>
+
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"2"}
+    h3,h4,h5,h6{--heading-prefix:"2"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <!-- Placeholder for child template header declarations -->
+
+
+        <div id="ig-status" data-fhir="generated">
+          <p><span style="font-size:12pt;font-weight:bold">Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED)</span>
+            <br/>
+            <span style="display:inline-block;">0.2.0 - ci-build
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml  -->
+
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">Home</a>
+  </li>
+  <li>
+    <a href="scope.html">Scope</a>
+  </li>
+  <li>
+    <a href="levels.html">Levels</a>
+  </li>
+  <li>
+    <a href="profiles.html">Profiles</a>
+  </li>
+  <li>
+    <a href="terminology.html">Terminology</a>
+  </li>
+  <li>
+    <a href="mapping.html">Mapping</a>
+  </li>
+  <li>
+    <a href="epl.html">EPL</a>
+  </li>
+  <li>
+    <a href="related-work.html">Related work</a>
+  </li>
+  <li>
+    <a href="sources.html">Sources</a>
+  </li>
+  <li>
+    <a href="version-history.html">Version history</a>
+  </li>
+  <li>
+    <a href="artifacts.html">Artifacts</a>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+
+              
+
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Scope and regulatory basis</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<style type="text/css">
+h2:before{color:silver;counter-increment:section;content:var(--heading-prefix) " ";}
+h3:before{color:silver;counter-increment:sub-section;content:var(--heading-prefix) "." counter(sub-section) " ";}
+h4:before{color:silver;counter-increment:composite;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) " ";}
+h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) " ";}
+h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
+</style>
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) - Local Development build (v0.2.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://aeromedical-fhir.org/ig/easa/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <h2>Scope and regulatory basis</h2>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <p><!-- white space is critical inside of capture --></p>
+<div>
+<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
+</div>
+<h3 id="scope-and-regulatory-basis">Scope and regulatory basis</h3>
+
+<p>Each class covered has its explicit regulatory basis, re-read in the text. The four regulations are not interchangeable, and their differences are modelled rather than smoothed over.</p>
+
+<h4 id="the-four-regulations">The four regulations</h4>
+
+<table>
+  <thead>
+    <tr>
+      <th>regulation</th>
+      <th>annex</th>
+      <th>what it carries</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>(EU) No 1178/2011</strong></td>
+      <td><strong>IV — Part-MED</strong></td>
+      <td>fitness of pilots (classes 1, 2, LAPL) and of cabin crew (Subpart C)</td>
+    </tr>
+    <tr>
+      <td><strong>(EU) No 1178/2011</strong></td>
+      <td><strong>VI — Part-ARA, subpart MED</strong></td>
+      <td>authority side: <strong>format of the certificate</strong> (<code class="language-plaintext highlighter-rouge">ARA.MED.130</code>), <strong>EAMR</strong> (<code class="language-plaintext highlighter-rouge">ARA.MED.160</code>), record-keeping (<code class="language-plaintext highlighter-rouge">ARA.MED.150</code>), referral (<code class="language-plaintext highlighter-rouge">ARA.MED.125</code>), limitation/suspension/revocation (<code class="language-plaintext highlighter-rouge">ARA.MED.126</code>)</td>
+    </tr>
+    <tr>
+      <td><strong>(EU) No 1178/2011</strong></td>
+      <td><strong>V — Part-CC</strong></td>
+      <td>the <strong>cabin crew attestation</strong> (<code class="language-plaintext highlighter-rouge">CC.CCA.100</code>), its privileges (<code class="language-plaintext highlighter-rouge">CC.GEN.025</code>)</td>
+    </tr>
+    <tr>
+      <td><strong>(EU) 2015/340</strong></td>
+      <td><strong>IV — Part-ATCO.MED</strong></td>
+      <td>fitness of air traffic controllers (class 3)</td>
+    </tr>
+    <tr>
+      <td><strong>(EU) 2015/340</strong></td>
+      <td><strong>II — Part-ATCO.AR, section F</strong></td>
+      <td><strong>format of the class 3 certificate</strong> (<code class="language-plaintext highlighter-rouge">ATCO.AR.F.005</code>), <strong>forms</strong> (<code class="language-plaintext highlighter-rouge">ATCO.AR.F.020</code>)</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>⚠️ <strong>The format of a certificate is never in the "MED" part.</strong> On the pilot side it is in Part-ARA (Annex VI), on the controller side in Part-ATCO.AR (Annex II). A "Part-MED" reference for the format would be wrong, and it is an easy mistake.</p>
+
+<h4 id="what-the-regulations-do-not-share">What the regulations do not share</h4>
+
+<p>🔴 <strong>The validity periods.</strong></p>
+
+<table>
+  <thead>
+    <tr>
+      <th>class</th>
+      <th>period</th>
+      <th>source</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>12 months; <strong>6 months</strong> if single-pilot commercial with passengers having reached the age of 40, or having reached the age of 60</td>
+      <td><code class="language-plaintext highlighter-rouge">MED.A.045(a)(1)</code> and <code class="language-plaintext highlighter-rouge">(a)(2)</code></td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>60 months up to 40 (ceases to be valid after the holder reaches the age of 42); 24 months from 40 to 50 (ceases to be valid after the holder reaches the age of 51); 12 months after 50</td>
+      <td><code class="language-plaintext highlighter-rouge">MED.A.045(a)(3)</code></td>
+    </tr>
+    <tr>
+      <td>LAPL</td>
+      <td>60 months up to 40 (ceases to be valid after the holder reaches the age of 42); 24 months after</td>
+      <td><code class="language-plaintext highlighter-rouge">MED.A.045(a)(4)</code></td>
+    </tr>
+    <tr>
+      <td><strong>3</strong></td>
+      <td><strong>24 months; 12 months having reached the age of 40, ceases to be valid after the holder reaches the age of 41</strong></td>
+      <td><code class="language-plaintext highlighter-rouge">ATCO.MED.A.045(a)(1)</code> and <code class="language-plaintext highlighter-rouge">(a)(2)</code></td>
+    </tr>
+    <tr>
+      <td>Cabin crew</td>
+      <td><strong>ceiling of 60 months</strong> — "at intervals of <strong>maximum</strong> 60 months"</td>
+      <td><code class="language-plaintext highlighter-rouge">MED.C.005(b)</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Class 1, word for word — <code class="language-plaintext highlighter-rouge">MED.A.045(a)(1)</code> and <code class="language-plaintext highlighter-rouge">(a)(2)</code>, <em>Easy Access Rules for Aircrew</em>, Nov 2025, Annex IV (Part-MED), page 1454 of 1870 (<a href="https://www.easa.europa.eu/en/downloads/115485/en">https://www.easa.europa.eu/en/downloads/115485/en</a>):</p>
+
+<blockquote>
+  <p>"(1) Class 1 medical certificates shall be valid for a period of 12 months.
+(2) By derogation from point (1), the period of validity of class 1 medical certificates shall be 6 months for licence holders who:
+(i) are engaged in single-pilot commercial air transport operations carrying passengers and have reached the age of 40;
+(ii) have reached the age of 60."</p>
+</blockquote>
+
+<p>⚠️ <strong>The cabin crew figure is a CEILING, not a periodicity.</strong> The European text sets a maximum; a national authority may require less, and several do. Software that rendered "60 months" as a due date would invent a date that the authority does not issue.</p>
+
+<p>🔴 <strong>The lists of limitations.</strong> Three official lists, distinct, and the shared codes do not have the same label depending on the regulation. See <a href="terminology.html">Terminology</a>.</p>
+
+<p>🔴 <strong>The recipient of a referral.</strong> See <a href="levels.html">Three levels</a>.</p>
+
+<h4 id="one-document-and-two-axes-that-are-not-one">One document, and two axes that are not one</h4>
+
+<p>The model has <strong>only one</strong> fitness document profile. What varies is carried by mandatory extensions:</p>
+
+<ul>
+  <li>the <strong>class</strong> — at least one, and as many as the certificate covers;</li>
+  <li>the <strong>document type</strong> — medical certificate, or cabin crew medical report. <strong>Determined by the class</strong>, and an invariant checks it;</li>
+  <li>the <strong>disclosure level</strong> — which sets the recipient and therefore the content.</li>
+</ul>
+
+<p>And two axes that the earlier version conflated are now separate:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>axis</th>
+      <th>values</th>
+      <th>source</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>document status</strong></td>
+      <td><code class="language-plaintext highlighter-rouge">new</code>, <code class="language-plaintext highlighter-rouge">released</code>, <code class="language-plaintext highlighter-rouge">suspended</code>, <code class="language-plaintext highlighter-rouge">revoked</code></td>
+      <td><code class="language-plaintext highlighter-rouge">ARA.MED.160(b)(2)</code>, word for word</td>
+    </tr>
+    <tr>
+      <td><strong>type of visit</strong></td>
+      <td><code class="language-plaintext highlighter-rouge">initial</code>, <code class="language-plaintext highlighter-rouge">revalidation</code>, <code class="language-plaintext highlighter-rouge">renewal</code></td>
+      <td><code class="language-plaintext highlighter-rouge">MED.A.040(b)</code>, <code class="language-plaintext highlighter-rouge">MED.A.045(b)</code>, <code class="language-plaintext highlighter-rouge">MED.A.045(c)</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<p>A certificate issued <strong>on revalidation</strong> and then <strong>suspended</strong> needs both. With a single code set, one had to choose.</p>
+
+
+
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+  <script type="text/javascript" src="assets/js/flags.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container" data-fhir="generated">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+
+
+
+          IG © 2026+ Medcore SAS.  
+          Package org.aeromedical-fhir.easa#0.2.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Generated 
+  <span title="2026-12-01 22:03:00 +0000">
+    2026-12-01
+  </span>
+
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<DiagnosticReport xmlns="http://hl7.org/fhir">
+  <id value="ExampleExamReport"/>
+  <meta>
+    <profile value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-exam-report"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: DiagnosticReport ExampleExamReport</b></p><a name="ExampleExamReport"> </a><a name="hcExampleExamReport"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-aeromedical-exam-report.html">Aeromedical Examination Report</a></p></div><h2><span title="Codes:{https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind aeromedical-exam-report}">Aeromedical examination report</span> </h2><table class="grid"><tr><td>Subject</td><td>Alex EXEMPLE  (no stated gender), DoB: 1986-04-15 ( License number: XX.FCL.00000)</td></tr><tr><td>Relevant Time</td><td>2026-04-23</td></tr><tr><td>Performer</td><td> <a href="Practitioner-ExampleAME.html">Camille EXEMPLE (urn:example:ame#AME-XX-00000)</a></td></tr></table><p><b>Report Details</b></p><table class="grid"><tr><td><b>Code</b></td><td><b>Value</b></td><td><b>Flags</b></td></tr><tr><td><a href="Observation-ExampleBloodPressure.html"><span title="Codes:{http://loinc.org 85354-9}">Blood pressure panel with all children optional</span></a></td><td/><td>Final, <span title="Codes:{http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation N}">Normal</span></td></tr></table></div>
+  </text>
+  <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-examination-type">
+    <valueCode value="revalidation"/>
+  </extension>
+  <status value="final"/>
+  <code>
+    <coding>
+      <system value="https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind"/>
+      <code value="aeromedical-exam-report"/>
+    </coding>
+  </code>
+  <subject>
+    <reference value="Patient/ExamplePilotClass1"/>
+  </subject>
+  <effectiveDateTime value="2026-04-23"/>
+  <performer>
+    <reference value="Practitioner/ExampleAME"/>
+  </performer>
+  <result>
+    <reference value="Observation/ExampleBloodPressure"/>
+  </result>
+</DiagnosticReport>

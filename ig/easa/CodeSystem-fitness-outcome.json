@@ -1,0 +1,44 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "fitness-outcome",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem fitness-outcome</b></p><a name=\"fitness-outcome\"> </a><a name=\"hcfitness-outcome\"> </a><p>This case-sensitive code system <code>https://aeromedical-fhir.org/ig/easa/CodeSystem/fitness-outcome</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">fit<a name=\"fitness-outcome-fit\"> </a></td><td>Fit</td><td>Fit, without limitation — MED.A.040(a): &quot;the applicant has been assessed as fit&quot;.</td></tr><tr><td style=\"white-space:nowrap\">fit-with-limitations<a name=\"fitness-outcome-fit-with-limitations\"> </a></td><td>Fit with limitation(s)</td><td>Fit subject to one or more limitations borne by the document — MED.B.001; ATCO.MED.B.001. Not for a cabin crew report, whose outcome is &quot;fit&quot; or &quot;unfit&quot; (MED.C.030(b)): its limitations (MED.C.035) are read in the limitations section — invariant pnc-outcome-fit-or-unfit.</td></tr><tr><td style=\"white-space:nowrap\">unfit<a name=\"fitness-outcome-unfit\"> </a></td><td>Unfit</td><td>Unfit for the class applied for. The holder is informed of the right to a review — MED.A.025(b)(3).</td></tr><tr><td style=\"white-space:nowrap\">referred<a name=\"fitness-outcome-referred\"> </a></td><td>Referred</td><td>Referred to the assessor designated by the class — MED.A.050; ATCO.MED.A.050. The file is transferred.</td></tr></table></div>"
+  },
+  "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/fitness-outcome",
+  "identifier" : [{
+    "system" : "urn:ietf:rfc:3986",
+    "value" : "urn:oid:2.25.337946871179614059502958299119580988825.16.9"
+  }],
+  "version" : "0.2.0",
+  "name" : "FitnessOutcomeCS",
+  "title" : "Fitness Outcome (code system)",
+  "status" : "draft",
+  "experimental" : false,
+  "date" : "2026-12-01T22:03:34+00:00",
+  "publisher" : "Medcore SAS",
+  "description" : "Outcome of the fitness assessment. Three outcomes, and referral is one of them.",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 4,
+  "concept" : [{
+    "code" : "fit",
+    "display" : "Fit",
+    "definition" : "Fit, without limitation — MED.A.040(a): \"the applicant has been assessed as fit\"."
+  },
+  {
+    "code" : "fit-with-limitations",
+    "display" : "Fit with limitation(s)",
+    "definition" : "Fit subject to one or more limitations borne by the document — MED.B.001; ATCO.MED.B.001. Not for a cabin crew report, whose outcome is \"fit\" or \"unfit\" (MED.C.030(b)): its limitations (MED.C.035) are read in the limitations section — invariant pnc-outcome-fit-or-unfit."
+  },
+  {
+    "code" : "unfit",
+    "display" : "Unfit",
+    "definition" : "Unfit for the class applied for. The holder is informed of the right to a review — MED.A.025(b)(3)."
+  },
+  {
+    "code" : "referred",
+    "display" : "Referred",
+    "definition" : "Referred to the assessor designated by the class — MED.A.050; ATCO.MED.A.050. The file is transferred."
+  }]
+}

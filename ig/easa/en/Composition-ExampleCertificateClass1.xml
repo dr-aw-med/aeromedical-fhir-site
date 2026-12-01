@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Composition xmlns="http://hl7.org/fhir">
+  <id value="ExampleCertificateClass1"/>
+  <meta>
+    <profile value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"/>
+  </meta>
+  <language value="en"/>
+  <text>
+    <status value="extensions"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: Composition ExampleCertificateClass1</b></p><a name="ExampleCertificateClass1"> </a><a name="hcExampleCertificateClass1"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-aeromedical-document.html">Aeromedical Document</a></p></div><p><b>Aeromedical Document Type</b>: medical-certificate</p><p><b>Disclosure Level</b>: certificate</p><p><b>Aeromedical Class</b>: class-1</p><blockquote><p><b>Aeromedical Validity</b></p><ul><li>class: class-1</li><li>expiryDate: 2027-04-23</li></ul></blockquote><blockquote><p><b>Aeromedical Validity</b></p><ul><li>class: class-1</li><li>expiryDate: 2026-10-23</li><li>singlePilotCommercial: true</li></ul></blockquote><blockquote><p><b>Examination Event</b></p><ul><li>place: Example centre (fictitious)</li></ul></blockquote><p><b>identifier</b>: <code>urn:example:certificate</code>/XX-0000000</p><p><b>status</b>: Final</p><p><b>type</b>: <span title="Codes:{https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind aeromedical-document}">Aeromedical document</span></p><p><b>date</b>: 2026-04-23</p><p><b>author</b>: <a href="Practitioner-ExampleAME.html">Camille EXEMPLE (urn:example:ame#AME-XX-00000)</a></p><p><b>title</b>: Medical certificate — class 1 (fictitious example)</p><p><b>custodian</b>: <a href="Organization-ExampleAuthority.html">Civil aviation authority (fictitious example) (Licensing authority)</a></p></div>
+  </text>
+  <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document-type">
+    <valueCode value="medical-certificate"/>
+  </extension>
+  <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/disclosure-level">
+    <valueCode value="certificate"/>
+  </extension>
+  <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-class">
+    <valueCode value="class-1"/>
+  </extension>
+  <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-validity">
+    <extension url="class">
+      <valueCode value="class-1"/>
+    </extension>
+    <extension url="expiryDate">
+      <valueDate value="2027-04-23"/>
+    </extension>
+  </extension>
+  <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-validity">
+    <extension url="class">
+      <valueCode value="class-1"/>
+    </extension>
+    <extension url="expiryDate">
+      <valueDate value="2026-10-23"/>
+    </extension>
+    <extension url="singlePilotCommercial">
+      <valueBoolean value="true"/>
+    </extension>
+  </extension>
+  <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/examination-event">
+    <extension url="place">
+      <valueString value="Example centre (fictitious)"/>
+    </extension>
+  </extension>
+  <identifier>
+    <system value="urn:example:certificate"/>
+    <value value="XX-0000000"/>
+  </identifier>
+  <status value="final"/>
+  <type>
+    <coding>
+      <system value="https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind"/>
+      <code value="aeromedical-document"/>
+    </coding>
+  </type>
+  <subject>
+    <reference value="Patient/ExamplePilotClass1"/>
+  </subject>
+  <date value="2026-04-23"/>
+  <author>
+    <reference value="Practitioner/ExampleAME"/>
+  </author>
+  <title value="Medical certificate — class 1 (fictitious example)"/>
+  <custodian>
+    <reference value="Organization/ExampleAuthority"/>
+  </custodian>
+  <section>
+    <code>
+      <coding>
+        <system value="https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section"/>
+        <code value="fitness"/>
+      </coding>
+    </code>
+    <entry>
+      <reference value="Observation/ExampleFitnessClass1"/>
+    </entry>
+  </section>
+  <section>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-limitation">
+      <extension url="code">
+        <valueCoding>
+          <system value="https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med"/>
+          <code value="VDL"/>
+        </valueCoding>
+      </extension>
+      <extension url="regulation">
+        <valueCode value="part-med"/>
+      </extension>
+      <extension url="text">
+        <valueString value="Valid only with correction for defective distant vision"/>
+      </extension>
+    </extension>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-limitation">
+      <extension url="code">
+        <valueCoding>
+          <system value="https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med"/>
+          <code value="OML"/>
+        </valueCoding>
+      </extension>
+      <extension url="regulation">
+        <valueCode value="part-med"/>
+      </extension>
+      <extension url="text">
+        <valueString value="Valid only as, or with, a qualified co-pilot"/>
+      </extension>
+    </extension>
+    <code>
+      <coding>
+        <system value="https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section"/>
+        <code value="limitations"/>
+      </coding>
+    </code>
+    <text>
+      <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml">Limitations: VDL, OML.</div>
+    </text>
+  </section>
+</Composition>

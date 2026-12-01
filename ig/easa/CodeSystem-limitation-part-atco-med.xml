@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="limitation-part-atco-med"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem limitation-part-atco-med</b></p><a name="limitation-part-atco-med"> </a><a name="hclimitation-part-atco-med"> </a><p>This case-sensitive code system <code>https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-atco-med</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style="white-space:nowrap">TML<a name="limitation-part-atco-med-TML"> </a></td><td>Restriction of the period of validity of the medical certificate</td></tr><tr><td style="white-space:nowrap">VDL<a name="limitation-part-atco-med-VDL"> </a></td><td>Wear correction for defective distant vision and carry spare set of spectacles</td></tr><tr><td style="white-space:nowrap">VXL<a name="limitation-part-atco-med-VXL"> </a></td><td>Correction for defective distant vision depending on the working environment</td></tr><tr><td style="white-space:nowrap">VML<a name="limitation-part-atco-med-VML"> </a></td><td>Wear correction for defective distant, intermediate and near vision and carry spare set of spectacles</td></tr><tr><td style="white-space:nowrap">VNL<a name="limitation-part-atco-med-VNL"> </a></td><td>Have correction available for defective near vision and carry spare set of spectacles</td></tr><tr><td style="white-space:nowrap">VXN<a name="limitation-part-atco-med-VXN"> </a></td><td>Correction for defective near vision; correction for defective distant vision depending on the working environment</td></tr><tr><td style="white-space:nowrap">RXO<a name="limitation-part-atco-med-RXO"> </a></td><td>Specialist ophthalmological examinations</td></tr><tr><td style="white-space:nowrap">CCL<a name="limitation-part-atco-med-CCL"> </a></td><td>Correction by means of contact lenses</td></tr><tr><td style="white-space:nowrap">HAL<a name="limitation-part-atco-med-HAL"> </a></td><td>Valid only when hearing aids are worn</td></tr><tr><td style="white-space:nowrap">SIC<a name="limitation-part-atco-med-SIC"> </a></td><td>Specific medical examination(s)</td></tr><tr><td style="white-space:nowrap">SSL<a name="limitation-part-atco-med-SSL"> </a></td><td>Special restrictions as specified</td></tr></table></div>
+  </text>
+  <url value="https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-atco-med"/>
+  <identifier>
+    <system value="urn:ietf:rfc:3986"/>
+    <value value="urn:oid:2.25.337946871179614059502958299119580988825.16.13"/>
+  </identifier>
+  <version value="0.2.0"/>
+  <name value="LimitationPartAtcoMedCS"/>
+  <title value="Limitation Codes (Part-ATCO.MED, class 3)"/>
+  <status value="draft"/>
+  <experimental value="false"/>
+  <date value="2026-12-01T22:03:34+00:00"/>
+  <publisher value="Medcore SAS"/>
+  <description value="Limitation codes for class 3 medical certificates — air traffic controllers.&#xA;Source: AMC2 ATCO.MED.B.001(a), Regulation (EU) 2015/340. A list DISTINCT from that of&#xA;pilots: `VXL` and `VXN` are specific to it, the operational codes of pilots (OML,&#xA;OCL, OSL, OPL, ORL, OAL, APL, AHL, VCL) are absent from it, and the labels of the shared&#xA;codes differ from those of Part-MED."/>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="11"/>
+  <concept>
+    <code value="TML"/>
+    <display value="Restriction of the period of validity of the medical certificate"/>
+  </concept>
+  <concept>
+    <code value="VDL"/>
+    <display value="Wear correction for defective distant vision and carry spare set of spectacles"/>
+  </concept>
+  <concept>
+    <code value="VXL"/>
+    <display value="Correction for defective distant vision depending on the working environment"/>
+  </concept>
+  <concept>
+    <code value="VML"/>
+    <display value="Wear correction for defective distant, intermediate and near vision and carry spare set of spectacles"/>
+  </concept>
+  <concept>
+    <code value="VNL"/>
+    <display value="Have correction available for defective near vision and carry spare set of spectacles"/>
+  </concept>
+  <concept>
+    <code value="VXN"/>
+    <display value="Correction for defective near vision; correction for defective distant vision depending on the working environment"/>
+  </concept>
+  <concept>
+    <code value="RXO"/>
+    <display value="Specialist ophthalmological examinations"/>
+  </concept>
+  <concept>
+    <code value="CCL"/>
+    <display value="Correction by means of contact lenses"/>
+  </concept>
+  <concept>
+    <code value="HAL"/>
+    <display value="Valid only when hearing aids are worn"/>
+  </concept>
+  <concept>
+    <code value="SIC"/>
+    <display value="Specific medical examination(s)"/>
+  </concept>
+  <concept>
+    <code value="SSL"/>
+    <display value="Special restrictions as specified"/>
+  </concept>
+</CodeSystem>

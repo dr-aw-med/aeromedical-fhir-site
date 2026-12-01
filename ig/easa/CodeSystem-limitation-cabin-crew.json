@@ -1,0 +1,60 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "limitation-cabin-crew",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem limitation-cabin-crew</b></p><a name=\"limitation-cabin-crew\"> </a><a name=\"hclimitation-cabin-crew\"> </a><p>This case-sensitive code system <code>https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-cabin-crew</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">MCL<a name=\"limitation-cabin-crew-MCL\"> </a></td><td>A restriction to operate only in multi-cabin crew operations</td></tr><tr><td style=\"white-space:nowrap\">OAL<a name=\"limitation-cabin-crew-OAL\"> </a></td><td>A restriction to specified aircraft type(s)</td></tr><tr><td style=\"white-space:nowrap\">OOL<a name=\"limitation-cabin-crew-OOL\"> </a></td><td>A restriction to a specified type of operation</td></tr><tr><td style=\"white-space:nowrap\">TML<a name=\"limitation-cabin-crew-TML\"> </a></td><td>A requirement to undergo the next aero-medical examination and assessment at an earlier date than required by MED.C.005(b)</td></tr><tr><td style=\"white-space:nowrap\">SIC<a name=\"limitation-cabin-crew-SIC\"> </a></td><td>A requirement to undergo specific medical examination(s)</td></tr><tr><td style=\"white-space:nowrap\">CVL<a name=\"limitation-cabin-crew-CVL\"> </a></td><td>A requirement for visual correction</td></tr><tr><td style=\"white-space:nowrap\">CCL<a name=\"limitation-cabin-crew-CCL\"> </a></td><td>A requirement for visual correction by means of contact lenses that correct for defective vision</td></tr><tr><td style=\"white-space:nowrap\">HAL<a name=\"limitation-cabin-crew-HAL\"> </a></td><td>A requirement to use hearing aids</td></tr><tr><td style=\"white-space:nowrap\">SSL<a name=\"limitation-cabin-crew-SSL\"> </a></td><td>Special restriction as specified</td></tr></table></div>"
+  },
+  "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-cabin-crew",
+  "identifier" : [{
+    "system" : "urn:ietf:rfc:3986",
+    "value" : "urn:oid:2.25.337946871179614059502958299119580988825.16.12"
+  }],
+  "version" : "0.2.0",
+  "name" : "LimitationCabinCrewCS",
+  "title" : "Limitation Codes (cabin crew medical report)",
+  "status" : "draft",
+  "experimental" : false,
+  "date" : "2026-12-01T22:03:34+00:00",
+  "publisher" : "Medcore SAS",
+  "description" : "Limitation codes for the cabin crew medical report.\nSource: AMC1 MED.C.035. `MCL` and `OOL` are specific to it; `CVL` too.",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 9,
+  "concept" : [{
+    "code" : "MCL",
+    "display" : "A restriction to operate only in multi-cabin crew operations"
+  },
+  {
+    "code" : "OAL",
+    "display" : "A restriction to specified aircraft type(s)"
+  },
+  {
+    "code" : "OOL",
+    "display" : "A restriction to a specified type of operation"
+  },
+  {
+    "code" : "TML",
+    "display" : "A requirement to undergo the next aero-medical examination and assessment at an earlier date than required by MED.C.005(b)"
+  },
+  {
+    "code" : "SIC",
+    "display" : "A requirement to undergo specific medical examination(s)"
+  },
+  {
+    "code" : "CVL",
+    "display" : "A requirement for visual correction"
+  },
+  {
+    "code" : "CCL",
+    "display" : "A requirement for visual correction by means of contact lenses that correct for defective vision"
+  },
+  {
+    "code" : "HAL",
+    "display" : "A requirement to use hearing aids"
+  },
+  {
+    "code" : "SSL",
+    "display" : "Special restriction as specified"
+  }]
+}

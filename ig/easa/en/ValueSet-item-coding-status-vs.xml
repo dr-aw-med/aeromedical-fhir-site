@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="item-coding-status-vs"/>
+  <language value="en"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: ValueSet item-coding-status-vs</b></p><a name="item-coding-status-vs"> </a><a name="hcitem-coding-status-vs"> </a><ul><li>Include all codes defined in <a href="CodeSystem-item-coding-status-cs.html"><code>https://aeromedical-fhir.org/ig/easa/CodeSystem/item-coding-status-cs</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;0.2.0</span></li></ul></div>
+  </text>
+  <url value="https://aeromedical-fhir.org/ig/easa/ValueSet/item-coding-status-vs"/>
+  <identifier>
+    <system value="urn:ietf:rfc:3986"/>
+    <value value="urn:oid:2.25.337946871179614059502958299119580988825.48.7"/>
+  </identifier>
+  <version value="0.2.0"/>
+  <name value="ItemCodingStatusVS"/>
+  <title value="Questionnaire Item Coding Status (value set)"/>
+  <status value="draft"/>
+  <date value="2026-12-01T22:03:34+00:00"/>
+  <publisher value="Medcore SAS"/>
+  <description value="A single status: the question has no verified official code."/>
+  <compose>
+    <include>
+      <system value="https://aeromedical-fhir.org/ig/easa/CodeSystem/item-coding-status-cs"/>
+    </include>
+  </compose>
+</ValueSet>

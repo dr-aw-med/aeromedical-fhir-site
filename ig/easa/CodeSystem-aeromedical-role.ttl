@@ -1,0 +1,65 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-role> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "aeromedical-role"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem aeromedical-role</b></p><a name=\"aeromedical-role\"> </a><a name=\"hcaeromedical-role\"> </a><p>This case-sensitive code system <code>https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-role</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">ame<a name=\"aeromedical-role-ame\"> </a></td><td>Aero-medical examiner (AME)</td><td>MED.D.011; ATCO.MED.C.001.</td></tr><tr><td style=\"white-space:nowrap\">aemc-physician<a name=\"aeromedical-role-aemc-physician\"> </a></td><td>AeMC physician</td><td>Physician practising within an aero-medical centre.</td></tr><tr><td style=\"white-space:nowrap\">gmp<a name=\"aeromedical-role-gmp\"> </a></td><td>General medical practitioner (GMP)</td><td>MED.D.035. May issue LAPL certificates depending on national law.</td></tr><tr><td style=\"white-space:nowrap\">ohmp<a name=\"aeromedical-role-ohmp\"> </a></td><td>Occupational health medical practitioner (OHMP)</td><td>MED.D.040. Cabin crew assessments.</td></tr><tr><td style=\"white-space:nowrap\">medical-assessor<a name=\"aeromedical-role-medical-assessor\"> </a></td><td>Medical assessor of the licensing authority</td><td>The term of the text, used 67 times in Part-MED. Receives the class 1 and 2 referrals — MED.A.050(a).</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-role"] ;
+  fhir:CodeSystem.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
+     fhir:Identifier.value [ fhir:value "urn:oid:2.25.337946871179614059502958299119580988825.16.6" ]
+  ] ;
+  fhir:CodeSystem.version [ fhir:value "0.2.0"] ;
+  fhir:CodeSystem.name [ fhir:value "AeromedicalRoleCS"] ;
+  fhir:CodeSystem.title [ fhir:value "Aeromedical Role"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "false"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-01T22:03:34+00:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.publisher [ fhir:value "Medcore SAS"] ;
+  fhir:CodeSystem.description [ fhir:value "Authorised role, for the slice of `Practitioner.qualification`."] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "5"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ame" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Aero-medical examiner (AME)" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "MED.D.011; ATCO.MED.C.001." ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "aemc-physician" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "AeMC physician" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Physician practising within an aero-medical centre." ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "gmp" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "General medical practitioner (GMP)" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "MED.D.035. May issue LAPL certificates depending on national law." ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ohmp" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Occupational health medical practitioner (OHMP)" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "MED.D.040. Cabin crew assessments." ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "medical-assessor" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Medical assessor of the licensing authority" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The term of the text, used 67 times in Part-MED. Receives the class 1 and 2 referrals — MED.A.050(a)." ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-role.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

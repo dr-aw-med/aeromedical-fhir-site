@@ -1,0 +1,65 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-class> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "aeromedical-class"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem aeromedical-class</b></p><a name=\"aeromedical-class\"> </a><a name=\"hcaeromedical-class\"> </a><p>This case-sensitive code system <code>https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-class</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">class-1<a name=\"aeromedical-class-class-1\"> </a></td><td>Class 1</td><td>Professional pilot. Required for CPL, MPL and ATPL — MED.A.030(c)(5). ICAO class.</td></tr><tr><td style=\"white-space:nowrap\">class-2<a name=\"aeromedical-class-class-2\"> </a></td><td>Class 2</td><td>Private pilot. Required for PPL and GPL — MED.A.030(c)(2); also commercial BPL and SPL, MED.A.030(c)(3) and (c)(4). ICAO class.</td></tr><tr><td style=\"white-space:nowrap\">class-3<a name=\"aeromedical-class-class-3\"> </a></td><td>Class 3</td><td>Air traffic controller and student air traffic controller — ATCO.MED.A.030(a), Regulation (EU) 2015/340. ICAO class.</td></tr><tr><td style=\"white-space:nowrap\">lapl<a name=\"aeromedical-class-lapl\"> </a></td><td>LAPL</td><td>Light Aircraft Pilot Licence — MED.A.030(c)(1). SPECIFIC TO THE UNION: not an ICAO class.</td></tr><tr><td style=\"white-space:nowrap\">cabin-crew<a name=\"aeromedical-class-cabin-crew\"> </a></td><td>Cabin crew</td><td>Cabin crew, holder of a cabin crew attestation (CC.CCA.100). Is NOT a class of certificate: receives a cabin crew medical report — MED.C.030.</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-class"] ;
+  fhir:CodeSystem.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
+     fhir:Identifier.value [ fhir:value "urn:oid:2.25.337946871179614059502958299119580988825.16.1" ]
+  ] ;
+  fhir:CodeSystem.version [ fhir:value "0.2.0"] ;
+  fhir:CodeSystem.name [ fhir:value "AeromedicalClassCS"] ;
+  fhir:CodeSystem.title [ fhir:value "Aeromedical Class (code system)"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "false"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-01T22:03:34+00:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.publisher [ fhir:value "Medcore SAS"] ;
+  fhir:CodeSystem.description [ fhir:value "Aeromedical fitness class. Classes 1, 2 and 3: ICAO classes.\nLAPL: specific to the Union, with no ICAO equivalent. `cabin-crew` is not a class of\ncertificate — see `AeromedicalDocumentTypeCS`."] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "5"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "class-1" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Class 1" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Professional pilot. Required for CPL, MPL and ATPL — MED.A.030(c)(5). ICAO class." ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "class-2" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Class 2" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Private pilot. Required for PPL and GPL — MED.A.030(c)(2); also commercial BPL and SPL, MED.A.030(c)(3) and (c)(4). ICAO class." ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "class-3" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Class 3" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Air traffic controller and student air traffic controller — ATCO.MED.A.030(a), Regulation (EU) 2015/340. ICAO class." ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "lapl" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "LAPL" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Light Aircraft Pilot Licence — MED.A.030(c)(1). SPECIFIC TO THE UNION: not an ICAO class." ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "cabin-crew" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cabin crew" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Cabin crew, holder of a cabin crew attestation (CC.CCA.100). Is NOT a class of certificate: receives a cabin crew medical report — MED.C.030." ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-class.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

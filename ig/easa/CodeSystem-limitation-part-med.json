@@ -1,0 +1,98 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "limitation-part-med",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem limitation-part-med</b></p><a name=\"limitation-part-med\"> </a><a name=\"hclimitation-part-med\"> </a><p>This case-sensitive code system <code>https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">TML<a name=\"limitation-part-med-TML\"> </a></td><td>Limited period of validity of the medical certificate</td><td/></tr><tr><td style=\"white-space:nowrap\">VDL<a name=\"limitation-part-med-VDL\"> </a></td><td>Valid only with correction for defective distant vision</td><td/></tr><tr><td style=\"white-space:nowrap\">VML<a name=\"limitation-part-med-VML\"> </a></td><td>Valid only with correction for defective distant, intermediate and near vision</td><td/></tr><tr><td style=\"white-space:nowrap\">VNL<a name=\"limitation-part-med-VNL\"> </a></td><td>Valid only with correction for defective near vision</td><td/></tr><tr><td style=\"white-space:nowrap\">CCL<a name=\"limitation-part-med-CCL\"> </a></td><td>Correction by means of contact lenses</td><td/></tr><tr><td style=\"white-space:nowrap\">VCL<a name=\"limitation-part-med-VCL\"> </a></td><td>Valid by day only</td><td/></tr><tr><td style=\"white-space:nowrap\">RXO<a name=\"limitation-part-med-RXO\"> </a></td><td>Specialist ophthalmological examination(s)</td><td/></tr><tr><td style=\"white-space:nowrap\">SIC<a name=\"limitation-part-med-SIC\"> </a></td><td>Specific medical examination(s)</td><td/></tr><tr><td style=\"white-space:nowrap\">HAL<a name=\"limitation-part-med-HAL\"> </a></td><td>Valid only when hearing aids are worn</td><td/></tr><tr><td style=\"white-space:nowrap\">APL<a name=\"limitation-part-med-APL\"> </a></td><td>Valid only with approved prosthesis</td><td/></tr><tr><td style=\"white-space:nowrap\">AHL<a name=\"limitation-part-med-AHL\"> </a></td><td>Valid only with approved hand controls</td><td/></tr><tr><td style=\"white-space:nowrap\">OML<a name=\"limitation-part-med-OML\"> </a></td><td>Valid only as, or with, a qualified co-pilot</td><td>SOURCED class restriction: AMC1 MED.B.001 heads its paragraph &quot;Operational multi-pilot limitation (OML – class 1 only)&quot;.</td></tr><tr><td style=\"white-space:nowrap\">OCL<a name=\"limitation-part-med-OCL\"> </a></td><td>Valid only as a qualified co-pilot</td><td/></tr><tr><td style=\"white-space:nowrap\">OSL<a name=\"limitation-part-med-OSL\"> </a></td><td>Valid only with a safety pilot and in aircraft with dual controls</td><td>SOURCED class restriction: AMC1 MED.B.001 heads its paragraph &quot;Operational safety pilot limitation (OSL – class 2 and LAPL privileges)&quot;.</td></tr><tr><td style=\"white-space:nowrap\">OPL<a name=\"limitation-part-med-OPL\"> </a></td><td>Valid only without passengers</td><td/></tr><tr><td style=\"white-space:nowrap\">ORL<a name=\"limitation-part-med-ORL\"> </a></td><td>Valid only with a safety pilot if passengers are carried</td><td/></tr><tr><td style=\"white-space:nowrap\">OAL<a name=\"limitation-part-med-OAL\"> </a></td><td>Restricted to demonstrated aircraft type</td><td/></tr><tr><td style=\"white-space:nowrap\">SSL<a name=\"limitation-part-med-SSL\"> </a></td><td>Special restriction(s) as specified</td><td/></tr></table></div>"
+  },
+  "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med",
+  "identifier" : [{
+    "system" : "urn:ietf:rfc:3986",
+    "value" : "urn:oid:2.25.337946871179614059502958299119580988825.16.14"
+  }],
+  "version" : "0.2.0",
+  "name" : "LimitationPartMedCS",
+  "title" : "Limitation Codes (Part-MED, pilots)",
+  "status" : "draft",
+  "experimental" : false,
+  "date" : "2026-12-01T22:03:34+00:00",
+  "publisher" : "Medcore SAS",
+  "description" : "Limitation codes for pilot medical certificates — classes 1, 2 and LAPL.\nSource: AMC2 MED.B.001(a). The labels are those of the official table, without\nrewording: \"The following abbreviations for limitations codes should be used on\nthe medical certificates as applicable\".",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 18,
+  "concept" : [{
+    "code" : "TML",
+    "display" : "Limited period of validity of the medical certificate"
+  },
+  {
+    "code" : "VDL",
+    "display" : "Valid only with correction for defective distant vision"
+  },
+  {
+    "code" : "VML",
+    "display" : "Valid only with correction for defective distant, intermediate and near vision"
+  },
+  {
+    "code" : "VNL",
+    "display" : "Valid only with correction for defective near vision"
+  },
+  {
+    "code" : "CCL",
+    "display" : "Correction by means of contact lenses"
+  },
+  {
+    "code" : "VCL",
+    "display" : "Valid by day only"
+  },
+  {
+    "code" : "RXO",
+    "display" : "Specialist ophthalmological examination(s)"
+  },
+  {
+    "code" : "SIC",
+    "display" : "Specific medical examination(s)"
+  },
+  {
+    "code" : "HAL",
+    "display" : "Valid only when hearing aids are worn"
+  },
+  {
+    "code" : "APL",
+    "display" : "Valid only with approved prosthesis"
+  },
+  {
+    "code" : "AHL",
+    "display" : "Valid only with approved hand controls"
+  },
+  {
+    "code" : "OML",
+    "display" : "Valid only as, or with, a qualified co-pilot",
+    "definition" : "SOURCED class restriction: AMC1 MED.B.001 heads its paragraph \"Operational multi-pilot limitation (OML – class 1 only)\"."
+  },
+  {
+    "code" : "OCL",
+    "display" : "Valid only as a qualified co-pilot"
+  },
+  {
+    "code" : "OSL",
+    "display" : "Valid only with a safety pilot and in aircraft with dual controls",
+    "definition" : "SOURCED class restriction: AMC1 MED.B.001 heads its paragraph \"Operational safety pilot limitation (OSL – class 2 and LAPL privileges)\"."
+  },
+  {
+    "code" : "OPL",
+    "display" : "Valid only without passengers"
+  },
+  {
+    "code" : "ORL",
+    "display" : "Valid only with a safety pilot if passengers are carried"
+  },
+  {
+    "code" : "OAL",
+    "display" : "Restricted to demonstrated aircraft type"
+  },
+  {
+    "code" : "SSL",
+    "display" : "Special restriction(s) as specified"
+  }]
+}

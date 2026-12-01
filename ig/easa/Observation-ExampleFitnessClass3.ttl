@@ -1,0 +1,67 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://aeromedical-fhir.org/ig/easa/Observation/ExampleFitnessClass3> a fhir:Observation ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "ExampleFitnessClass3"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/fitness-assessment" ;
+       fhir:index 0 ;
+       fhir:link <https://aeromedical-fhir.org/ig/easa/StructureDefinition/fitness-assessment>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "extensions" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Observation ExampleFitnessClass3</b></p><a name=\"ExampleFitnessClass3\"> </a><a name=\"hcExampleFitnessClass3\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-fitness-assessment.html\">Fitness Assessment</a></p></div><p><b>Examination Type</b>: initial</p><p><b>Aeromedical Document Status</b>: released</p><p><b>Regulatory Basis</b>: ATCO.MED.A.045(a)(2)</p><p><b>status</b>: Final</p><p><b>code</b>: <span title=\"Codes:{https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section fitness}\">Fitness assessment</span></p><p><b>subject</b>: <a href=\"Patient-ExampleControllerClass3.html\">Sacha EXEMPLE-ATCO  (no stated gender), DoB: 1979-11-02 ( License number: XX.ATCO.00000)</a></p><p><b>effective</b>: 2026-05-12</p><p><b>performer</b>: <a href=\"Practitioner-ExampleAME.html\">Camille EXEMPLE (urn:example:ame#AME-XX-00000)</a></p><p><b>value</b>: <span title=\"Codes:{https://aeromedical-fhir.org/ig/easa/CodeSystem/fitness-outcome fit-with-limitations}\">Fit with limitation(s)</span></p></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index 0 ;
+     fhir:Extension.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-examination-type" ] ;
+     fhir:Extension.valueCode [ fhir:value "initial" ]
+  ], [
+     fhir:index 1 ;
+     fhir:Extension.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document-status-ext" ] ;
+     fhir:Extension.valueCode [ fhir:value "released" ]
+  ], [
+     fhir:index 2 ;
+     fhir:Extension.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/regulatory-basis" ] ;
+     fhir:Extension.valueString [ fhir:value "ATCO.MED.A.045(a)(2)" ]
+  ] ;
+  fhir:Observation.status [ fhir:value "final"] ;
+  fhir:Observation.code [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section" ] ;
+       fhir:Coding.code [ fhir:value "fitness" ]
+     ]
+  ] ;
+  fhir:Observation.subject [
+     fhir:link <https://aeromedical-fhir.org/ig/easa/Patient/ExampleControllerClass3> ;
+     fhir:Reference.reference [ fhir:value "Patient/ExampleControllerClass3" ]
+  ] ;
+  fhir:Observation.effectiveDateTime [ fhir:value "2026-05-12"^^xsd:date] ;
+  fhir:Observation.performer [
+     fhir:index 0 ;
+     fhir:link <https://aeromedical-fhir.org/ig/easa/Practitioner/ExampleAME> ;
+     fhir:Reference.reference [ fhir:value "Practitioner/ExampleAME" ]
+  ] ;
+  fhir:Observation.valueCodeableConcept [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "https://aeromedical-fhir.org/ig/easa/CodeSystem/fitness-outcome" ] ;
+       fhir:Coding.code [ fhir:value "fit-with-limitations" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://aeromedical-fhir.org/ig/easa/Observation/ExampleFitnessClass3.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

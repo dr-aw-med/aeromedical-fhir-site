@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="sic-interval-unit-vs"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: ValueSet sic-interval-unit-vs</b></p><a name="sic-interval-unit-vs"> </a><a name="hcsic-interval-unit-vs"> </a><ul><li>Include these codes as defined in <a href="http://unitsofmeasure.org"><code>http://unitsofmeasure.org</code></a><span title="Version is not explicitly stated. No matching Code System found"> version Not Stated (use latest from terminology server)</span><table class="none"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td>d</td><td>day</td></tr><tr><td>wk</td><td>week</td></tr><tr><td>mo</td><td>month</td></tr><tr><td>a</td><td>year</td></tr></table></li></ul></div>
+  </text>
+  <url value="https://aeromedical-fhir.org/ig/easa/ValueSet/sic-interval-unit-vs"/>
+  <identifier>
+    <system value="urn:ietf:rfc:3986"/>
+    <value value="urn:oid:2.25.337946871179614059502958299119580988825.48.16"/>
+  </identifier>
+  <version value="0.2.0"/>
+  <name value="SicIntervalUnitVS"/>
+  <title value="SIC Interval Unit (UCUM)"/>
+  <status value="draft"/>
+  <date value="2026-12-01T22:03:34+00:00"/>
+  <publisher value="Medcore SAS"/>
+  <description value="Units of a timing interval: day, week, month, year — in UCUM."/>
+  <compose>
+    <include>
+      <system value="http://unitsofmeasure.org"/>
+      <concept>
+        <code value="d"/>
+        <display value="day"/>
+      </concept>
+      <concept>
+        <code value="wk"/>
+        <display value="week"/>
+      </concept>
+      <concept>
+        <code value="mo"/>
+        <display value="month"/>
+      </concept>
+      <concept>
+        <code value="a"/>
+        <display value="year"/>
+      </concept>
+    </include>
+  </compose>
+</ValueSet>

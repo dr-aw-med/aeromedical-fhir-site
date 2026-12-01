@@ -1,0 +1,25 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "aeromedical-examination-type-vs",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet aeromedical-examination-type-vs</b></p><a name=\"aeromedical-examination-type-vs\"> </a><a name=\"hcaeromedical-examination-type-vs\"> </a><ul><li>Include all codes defined in <a href=\"CodeSystem-aeromedical-examination-type.html\"><code>https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-examination-type</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version &#x1F4E6;0.2.0</span></li></ul></div>"
+  },
+  "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/aeromedical-examination-type-vs",
+  "identifier" : [{
+    "system" : "urn:ietf:rfc:3986",
+    "value" : "urn:oid:2.25.337946871179614059502958299119580988825.48.4"
+  }],
+  "version" : "0.2.0",
+  "name" : "ExaminationTypeVS",
+  "title" : "Aeromedical Examination Type (value set)",
+  "status" : "draft",
+  "date" : "2026-12-01T22:03:34+00:00",
+  "publisher" : "Medcore SAS",
+  "description" : "Initial, revalidation, renewal.",
+  "compose" : {
+    "include" : [{
+      "system" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-examination-type"
+    }]
+  }
+}

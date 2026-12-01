@@ -1,0 +1,874 @@
+{
+  "codeSystems" : [{
+    "url" : "http://hl7.org/fhir/ValueSet/administrative-gender",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "AdministrativeGender",
+    "title" : "AdministrativeGender",
+    "description" : "The gender of a person used for administrative purposes.",
+    "systems" : ["http://hl7.org/fhir/administrative-gender"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1"],
+    "uses" : {
+    },
+    "StructureDefinition-aeromedical-examiner.html" : "Aeromedical Examiner (AME) or medical assessor",
+    "StructureDefinition-aircraft-crew-member.html" : "Aircraft Crew Member"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/body-site",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "SNOMEDCTBodyStructures",
+    "title" : "SNOMED CT Body Structures",
+    "description" : "This value set includes all codes from [SNOMED CT](http://snomed.info/sct) where concept is-a 442083009 (Anatomical or acquired body site (body structure)).",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.141"],
+    "sources" : ["2.16.840.1.113883.4.642.3.141"],
+    "uses" : {
+    },
+    "StructureDefinition-fitness-assessment.html" : "Fitness Assessment",
+    "StructureDefinition-aeromedical-observation.html" : "Aeromedical Observation"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/clinical-findings",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "SNOMEDCTClinicalFindings",
+    "title" : "SNOMED CT Clinical Findings",
+    "description" : "This value set includes all the \"Clinical finding\" [SNOMED CT](http://snomed.info/sct) codes - concepts where concept is-a 404684003 (Clinical finding (finding)).",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.232"],
+    "sources" : ["2.16.840.1.113883.4.642.3.232"],
+    "uses" : {
+    },
+    "StructureDefinition-aeromedical-exam-report.html" : "Aeromedical Examination Report"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/composition-attestation-mode",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "CompositionAttestationMode",
+    "title" : "CompositionAttestationMode",
+    "description" : "The way in which a person authenticated a composition.",
+    "systems" : ["http://hl7.org/fhir/composition-attestation-mode"],
+    "oids" : ["2.16.840.1.113883.4.642.3.238"],
+    "sources" : ["2.16.840.1.113883.4.642.3.238"],
+    "uses" : {
+    },
+    "StructureDefinition-aeromedical-document.html" : "Aeromedical Document"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/composition-status",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "CompositionStatus",
+    "title" : "CompositionStatus",
+    "description" : "The workflow/clinical status of the composition.",
+    "systems" : ["http://hl7.org/fhir/composition-status"],
+    "oids" : ["2.16.840.1.113883.4.642.3.241"],
+    "sources" : ["2.16.840.1.113883.4.642.3.241"],
+    "uses" : {
+    },
+    "StructureDefinition-aeromedical-document.html" : "Aeromedical Document"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/contactentity-type",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ContactEntityType",
+    "title" : "Contact entity type",
+    "description" : "This example value set defines a set of codes that can be used to indicate the purpose for which you would contact a contact party.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/contactentity-type"],
+    "oids" : ["2.16.840.1.113883.4.642.3.416"],
+    "sources" : ["2.16.840.1.113883.4.642.3.416"],
+    "uses" : {
+    },
+    "StructureDefinition-aeromedical-centre.html" : "Aeromedical Centre (AeMC)",
+    "StructureDefinition-aviation-authority.html" : "Competent or licensing authority"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/data-absent-reason",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "DataAbsentReason",
+    "title" : "DataAbsentReason",
+    "description" : "Used to specify why the normally expected content of the data element is missing.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/data-absent-reason"],
+    "oids" : ["2.16.840.1.113883.4.642.3.5"],
+    "sources" : ["2.16.840.1.113883.4.642.3.5"],
+    "uses" : {
+    },
+    "StructureDefinition-fitness-assessment.html" : "Fitness Assessment",
+    "StructureDefinition-aeromedical-observation.html" : "Aeromedical Observation"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/diagnostic-report-status",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "DiagnosticReportStatus",
+    "title" : "DiagnosticReportStatus",
+    "description" : "The status of the diagnostic report.",
+    "systems" : ["http://hl7.org/fhir/diagnostic-report-status"],
+    "oids" : ["2.16.840.1.113883.4.642.3.235"],
+    "sources" : ["2.16.840.1.113883.4.642.3.235"],
+    "uses" : {
+    },
+    "StructureDefinition-aeromedical-exam-report.html" : "Aeromedical Examination Report"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/diagnostic-service-sections",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "DiagnosticServiceSectionCodes",
+    "title" : "Diagnostic Service Section Codes",
+    "description" : "This value set includes all the codes in HL7 V2 table 0074.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v2-0074"],
+    "oids" : ["2.16.840.1.113883.4.642.3.234"],
+    "sources" : ["2.16.840.1.113883.4.642.3.234"],
+    "uses" : {
+    },
+    "StructureDefinition-aeromedical-exam-report.html" : "Aeromedical Examination Report"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/doc-section-codes",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "DocumentSectionCodes",
+    "title" : "Document Section Codes",
+    "description" : "Document section codes (LOINC codes used in CCDA sections).",
+    "systems" : ["http://loinc.org"],
+    "oids" : ["2.16.840.1.113883.4.642.3.237"],
+    "sources" : ["2.16.840.1.113883.4.642.3.237"],
+    "uses" : {
+    },
+    "StructureDefinition-aeromedical-document.html" : "Aeromedical Document"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/doc-typecodes",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "FHIRDocumentTypeCodes",
+    "title" : "FHIR Document Type Codes",
+    "description" : "FHIR Document Codes - all LOINC codes where scale type = 'DOC'.",
+    "systems" : ["http://loinc.org"],
+    "oids" : ["2.16.840.1.113883.4.642.3.240"],
+    "sources" : ["2.16.840.1.113883.4.642.3.240"],
+    "uses" : {
+    },
+    "StructureDefinition-aeromedical-document.html" : "Aeromedical Document"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/document-classcodes",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "DocumentClassValueSet",
+    "title" : "Document Class Value Set",
+    "description" : "This is the code specifying the high-level kind of document (e.g. Prescription, Discharge Summary, Report, etc.). Note: Class code for documents comes from LOINC, and is based upon one of the following:The type of service described by the document. It is described at a very high level in Section 7.3 of the LOINC Manual. The type study performed. It was determined by identifying modalities for study reports. The section of the chart where the document is placed. It was determined from the SETs created for Claims Attachment requests.",
+    "systems" : ["http://loinc.org"],
+    "oids" : ["2.16.840.1.113883.3.88.12.80.46"],
+    "sources" : ["2.16.840.1.113883.3.88.12.80.46"],
+    "uses" : {
+    },
+    "StructureDefinition-aeromedical-document.html" : "Aeromedical Document"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/document-relationship-type",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "DocumentRelationshipType",
+    "title" : "DocumentRelationshipType",
+    "description" : "The type of relationship between documents.",
+    "systems" : ["http://hl7.org/fhir/document-relationship-type"],
+    "oids" : ["2.16.840.1.113883.4.642.3.244"],
+    "sources" : ["2.16.840.1.113883.4.642.3.244"],
+    "uses" : {
+    },
+    "StructureDefinition-aeromedical-document.html" : "Aeromedical Document"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/identifier-type",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "Identifier Type Codes",
+    "title" : "IdentifierType",
+    "description" : "A coded type for an identifier that can be used to determine which identifier to use for a specific purpose.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v2-0203"],
+    "oids" : ["2.16.840.1.113883.4.642.3.45"],
+    "sources" : ["2.16.840.1.113883.4.642.3.45"],
+    "uses" : {
+    },
+    "StructureDefinition-aircraft-crew-member.html" : "Aircraft Crew Member"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/identifier-use",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "IdentifierUse",
+    "title" : "IdentifierUse",
+    "description" : "Identifies the purpose for this identifier, if known .",
+    "systems" : ["http://hl7.org/fhir/identifier-use"],
+    "oids" : ["2.16.840.1.113883.4.642.3.57"],
+    "sources" : ["2.16.840.1.113883.4.642.3.57"],
+    "uses" : {
+    },
+    "StructureDefinition-aircraft-crew-member.html" : "Aircraft Crew Member"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/iso3166-1-2",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "Iso3166-1-2",
+    "title" : "Iso 3166 Part 1: 2 Letter Codes",
+    "description" : "This value set defines the ISO 3166 Part 1 2-letter codes",
+    "systems" : ["urn:iso:std:iso:3166"],
+    "uses" : {
+    },
+    "StructureDefinition-examination-event.html" : "Examination Event",
+    "StructureDefinition-aircraft-crew-member.html" : "Aircraft Crew Member"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/item-type",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "QuestionnaireItemType",
+    "title" : "QuestionnaireItemType",
+    "description" : "Distinguishes groups from questions and display text and indicates data type for questions.",
+    "systems" : ["http://hl7.org/fhir/item-type"],
+    "oids" : ["2.16.840.1.113883.4.642.3.444"],
+    "sources" : ["2.16.840.1.113883.4.642.3.444"],
+    "uses" : {
+    },
+    "StructureDefinition-easa-form-questionnaire.html" : "EASA Form Questionnaire"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/jurisdiction",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "Jurisdiction ValueSet",
+    "title" : "Jurisdiction",
+    "description" : "This value set defines a base set of codes for country, country subdivision and region    for indicating where a resource is intended to be used.   \r\n   \r\n   Note: The codes for countries and country subdivisions are taken from    [ISO 3166](https://www.iso.org/iso-3166-country-codes.html)    while the codes for \"supra-national\" regions are from    [UN Standard country or area codes for statistical use (M49)](http://unstats.un.org/unsd/methods/m49/m49.htm).",
+    "systems" : ["http://unstats.un.org/unsd/methods/m49/m49.htm",
+    "urn:iso:std:iso:3166",
+    "urn:iso:std:iso:3166:-2"],
+    "oids" : ["2.16.840.1.113883.4.642.3.48"],
+    "sources" : ["2.16.840.1.113883.4.642.3.48"],
+    "uses" : {
+    },
+    "StructureDefinition-easa-form-questionnaire.html" : "EASA Form Questionnaire"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/languages",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "CommonLanguages",
+    "title" : "Common Languages",
+    "description" : "This value set includes common codes from BCP-47 (http://tools.ietf.org/html/bcp47)",
+    "systems" : ["urn:ietf:bcp:47"],
+    "oids" : ["2.16.840.1.113883.4.642.3.20"],
+    "sources" : ["2.16.840.1.113883.4.642.3.20"],
+    "uses" : {
+    },
+    "StructureDefinition-aeromedical-centre.html" : "Aeromedical Centre (AeMC)",
+    "StructureDefinition-aviation-authority.html" : "Competent or licensing authority",
+    "StructureDefinition-aeromedical-exam-report.html" : "Aeromedical Examination Report",
+    "StructureDefinition-fitness-assessment.html" : "Fitness Assessment",
+    "StructureDefinition-aeromedical-examiner.html" : "Aeromedical Examiner (AME) or medical assessor",
+    "StructureDefinition-aeromedical-document.html" : "Aeromedical Document",
+    "StructureDefinition-aircraft-crew-member.html" : "Aircraft Crew Member",
+    "StructureDefinition-easa-form-questionnaire.html" : "EASA Form Questionnaire",
+    "StructureDefinition-aeromedical-observation.html" : "Aeromedical Observation"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/link-type",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "LinkType",
+    "title" : "LinkType",
+    "description" : "The type of link between this patient resource and another patient resource.",
+    "systems" : ["http://hl7.org/fhir/link-type"],
+    "oids" : ["2.16.840.1.113883.4.642.3.423"],
+    "sources" : ["2.16.840.1.113883.4.642.3.423"],
+    "uses" : {
+    },
+    "StructureDefinition-aircraft-crew-member.html" : "Aircraft Crew Member"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/list-empty-reason",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ListEmptyReasons",
+    "title" : "List Empty Reasons",
+    "description" : "General reasons for a list to be empty. Reasons are either related to a summary list (i.e. problem or medication list) or to a workflow related list (i.e. consultation list).",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/list-empty-reason"],
+    "oids" : ["2.16.840.1.113883.4.642.3.322"],
+    "sources" : ["2.16.840.1.113883.4.642.3.322"],
+    "uses" : {
+    },
+    "StructureDefinition-aeromedical-document.html" : "Aeromedical Document"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/list-mode",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ListMode",
+    "title" : "ListMode",
+    "description" : "The processing mode that applies to this list.",
+    "systems" : ["http://hl7.org/fhir/list-mode"],
+    "oids" : ["2.16.840.1.113883.4.642.3.318"],
+    "sources" : ["2.16.840.1.113883.4.642.3.318"],
+    "uses" : {
+    },
+    "StructureDefinition-aeromedical-document.html" : "Aeromedical Document"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/list-order",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ListOrderCodes",
+    "title" : "List Order Codes",
+    "description" : "Base values for the order of the items in a list resource.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/list-order"],
+    "oids" : ["2.16.840.1.113883.4.642.3.324"],
+    "sources" : ["2.16.840.1.113883.4.642.3.324"],
+    "uses" : {
+    },
+    "StructureDefinition-aeromedical-document.html" : "Aeromedical Document"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/marital-status",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "Marital Status Codes",
+    "title" : "MaritalStatus",
+    "description" : "This value set defines the set of codes that can be used to indicate the marital status of a person.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v3-MaritalStatus",
+    "http://terminology.hl7.org/CodeSystem/v3-NullFlavor"],
+    "oids" : ["2.16.840.1.113883.4.642.3.29"],
+    "sources" : ["2.16.840.1.113883.4.642.3.29"],
+    "uses" : {
+    },
+    "StructureDefinition-aircraft-crew-member.html" : "Aircraft Crew Member"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/name-use",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "NameUse",
+    "title" : "NameUse",
+    "description" : "The use of a human name.",
+    "systems" : ["http://hl7.org/fhir/name-use"],
+    "oids" : ["2.16.840.1.113883.4.642.3.65"],
+    "sources" : ["2.16.840.1.113883.4.642.3.65"],
+    "uses" : {
+    },
+    "StructureDefinition-aeromedical-examiner.html" : "Aeromedical Examiner (AME) or medical assessor",
+    "StructureDefinition-aircraft-crew-member.html" : "Aircraft Crew Member"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/observation-category",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ObservationCategoryCodes",
+    "title" : "Observation Category Codes",
+    "description" : "Observation Category codes.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/observation-category"],
+    "oids" : ["2.16.840.1.113883.4.642.3.403"],
+    "sources" : ["2.16.840.1.113883.4.642.3.403"],
+    "uses" : {
+    },
+    "StructureDefinition-fitness-assessment.html" : "Fitness Assessment",
+    "StructureDefinition-aeromedical-observation.html" : "Aeromedical Observation"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/observation-codes",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "LOINCCodes",
+    "title" : "LOINC Codes",
+    "description" : "This value set includes all LOINC codes",
+    "systems" : ["http://loinc.org"],
+    "oids" : ["2.16.840.1.113883.4.642.3.396"],
+    "sources" : ["2.16.840.1.113883.4.642.3.396"],
+    "uses" : {
+    },
+    "StructureDefinition-fitness-assessment.html" : "Fitness Assessment",
+    "StructureDefinition-aeromedical-observation.html" : "Aeromedical Observation"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/observation-interpretation",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "ObservationInterpretationCodes",
+    "title" : "Observation Interpretation Codes",
+    "description" : "A categorical assessment, providing a rough qualitative interpretation of the observation value,    such as “normal”/ “abnormal”,”low” / “high”, “better” / “worse”, “susceptible” / “resistant”, “expected”/ “not expected”.    The value set is intended to be for ANY use where coded representation of an interpretation is needed.   \r\n   \r\n   Notes:\r\n   \r\n   This is being communicated in v2.x in OBX-8 (Observation Interpretation), in v3 in ObservationInterpretation (CWE) in R1 (Representative Realm) and in FHIR in    Observation.interpretation. Historically these values come from the laboratory domain, and these codes are extensively    used. The value set binding is extensible, so codes outside the value set that are needed for interpretation concepts    (i.e. particular meanings) that are not included in the value set can be used, and these new codes may also be added to    the value set and published in a future version.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"],
+    "oids" : ["2.16.840.1.113883.4.642.3.399"],
+    "sources" : ["2.16.840.1.113883.4.642.3.399"],
+    "uses" : {
+    },
+    "StructureDefinition-fitness-assessment.html" : "Fitness Assessment",
+    "StructureDefinition-aeromedical-observation.html" : "Aeromedical Observation"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/observation-methods",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ObservationMethods",
+    "title" : "Observation Methods",
+    "description" : "Observation Method codes from [SNOMED CT](http://snomed.info/sct) where concept is-a 272394005 (Technique (qualifier value)) or is-a 129264002 (Action (qualifier value)) or is-a 386053000 (Evaluation procedure(procedure))",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.395"],
+    "sources" : ["2.16.840.1.113883.4.642.3.395"],
+    "uses" : {
+    },
+    "StructureDefinition-fitness-assessment.html" : "Fitness Assessment",
+    "StructureDefinition-aeromedical-observation.html" : "Aeromedical Observation"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/observation-status",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "ObservationStatus",
+    "title" : "ObservationStatus",
+    "description" : "Codes providing the status of an observation.",
+    "systems" : ["http://hl7.org/fhir/observation-status"],
+    "oids" : ["2.16.840.1.113883.4.642.3.400"],
+    "sources" : ["2.16.840.1.113883.4.642.3.400"],
+    "uses" : {
+    },
+    "StructureDefinition-fitness-assessment.html" : "Fitness Assessment",
+    "StructureDefinition-aeromedical-observation.html" : "Aeromedical Observation"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/organization-type",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "OrganizationType",
+    "title" : "Organization type",
+    "description" : "This example value set defines a set of codes that can be used to indicate a type of organization.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/organization-type"],
+    "oids" : ["2.16.840.1.113883.4.642.3.414"],
+    "sources" : ["2.16.840.1.113883.4.642.3.414"],
+    "uses" : {
+    },
+    "StructureDefinition-aeromedical-centre.html" : "Aeromedical Centre (AeMC)",
+    "StructureDefinition-aviation-authority.html" : "Competent or licensing authority"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/patient-contactrelationship",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "PatientContactRelationship",
+    "title" : "Patient Contact Relationship ",
+    "description" : "The nature of the relationship between the patient and the contact person.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v2-0131"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1130"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1130"],
+    "uses" : {
+    },
+    "StructureDefinition-aircraft-crew-member.html" : "Aircraft Crew Member"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/publication-status",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "PublicationStatus",
+    "title" : "PublicationStatus",
+    "description" : "The lifecycle status of an artifact.",
+    "systems" : ["http://hl7.org/fhir/publication-status"],
+    "oids" : ["2.16.840.1.113883.4.642.3.3"],
+    "sources" : ["2.16.840.1.113883.4.642.3.3"],
+    "uses" : {
+    },
+    "StructureDefinition-easa-form-questionnaire.html" : "EASA Form Questionnaire"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/quantity-comparator",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "QuantityComparator",
+    "title" : "QuantityComparator",
+    "description" : "How the Quantity should be understood and represented.",
+    "systems" : ["http://hl7.org/fhir/quantity-comparator"],
+    "oids" : ["2.16.840.1.113883.4.642.3.59"],
+    "sources" : ["2.16.840.1.113883.4.642.3.59"],
+    "uses" : {
+    },
+    "StructureDefinition-sic-instruction.html" : "SIC Instruction"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/questionnaire-answers",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "QuestionnaireAnswerCodes",
+    "title" : "Questionnaire Answer Codes",
+    "description" : "Example list of codes for answers to questions. (Not complete or necessarily appropriate.)",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.446"],
+    "sources" : ["2.16.840.1.113883.4.642.3.446"],
+    "uses" : {
+    },
+    "StructureDefinition-easa-form-questionnaire.html" : "EASA Form Questionnaire"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/questionnaire-enable-behavior",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "EnableWhenBehavior",
+    "title" : "EnableWhenBehavior",
+    "description" : "Controls how multiple enableWhen values are interpreted -  whether all or any must be true.",
+    "systems" : ["http://hl7.org/fhir/questionnaire-enable-behavior"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1007"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1007"],
+    "uses" : {
+    },
+    "StructureDefinition-easa-form-questionnaire.html" : "EASA Form Questionnaire"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/questionnaire-enable-operator",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "QuestionnaireItemOperator",
+    "title" : "QuestionnaireItemOperator",
+    "description" : "The criteria by which a question is enabled.",
+    "systems" : ["http://hl7.org/fhir/questionnaire-enable-operator"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1005"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1005"],
+    "uses" : {
+    },
+    "StructureDefinition-easa-form-questionnaire.html" : "EASA Form Questionnaire"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/questionnaire-questions",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "QuestionnaireQuestionCodes",
+    "title" : "Questionnaire Question Codes",
+    "description" : "Example list of codes for questions and groups of questions. (Not necessarily complete or appropriate.)",
+    "systems" : ["http://loinc.org"],
+    "oids" : ["2.16.840.1.113883.4.642.3.443"],
+    "sources" : ["2.16.840.1.113883.4.642.3.443"],
+    "uses" : {
+    },
+    "StructureDefinition-easa-form-questionnaire.html" : "EASA Form Questionnaire"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/referencerange-appliesto",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ObservationReferenceRangeAppliesToCodes",
+    "title" : "Observation Reference Range Applies To Codes",
+    "description" : "This value set defines a set of codes that can be used to indicate the particular target population the reference range applies to.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v3-Race",
+    "http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.407"],
+    "sources" : ["2.16.840.1.113883.4.642.3.407"],
+    "uses" : {
+    },
+    "StructureDefinition-fitness-assessment.html" : "Fitness Assessment",
+    "StructureDefinition-aeromedical-observation.html" : "Aeromedical Observation"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/referencerange-meaning",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ObservationReferenceRangeMeaningCodes",
+    "title" : "Observation Reference Range Meaning Codes",
+    "description" : "This value set defines a set of codes that can be used to indicate the meaning/use of a reference range for a particular target population.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/referencerange-meaning"],
+    "oids" : ["2.16.840.1.113883.4.642.3.397"],
+    "sources" : ["2.16.840.1.113883.4.642.3.397"],
+    "uses" : {
+    },
+    "StructureDefinition-fitness-assessment.html" : "Fitness Assessment",
+    "StructureDefinition-aeromedical-observation.html" : "Aeromedical Observation"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/report-codes",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "LOINCDiagnosticReportCodes",
+    "title" : "LOINC Diagnostic Report Codes",
+    "description" : "This value set includes LOINC codes that relate to Diagnostic Observations.",
+    "systems" : ["http://loinc.org"],
+    "oids" : ["2.16.840.1.113883.4.642.3.233"],
+    "sources" : ["2.16.840.1.113883.4.642.3.233"],
+    "uses" : {
+    },
+    "StructureDefinition-aeromedical-exam-report.html" : "Aeromedical Examination Report"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/resource-types",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "ResourceType",
+    "title" : "ResourceType",
+    "description" : "One of the resource types defined as part of this version of FHIR.",
+    "systems" : ["http://hl7.org/fhir/resource-types"],
+    "oids" : ["2.16.840.1.113883.4.642.3.27"],
+    "sources" : ["2.16.840.1.113883.4.642.3.27"],
+    "uses" : {
+    },
+    "StructureDefinition-easa-form-questionnaire.html" : "EASA Form Questionnaire"
+  },
+  {
+    "url" : "http://terminology.hl7.org/ValueSet/v2-2.7-0360",
+    "version" : "0360",
+    "status" : "active",
+    "name" : "v2.0360.2.7",
+    "title" : "v2 table 0360, Version 2.7",
+    "description" : "FHIR Value set/code system definition for HL7 v2 table 0360 ver 2.9 ( Degree/License/Certificate)",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v2-0360|2.7"],
+    "uses" : {
+    },
+    "StructureDefinition-aeromedical-examiner.html" : "Aeromedical Examiner (AME) or medical assessor"
+  },
+  {
+    "url" : "http://terminology.hl7.org/ValueSet/v3-ActCode",
+    "version" : "3.0.0",
+    "status" : "active",
+    "name" : "ActCode",
+    "title" : "v3 Code System ActCode",
+    "description" : "A code specifying the particular kind of Act that the Act-instance represents within its class.  Constraints:\r\nThe kind of Act (e.g. physical examination, serum potassium, inpatient encounter, charge financial transaction, etc.) is specified with a code from one of several, typically external, coding systems.  The coding system will depend on the class of Act, such as LOINC for observations, etc. Conceptually, the Act.code must be a specialization of the Act.classCode. This is why the structure of ActClass domain should be reflected in the superstructure of the ActCode domain and then individual codes or externally referenced vocabularies subordinated under these domains that reflect the ActClass structure. Act.classCode and Act.code are not modifiers of each other but the Act.code concept should really imply the Act.classCode concept. For a negative example, it is not appropriate to use an Act.code \"potassium\" together with and Act.classCode for \"laboratory observation\" to somehow mean \"potassium laboratory observation\" and then use the same Act.code for \"potassium\" together with Act.classCode for \"medication\" to mean \"substitution of potassium\". This mutually modifying use of Act.code and Act.classCode is not permitted.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v3-ActCode"],
+    "uses" : {
+    },
+    "StructureDefinition-aeromedical-document.html" : "Aeromedical Document"
+  },
+  {
+    "url" : "http://terminology.hl7.org/ValueSet/v3-ConfidentialityClassification",
+    "version" : "2014-03-26",
+    "status" : "active",
+    "name" : "v3.ConfidentialityClassification",
+    "title" : "V3 Value SetConfidentialityClassification",
+    "description" : " Set of codes used to value Act.Confidentiality and Role.Confidentiality attribute in accordance with the definition for concept domain \"Confidentiality\".",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v3-Confidentiality"],
+    "oids" : ["2.16.840.1.113883.1.11.10228"],
+    "sources" : ["2.16.840.1.113883.1.11.10228"],
+    "uses" : {
+    },
+    "StructureDefinition-aeromedical-document.html" : "Aeromedical Document"
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/aeromedical-class-vs",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "AeromedicalClassVS",
+    "title" : "Aeromedical Class (value set)",
+    "description" : "Classes 1, 2, 3 (ICAO), LAPL (specific to the EU) and cabin crew (which is not a class of certificate).",
+    "systems" : ["https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-class"],
+    "oids" : ["2.25.337946871179614059502958299119580988825.48.1"],
+    "sources" : ["2.25.337946871179614059502958299119580988825.48.1"],
+    "uses" : {
+    },
+    "StructureDefinition-aeromedical-class.html" : "Aeromedical Class",
+    "StructureDefinition-aeromedical-validity.html" : "Aeromedical Validity"
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/aeromedical-document-status-vs",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "DocumentStatusVS",
+    "title" : "Aeromedical Document Status (value set)",
+    "description" : "new, released, suspended, revoked — ARA.MED.160(b)(2).",
+    "systems" : ["https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-status"],
+    "oids" : ["2.25.337946871179614059502958299119580988825.48.2"],
+    "sources" : ["2.25.337946871179614059502958299119580988825.48.2"],
+    "uses" : {
+    },
+    "StructureDefinition-aeromedical-document-status-ext.html" : "Aeromedical Document Status"
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/aeromedical-document-type-vs",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "AeromedicalDocumentTypeVS",
+    "title" : "Aeromedical Document Type (value set)",
+    "description" : "Medical certificate, or cabin crew medical report.",
+    "systems" : ["https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-type"],
+    "oids" : ["2.25.337946871179614059502958299119580988825.48.3"],
+    "sources" : ["2.25.337946871179614059502958299119580988825.48.3"],
+    "uses" : {
+    },
+    "StructureDefinition-aeromedical-document-type.html" : "Aeromedical Document Type"
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/aeromedical-examination-type-vs",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "ExaminationTypeVS",
+    "title" : "Aeromedical Examination Type (value set)",
+    "description" : "Initial, revalidation, renewal.",
+    "systems" : ["https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-examination-type"],
+    "oids" : ["2.25.337946871179614059502958299119580988825.48.4"],
+    "sources" : ["2.25.337946871179614059502958299119580988825.48.4"],
+    "uses" : {
+    },
+    "StructureDefinition-aeromedical-examination-type.html" : "Examination Type"
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/disclosure-level-vs",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "DisclosureLevelVS",
+    "title" : "Disclosure Level (value set)",
+    "description" : "EAMR notification, certificate or report, referral file.",
+    "systems" : ["https://aeromedical-fhir.org/ig/easa/CodeSystem/disclosure-level"],
+    "oids" : ["2.25.337946871179614059502958299119580988825.48.5"],
+    "sources" : ["2.25.337946871179614059502958299119580988825.48.5"],
+    "uses" : {
+    },
+    "StructureDefinition-disclosure-level.html" : "Disclosure Level"
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/fitness-outcome-vs",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "FitnessOutcomeVS",
+    "title" : "Fitness Outcome (value set)",
+    "description" : "Fit, fit with limitations, unfit, referred.",
+    "systems" : ["https://aeromedical-fhir.org/ig/easa/CodeSystem/fitness-outcome"],
+    "oids" : ["2.25.337946871179614059502958299119580988825.48.6"],
+    "sources" : ["2.25.337946871179614059502958299119580988825.48.6"],
+    "uses" : {
+    },
+    "StructureDefinition-fitness-assessment.html" : "Fitness Assessment"
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/item-coding-status-vs",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "ItemCodingStatusVS",
+    "title" : "Questionnaire Item Coding Status (value set)",
+    "description" : "A single status: the question has no verified official code.",
+    "systems" : ["https://aeromedical-fhir.org/ig/easa/CodeSystem/item-coding-status-cs"],
+    "oids" : ["2.25.337946871179614059502958299119580988825.48.7"],
+    "sources" : ["2.25.337946871179614059502958299119580988825.48.7"],
+    "uses" : {
+    },
+    "StructureDefinition-item-coding-status.html" : "Questionnaire Item Coding Status"
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/licence-type-vs",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "LicenceTypeVS",
+    "title" : "Licence or Attestation Type (value set)",
+    "description" : "Licence or attestation held by the applicant or certificate holder.",
+    "systems" : ["https://aeromedical-fhir.org/ig/easa/CodeSystem/licence-type"],
+    "oids" : ["2.25.337946871179614059502958299119580988825.48.8"],
+    "sources" : ["2.25.337946871179614059502958299119580988825.48.8"],
+    "uses" : {
+    },
+    "StructureDefinition-licence-type-ext.html" : "Licence or Attestation Type"
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/limitation-any-vs",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "LimitationAnyVS",
+    "title" : "Limitation Codes — any regulation",
+    "description" : "Union of the three official lists, for a consumer that accepts all classes.\n\n⚠️ **This set does not say which code goes with which class.** A shared code — `TML`, `VDL`,\n`CCL`, `HAL`, `SIC`, `SSL` — appears in it several times, once per regulation, and with\nDIFFERENT official labels. The set specific to the regulation is to be preferred as soon as the class\nis known, that is, almost always: the class is mandatory on the document.",
+    "systems" : ["https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med",
+    "https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-cabin-crew",
+    "https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-atco-med"],
+    "oids" : ["2.25.337946871179614059502958299119580988825.48.9"],
+    "sources" : ["2.25.337946871179614059502958299119580988825.48.9"],
+    "uses" : {
+    },
+    "StructureDefinition-aeromedical-limitation.html" : "Aeromedical Limitation",
+    "StructureDefinition-sic-instruction.html" : "SIC Instruction"
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/limitation-cabin-crew-vs",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "LimitationCabinCrewVS",
+    "title" : "Limitation Codes — cabin crew medical report",
+    "description" : "The limitations of AMC1 MED.C.035. Cabin crew. Contains MCL, OOL and CVL, specific to cabin crew.",
+    "systems" : ["https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-cabin-crew"],
+    "oids" : ["2.25.337946871179614059502958299119580988825.48.10"],
+    "sources" : ["2.25.337946871179614059502958299119580988825.48.10"],
+    "uses" : {
+    },
+    "Questionnaire-CabinCrewMedicalReportQuestionnaire.html" : "Cabin crew medical report"
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/limitation-part-atco-med-vs",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "LimitationPartAtcoMedVS",
+    "title" : "Limitation Codes — Part-ATCO.MED (class 3)",
+    "description" : "The 11 codes of AMC2 ATCO.MED.B.001(a). Class 3. Contains VXL and VXN, specific to this class.",
+    "systems" : ["https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-atco-med"],
+    "oids" : ["2.25.337946871179614059502958299119580988825.48.11"],
+    "sources" : ["2.25.337946871179614059502958299119580988825.48.11"]
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/limitation-part-med-vs",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "LimitationPartMedVS",
+    "title" : "Limitation Codes — Part-MED (pilots)",
+    "description" : "The 18 codes of AMC2 MED.B.001(a). Classes 1, 2 and LAPL.",
+    "systems" : ["https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med"],
+    "oids" : ["2.25.337946871179614059502958299119580988825.48.12"],
+    "sources" : ["2.25.337946871179614059502958299119580988825.48.12"]
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/limitation-regulation-vs",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "LimitationRegulationVS",
+    "title" : "Limitation Source Regulation (value set)",
+    "description" : "From which official list a limitation code is taken.",
+    "systems" : ["https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-regulation"],
+    "oids" : ["2.25.337946871179614059502958299119580988825.48.13"],
+    "sources" : ["2.25.337946871179614059502958299119580988825.48.13"],
+    "uses" : {
+    },
+    "StructureDefinition-aeromedical-limitation.html" : "Aeromedical Limitation"
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/sic-due-event-vs",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "SicDueEventVS",
+    "title" : "SIC Due Event (value set)",
+    "description" : "Event-based timing of a SIC instruction. A single code.",
+    "systems" : ["https://aeromedical-fhir.org/ig/easa/CodeSystem/sic-due-event"],
+    "oids" : ["2.25.337946871179614059502958299119580988825.48.14"],
+    "sources" : ["2.25.337946871179614059502958299119580988825.48.14"],
+    "uses" : {
+    },
+    "StructureDefinition-sic-instruction.html" : "SIC Instruction"
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/sic-examination-vs",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "SicExaminationVS",
+    "title" : "SIC Examination (closed list)",
+    "description" : "Examinations or tests requested by a SIC instruction and **absent from the examination form**.\n\n🔴 **LIST EMPTY ON PURPOSE.** Editor's decision (Medcore SAS), 13 November 2026: the item of the form (201 to\n250) first; otherwise a closed list **that the editor completes**. No code is invented\nhere — neither SNOMED CT nor LOINC cited from memory. As long as it is empty, only an item of the\nform is valid.",
+    "systems" : ["https://aeromedical-fhir.org/ig/easa/CodeSystem/sic-examination"],
+    "oids" : ["2.25.337946871179614059502958299119580988825.48.15"],
+    "sources" : ["2.25.337946871179614059502958299119580988825.48.15"],
+    "uses" : {
+    },
+    "StructureDefinition-sic-instruction.html" : "SIC Instruction"
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/sic-interval-unit-vs",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "SicIntervalUnitVS",
+    "title" : "SIC Interval Unit (UCUM)",
+    "description" : "Units of a timing interval: day, week, month, year — in UCUM.",
+    "systems" : ["http://unitsofmeasure.org"],
+    "oids" : ["2.25.337946871179614059502958299119580988825.48.16"],
+    "sources" : ["2.25.337946871179614059502958299119580988825.48.16"],
+    "uses" : {
+    },
+    "StructureDefinition-sic-instruction.html" : "SIC Instruction"
+  }]
+}

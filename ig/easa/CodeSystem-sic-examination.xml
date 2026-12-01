@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="sic-examination"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem sic-examination</b></p><a name="sic-examination"> </a><a name="hcsic-examination"> </a><p>This case-sensitive code system <code>https://aeromedical-fhir.org/ig/easa/CodeSystem/sic-examination</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td></tr></table></div>
+  </text>
+  <url value="https://aeromedical-fhir.org/ig/easa/CodeSystem/sic-examination"/>
+  <identifier>
+    <system value="urn:ietf:rfc:3986"/>
+    <value value="urn:oid:2.25.337946871179614059502958299119580988825.16.17"/>
+  </identifier>
+  <version value="0.2.0"/>
+  <name value="SicExaminationCS"/>
+  <title value="SIC Examination (local, closed list)"/>
+  <status value="draft"/>
+  <experimental value="false"/>
+  <date value="2026-12-01T22:03:34+00:00"/>
+  <publisher value="Medcore SAS"/>
+  <description value="Examinations or tests of a SIC instruction that are absent from the examination form.&#xA;&#xA;⚠️ LABEL — **LIST TO BE COMPLETED** by the editor (editor's decision (Medcore SAS), 13 November 2026). No&#xA;concept until that is done."/>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+</CodeSystem>

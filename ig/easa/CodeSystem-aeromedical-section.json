@@ -1,0 +1,39 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "aeromedical-section",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem aeromedical-section</b></p><a name=\"aeromedical-section\"> </a><a name=\"hcaeromedical-section\"> </a><p>This case-sensitive code system <code>https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">fitness<a name=\"aeromedical-section-fitness\"> </a></td><td>Fitness assessment</td><td>The outcome of the assessment, the visit, the status of the document.</td></tr><tr><td style=\"white-space:nowrap\">limitations<a name=\"aeromedical-section-limitations\"> </a></td><td>Limitations</td><td>The limitations borne by the document, or their mere presence.</td></tr><tr><td style=\"white-space:nowrap\">exam-results<a name=\"aeromedical-section-exam-results\"> </a></td><td>Examination results</td><td>The examination findings. `referral-file` level only.</td></tr></table></div>"
+  },
+  "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section",
+  "identifier" : [{
+    "system" : "urn:ietf:rfc:3986",
+    "value" : "urn:oid:2.25.337946871179614059502958299119580988825.16.7"
+  }],
+  "version" : "0.2.0",
+  "name" : "AeromedicalSectionCS",
+  "title" : "Aeromedical Document Sections",
+  "status" : "draft",
+  "experimental" : false,
+  "date" : "2026-12-01T22:03:34+00:00",
+  "publisher" : "Medcore SAS",
+  "description" : "Codes of the sections of the fitness document. The previous version used `#demographics` and `#fitness-decision` WITHOUT a system, which identifies nothing.",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 3,
+  "concept" : [{
+    "code" : "fitness",
+    "display" : "Fitness assessment",
+    "definition" : "The outcome of the assessment, the visit, the status of the document."
+  },
+  {
+    "code" : "limitations",
+    "display" : "Limitations",
+    "definition" : "The limitations borne by the document, or their mere presence."
+  },
+  {
+    "code" : "exam-results",
+    "display" : "Examination results",
+    "definition" : "The examination findings. `referral-file` level only."
+  }]
+}

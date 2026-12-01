@@ -1,0 +1,88 @@
+"Id","Path","Slice Name","Alias(s)","Label","Min","Max","Must Support?","Is Modifier?","Is Summary?","Type(s)","Short","Definition","Comments","Requirements","Default Value","Meaning When Missing","Fixed Value","Pattern","Example","Minimum Value","Maximum Value","Maximum Length","Binding Strength","Binding Description","Binding Value Set","Code","Slicing Discriminator","Slicing Description","Slicing Ordered","Slicing Rules","Base Path","Base Min","Base Max","Condition(s)","Constraint(s)","Mapping: RIM Mapping"
+"Extension","Extension","","","",0,*,"","","","","Aeromedical Validity","A validity period, for ONE class.
+
+🔴 **Repeatable, and it is the official format that requires it.** `ARA.MED.130(a)(9)` asks for
+the expiry date ""for: (i) Class 1, (ii) **Class 1 single-pilot commercial
+operations carrying passengers**, (iii) Class 2, (iv) LAPL"" — that is, up to **four**
+dates on a single certificate, one of them for the single-pilot commercial case, which is
+6 months for holders having reached the age of 40 (MED.A.045(a)(2)(i)) when the general case is 12 months.
+
+⚠️ A cardinality of `1..1` on the class, taken literally, would make this certificate
+inexpressible. The mandate asked for ""a mandatory class field"": it is — at least
+one class, each with its validity.","","","","","","","","","",,,,,"",,,,"Extension",0,*,"ele-1","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
+ext-1:Must have either extensions or value[x], not both {extension.exists() != value.exists()}"
+"Extension.id","Extension.id","","","",0,1,"","","","string","Unique id for inter-element referencing","Unique id for the element within a resource (for internal references). This may be any string value that does not contain spaces.","","","","","","","","","",,,,,"",,,,"Element.id",0,1,"","","n/a"
+"Extension.extension","Extension.extension","","","",2,*,"","","","Extension","Extension","An Extension","","","","","","","","","",,,,,"","value:url}","Extensions are always sliced by (at least) url",,"open","Element.extension",0,*,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
+ext-1:Must have either extensions or value[x], not both {extension.exists() != value.exists()}"
+"Extension.extension:class","Extension.extension","class","","",1,1,"","","","Extension","Extension","An Extension","","","","","","","","","",,,,,"",,,,"Element.extension",0,*,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
+ext-1:Must have either extensions or value[x], not both {extension.exists() != value.exists()}"
+"Extension.extension:class.id","Extension.extension.id","","","",0,1,"","","","string","Unique id for inter-element referencing","Unique id for the element within a resource (for internal references). This may be any string value that does not contain spaces.","","","","","","","","","",,,,,"",,,,"Element.id",0,1,"","","n/a"
+"Extension.extension:class.extension","Extension.extension.extension","","","",0,0,"","","","Extension","Extension","An Extension","","","","","","","","","",,,,,"","value:url}","Extensions are always sliced by (at least) url",,"open","Element.extension",0,*,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
+ext-1:Must have either extensions or value[x], not both {extension.exists() != value.exists()}"
+"Extension.extension:class.url","Extension.extension.url","","","",1,1,"","","","uri","identifies the meaning of the extension","Source of the definition for the extension code - a logical name or a URL.","The definition may point directly to a computable or human-readable definition of the extensibility codes, or it may be a logical URI as declared in some other specification. The definition SHALL be a URI for the Structure Definition defining the extension.","","","","<valueUri xmlns=""http://hl7.org/fhir"" value=""class""/>","","","","",,,,,"",,,,"Extension.url",1,1,"","","N/A"
+"Extension.extension:class.value[x]","Extension.extension.value[x]","","","",0,1,"","","","code","Value of extension","Value of extension - must be one of a constrained set of the data types (see [Extensibility](http://hl7.org/fhir/R4/extensibility.html) for a list).","","","","","","","","","",,"required","","https://aeromedical-fhir.org/ig/easa/ValueSet/aeromedical-class-vs","",,,,"Extension.value[x]",0,1,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}","N/A"
+"Extension.extension:expiryDate","Extension.extension","expiryDate","","",1,1,"","","","Extension","Expiry date — ARA.MED.130(a)(9), ATCO.AR.F.005(a)(9)","An Extension","","","","","","","","","",,,,,"",,,,"Element.extension",0,*,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
+ext-1:Must have either extensions or value[x], not both {extension.exists() != value.exists()}"
+"Extension.extension:expiryDate.id","Extension.extension.id","","","",0,1,"","","","string","Unique id for inter-element referencing","Unique id for the element within a resource (for internal references). This may be any string value that does not contain spaces.","","","","","","","","","",,,,,"",,,,"Element.id",0,1,"","","n/a"
+"Extension.extension:expiryDate.extension","Extension.extension.extension","","","",0,0,"","","","Extension","Extension","An Extension","","","","","","","","","",,,,,"","value:url}","Extensions are always sliced by (at least) url",,"open","Element.extension",0,*,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
+ext-1:Must have either extensions or value[x], not both {extension.exists() != value.exists()}"
+"Extension.extension:expiryDate.url","Extension.extension.url","","","",1,1,"","","","uri","identifies the meaning of the extension","Source of the definition for the extension code - a logical name or a URL.","The definition may point directly to a computable or human-readable definition of the extensibility codes, or it may be a logical URI as declared in some other specification. The definition SHALL be a URI for the Structure Definition defining the extension.","","","","<valueUri xmlns=""http://hl7.org/fhir"" value=""expiryDate""/>","","","","",,,,,"",,,,"Extension.url",1,1,"","","N/A"
+"Extension.extension:expiryDate.value[x]","Extension.extension.value[x]","","","",0,1,"","","","date","Value of extension","Value of extension - must be one of a constrained set of the data types (see [Extensibility](http://hl7.org/fhir/R4/extensibility.html) for a list).","","","","","","","","","",,,,,"",,,,"Extension.value[x]",0,1,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}","N/A"
+"Extension.extension:singlePilotCommercial","Extension.extension","singlePilotCommercial","","",0,1,"","","","Extension","True for the line ""Class 1 single-pilot commercial operations carrying passengers"" of ARA.MED.130(a)(9)(ii)","An Extension","","","","","","","","","",,,,,"",,,,"Element.extension",0,*,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
+ext-1:Must have either extensions or value[x], not both {extension.exists() != value.exists()}"
+"Extension.extension:singlePilotCommercial.id","Extension.extension.id","","","",0,1,"","","","string","Unique id for inter-element referencing","Unique id for the element within a resource (for internal references). This may be any string value that does not contain spaces.","","","","","","","","","",,,,,"",,,,"Element.id",0,1,"","","n/a"
+"Extension.extension:singlePilotCommercial.extension","Extension.extension.extension","","","",0,0,"","","","Extension","Extension","An Extension","","","","","","","","","",,,,,"","value:url}","Extensions are always sliced by (at least) url",,"open","Element.extension",0,*,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
+ext-1:Must have either extensions or value[x], not both {extension.exists() != value.exists()}"
+"Extension.extension:singlePilotCommercial.url","Extension.extension.url","","","",1,1,"","","","uri","identifies the meaning of the extension","Source of the definition for the extension code - a logical name or a URL.","The definition may point directly to a computable or human-readable definition of the extensibility codes, or it may be a logical URI as declared in some other specification. The definition SHALL be a URI for the Structure Definition defining the extension.","","","","<valueUri xmlns=""http://hl7.org/fhir"" value=""singlePilotCommercial""/>","","","","",,,,,"",,,,"Extension.url",1,1,"","","N/A"
+"Extension.extension:singlePilotCommercial.value[x]","Extension.extension.value[x]","","","",0,1,"","","","boolean","Value of extension","Value of extension - must be one of a constrained set of the data types (see [Extensibility](http://hl7.org/fhir/R4/extensibility.html) for a list).","","","","","","","","","",,,,,"",,,,"Extension.value[x]",0,1,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}","N/A"
+"Extension.url","Extension.url","","","",1,1,"","","","uri","identifies the meaning of the extension","Source of the definition for the extension code - a logical name or a URL.","The definition may point directly to a computable or human-readable definition of the extensibility codes, or it may be a logical URI as declared in some other specification. The definition SHALL be a URI for the Structure Definition defining the extension.","","","","<valueUri xmlns=""http://hl7.org/fhir"" value=""https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-validity""/>","","","","",,,,,"",,,,"Extension.url",1,1,"","","N/A"
+"Extension.value[x]","Extension.value[x]","","","",0,0,"","","","base64Binary
+boolean
+canonical
+code
+date
+dateTime
+decimal
+id
+instant
+integer
+markdown
+oid
+positiveInt
+string
+time
+unsignedInt
+uri
+url
+uuid
+Address
+Age
+Annotation
+Attachment
+CodeableConcept
+Coding
+ContactPoint
+Count
+Distance
+Duration
+HumanName
+Identifier
+Money
+Period
+Quantity
+Range
+Ratio
+Reference
+SampledData
+Signature
+Timing
+ContactDetail
+Contributor
+DataRequirement
+Expression
+ParameterDefinition
+RelatedArtifact
+TriggerDefinition
+UsageContext
+Dosage
+Meta","Value of extension","Value of extension - must be one of a constrained set of the data types (see [Extensibility](http://hl7.org/fhir/R4/extensibility.html) for a list).","","","","","","","","","",,,,,"",,,,"Extension.value[x]",0,1,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}","N/A"

@@ -1,0 +1,35 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "aeromedical-document-type",
+  "language" : "en",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem aeromedical-document-type</b></p><a name=\"aeromedical-document-type\"> </a><a name=\"hcaeromedical-document-type\"> </a><p>This case-sensitive code system <code>https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-type</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">medical-certificate<a name=\"aeromedical-document-type-medical-certificate\"> </a></td><td>Medical certificate</td><td>Medical certificate. Classes 1, 2 and LAPL — format ARA.MED.130; class 3 — format ATCO.AR.F.005.</td></tr><tr><td style=\"white-space:nowrap\">cabin-crew-medical-report<a name=\"aeromedical-document-type-cabin-crew-medical-report\"> </a></td><td>Cabin crew medical report</td><td>Cabin crew medical report — MED.C.030, format GM1 MED.C.030(b). Not a certificate.</td></tr></table></div>"
+  },
+  "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-type",
+  "identifier" : [{
+    "system" : "urn:ietf:rfc:3986",
+    "value" : "urn:oid:2.25.337946871179614059502958299119580988825.16.4"
+  }],
+  "version" : "0.2.0",
+  "name" : "AeromedicalDocumentTypeCS",
+  "title" : "Aeromedical Document Type (code system)",
+  "status" : "draft",
+  "experimental" : false,
+  "date" : "2026-12-01T22:03:34+00:00",
+  "publisher" : "Medcore SAS",
+  "description" : "Nature of the fitness document issued. Determined by the class, not chosen.",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 2,
+  "concept" : [{
+    "code" : "medical-certificate",
+    "display" : "Medical certificate",
+    "definition" : "Medical certificate. Classes 1, 2 and LAPL — format ARA.MED.130; class 3 — format ATCO.AR.F.005."
+  },
+  {
+    "code" : "cabin-crew-medical-report",
+    "display" : "Cabin crew medical report",
+    "definition" : "Cabin crew medical report — MED.C.030, format GM1 MED.C.030(b). Not a certificate."
+  }]
+}

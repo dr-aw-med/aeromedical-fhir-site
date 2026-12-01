@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+
+
+
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>Examination form items - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.2.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
+    <link href="assets/css/project.css" rel="stylesheet"/>
+  	<!-- Placeholder for child template CSS declarations -->
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="assets/js/direction-management.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="fhir-logo" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="fhir-logo" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="fhir-logo" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body onload="document.body.style.opacity='1'">
+<div id="draft-banner" role="note" style="position:sticky;top:0;z-index:2147483647;background:#8a1c1c;color:#fff;text-align:center;padding:6px 12px;font:600 14px/1.4 system-ui,sans-serif">Draft — not official, not endorsed by any authority</div>
+
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"6"}
+    h3,h4,h5,h6{--heading-prefix:"6"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <!-- Placeholder for child template header declarations -->
+
+
+        <div id="ig-status" data-fhir="generated">
+          <p><span style="font-size:12pt;font-weight:bold">Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED)</span>
+            <br/>
+            <span style="display:inline-block;">0.2.0 - ci-build
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml  -->
+
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">Home</a>
+  </li>
+  <li>
+    <a href="scope.html">Scope</a>
+  </li>
+  <li>
+    <a href="levels.html">Levels</a>
+  </li>
+  <li>
+    <a href="profiles.html">Profiles</a>
+  </li>
+  <li>
+    <a href="terminology.html">Terminology</a>
+  </li>
+  <li>
+    <a href="mapping.html">Mapping</a>
+  </li>
+  <li>
+    <a href="epl.html">EPL</a>
+  </li>
+  <li>
+    <a href="related-work.html">Related work</a>
+  </li>
+  <li>
+    <a href="sources.html">Sources</a>
+  </li>
+  <li>
+    <a href="version-history.html">Version history</a>
+  </li>
+  <li>
+    <a href="artifacts.html">Artifacts</a>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+
+              
+
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Examination form items</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<style type="text/css">
+h2:before{color:silver;counter-increment:section;content:var(--heading-prefix) " ";}
+h3:before{color:silver;counter-increment:sub-section;content:var(--heading-prefix) "." counter(sub-section) " ";}
+h4:before{color:silver;counter-increment:composite;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) " ";}
+h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) " ";}
+h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
+</style>
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) - Local Development build (v0.2.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://aeromedical-fhir.org/ig/easa/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <h2>Examination form items</h2>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <p><!-- white space is critical inside of capture --></p>
+<div>
+<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
+</div>
+<h3 id="items-of-the-aero-medical-examination-form">Items of the aero-medical examination form</h3>
+
+<blockquote>
+  <p>⚠️ <strong>Page rebuilt at lot 2</strong>, from the form itself. The previous version, entitled "Part-MED to LOINC Mapping", was wrong from the first line: it gave item 201 as height (it is the <strong>examination category</strong>; height is 202), shifted the numbers by one, and cited some thirty LOINC codes <strong>none of which had been verified</strong>. It was not corrected line by line: it was replaced.</p>
+</blockquote>
+
+<h4 id="where-the-numbering-comes-from">Where the numbering comes from</h4>
+
+<p>The numbers 201 to 250 are those of the EASA <strong>examination form</strong>, <strong>not</strong> of the Part-MED text. The form is an acceptable means of compliance of <strong>Annex VI (Part-ARA)</strong>:</p>
+
+<ul>
+  <li><strong><code class="language-plaintext highlighter-rouge">AMC1 ARA.MED.135(b);(c)</code> Aero-medical forms</strong>, ED Decision 2025/002/R — <em>Easy Access Rules for Aircrew</em>, Regulation (EU) No 1178/2011, Nov 2025, Annex VI (Part-ARA), <a href="https://www.easa.europa.eu/en/downloads/115485/en">https://www.easa.europa.eu/en/downloads/115485/en</a>. Two forms: "MEDICAL EXAMINATION REPORT FORM FOR CLASS 1,2 &amp; 3 APPLICANTS" and "MEDICAL EXAMINATION REPORT FORM FOR LAPL APPLICANTS", followed by <strong>a single</strong> set of completion instructions;</li>
+  <li>on the controller side, <strong><code class="language-plaintext highlighter-rouge">AMC1 ATCO.AR.F.020</code> Aero-medical forms</strong> — <em>Easy Access Rules for ATCO Licensing</em>, Regulation (EU) 2015/340, Revision from March 2024, Annex II (Part-ATCO.AR), <a href="https://www.easa.europa.eu/en/downloads/19632/en">https://www.easa.europa.eu/en/downloads/19632/en</a>; form "AERO-MEDICAL EXAMINATION REPORT FORM FOR CLASS 1, CLASS 2 &amp; CLASS 3 APPLICANTS".</li>
+</ul>
+
+<h4 id="is-the-form-common-verified-on-part-ara-the-numbering-yes-the-content-almost">Is the form common? Verified on Part-ARA: the numbering yes, the content almost</h4>
+
+<p>Item-by-item comparison of the two "classes 1, 2 and 3" forms (Part-ARA; Part-ATCO.AR), then of the LAPL form (Part-ARA):</p>
+
+<table>
+  <thead>
+    <tr>
+      <th> </th>
+      <th>Part-ARA, classes 1, 2, 3</th>
+      <th>Part-ATCO.AR, classes 1, 2, 3</th>
+      <th>Part-ARA, LAPL</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>numbered items</td>
+      <td>201-244, 247-250, 313, <strong>236a</strong></td>
+      <td>201-244, 247-250, 313</td>
+      <td>201-244, 247-250, 313</td>
+    </tr>
+    <tr>
+      <td>225</td>
+      <td>"Mental health"</td>
+      <td>"Psychiatric"</td>
+      <td>"Psychiatric"</td>
+    </tr>
+    <tr>
+      <td>313</td>
+      <td>"Colour perception"</td>
+      <td>"Colour vision"</td>
+      <td>"Colour perception"</td>
+    </tr>
+    <tr>
+      <td>236a, OSA screening</td>
+      <td><strong>present</strong></td>
+      <td>absent</td>
+      <td>absent</td>
+    </tr>
+    <tr>
+      <td>247 and 249, who signs</td>
+      <td>AME</td>
+      <td>AME</td>
+      <td><strong>AME or GMP</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+<p>🔑 <strong>What to retain for the model</strong>: an item number designates the same item in the three forms, which justifies the single <code class="language-plaintext highlighter-rouge">FormItem</code> extension. But <strong>236a exists on the pilot side only</strong>, and the label of 225 depends on the form. <strong>245 and 246 exist in none of the three.</strong> And 313 is outside the 2xx sequence because it is <strong>borrowed from the ophthalmology form</strong> (series 301-323 of <code class="language-plaintext highlighter-rouge">GM1 ARA.MED.135(b);(c)</code>, where "(313) Colour perception" also appears): it is the official numbering, not a typo. The 4xx series is that of the otorhinolaryngology form.</p>
+
+<h4 id="no-loinc-code-on-this-page">No LOINC code on this page</h4>
+
+<p>This is a choice, not an oversight. A LOINC code is cited as <strong>read</strong> in LOINC, with its version, never from memory. Until that is done, <code class="language-plaintext highlighter-rouge">AeromedicalObservation.code</code> carries the <strong>item number</strong> and <code class="language-plaintext highlighter-rouge">FormItem</code> links it to the form. The item → LOINC association is an open question.</p>
+
+<h4 id="the-items-one-per-line">The items, one per line</h4>
+
+<p>The second column is the <strong>official completion instruction</strong>, quoted (truncated with "…" beyond two lines) from the instructions for completion of <code class="language-plaintext highlighter-rouge">AMC1 ARA.MED.135(b);(c)</code> (<em>Easy Access Rules for Aircrew</em>, Regulation (EU) No 1178/2011, Nov 2025, Annex VI (Part-ARA), <a href="https://www.easa.europa.eu/en/downloads/115485/en">https://www.easa.europa.eu/en/downloads/115485/en</a>). The last column is the target in this guide.</p>
+
+<!-- GÉNÉRÉ:items — ne pas éditer à la main : python3 scripts/generer_pages.py --ecrire -->
+<p>| item | official instruction | target in this guide |
+|—|—|—|
+| <strong>201</strong> | "EXAMINATION CATEGORY – Tick appropriate box. Initial – Initial examination for either LAPL, class 1, 2 or 3; also initial examination for upgrading from LAPL to class 2, or from class 2 to 1 (insert ‘upgrading’ in box 248). …" | <code class="language-plaintext highlighter-rouge">ExaminationType</code> (extension of <code class="language-plaintext highlighter-rouge">FitnessAssessment</code> and <code class="language-plaintext highlighter-rouge">AeromedicalExamReport</code>): <code class="language-plaintext highlighter-rouge">initial</code>, <code class="language-plaintext highlighter-rouge">revalidation</code>, <code class="language-plaintext highlighter-rouge">renewal</code>, <code class="language-plaintext highlighter-rouge">special-referral</code>: the four boxes of the form, and "Extended Renewal/Revalidation" is not one of them — see gap no. 2 |
+| <strong>202</strong> | "HEIGHT – Measure height, without shoes, in centimetres to nearest cm." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code>, <code class="language-plaintext highlighter-rouge">valueQuantity</code> in cm |
+| <strong>203</strong> | "WEIGHT – Measure weight, in indoor clothes, in kilograms to nearest kg." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code>, <code class="language-plaintext highlighter-rouge">valueQuantity</code> in kg |
+| <strong>204</strong> | "COLOUR EYE – State colour of applicant’s eyes from the following list: brown, blue, green, hazel, grey, multi." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code>, value taken from the closed list of the instruction — 🔑 identification data, not fitness data |
+| <strong>205</strong> | "COLOUR HAIR – State colour of applicant’s hair from the following list: brown, black, red, fair, bald." | idem 204 |
+| <strong>206</strong> | "BLOOD PRESSURE – Blood pressure readings should be recorded as Phase 1 for Systolic pressure and Phase 5 for Diastolic pressure. The applicant should be seated and rested. Recordings in mm Hg." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code> with two <code class="language-plaintext highlighter-rouge">component</code> (systolic, diastolic), mm Hg |
+| <strong>207</strong> | "PULSE (RESTING) – The pulse rate should be recorded in beats per minute and the rhythm should be recorded as regular or irregular. Further comments if necessary may be written in section 228, 248 or separately." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code>: rate (<code class="language-plaintext highlighter-rouge">component</code>, /min) and rhythm (<code class="language-plaintext highlighter-rouge">component</code>, regular / irregular) |
+| <strong>208–227</strong> | "constitute the general clinical examination, and each of the boxes should be marked (with a tick) as normal or abnormal." | one <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code> per item, <code class="language-plaintext highlighter-rouge">interpretation</code> normal / abnormal |
+| <strong>208</strong> | "HEAD, FACE, NECK, SCALP – To include appearance, range of neck and facial movements, symmetry, etc." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code>, <code class="language-plaintext highlighter-rouge">interpretation</code> normal / abnormal |
+| <strong>209</strong> | "MOUTH, THROAT, TEETH – To include appearance of buccal cavity, palate motility, tonsillar area, pharynx and also gums, teeth and tongue." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code>, <code class="language-plaintext highlighter-rouge">interpretation</code> normal / abnormal |
+| <strong>210</strong> | "NOSE, SINUSES – To include appearance and any evidence of nasal obstruction or sinus tenderness on palpation." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code>, <code class="language-plaintext highlighter-rouge">interpretation</code> normal / abnormal |
+| <strong>211</strong> | "EARS, DRUMS, EARDRUM MOTILITY – To include otoscopy of external ear, canal, tympanic membrane. Eardrum motility by Valsalva manoeuvre or by pneumatic otoscopy." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code>, <code class="language-plaintext highlighter-rouge">interpretation</code> normal / abnormal |
+| <strong>212</strong> | "EYES – ORBIT AND ADNEXA; VISUAL FIELDS – To include appearance, position and movement of eyes and their surrounding structures in general, including eyelids and conjunctiva. Visual fields check by campimetry, perimetry or …" | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code>, <code class="language-plaintext highlighter-rouge">interpretation</code> normal / abnormal |
+| <strong>213</strong> | "EYES – PUPILS AND OPTIC FUNDI – To include appearance, size, reflexes, red reflex and fundoscopy. Special note of corneal scars." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code>, <code class="language-plaintext highlighter-rouge">interpretation</code> normal / abnormal |
+| <strong>214</strong> | "EYES – OCULAR MOTILITY, NYSTAGMUS – To include range of movement of eyes in all directions; symmetry of movement of both eyes; ocular muscle balance; convergence; accommodation; signs of nystagmus." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code>, <code class="language-plaintext highlighter-rouge">interpretation</code> normal / abnormal |
+| <strong>215</strong> | "LUNGS, CHEST, BREASTS – To include inspection of chest for deformities, operation scars, abnormality of respiratory movement, auscultation of breath sounds. Physical examination of female applicant’s breasts should only be …" | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code>, <code class="language-plaintext highlighter-rouge">interpretation</code> normal / abnormal |
+| <strong>216</strong> | "HEART – To include apical heartbeat, position, auscultation for murmurs, carotid bruits, palpation for trills." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code>, <code class="language-plaintext highlighter-rouge">interpretation</code> normal / abnormal |
+| <strong>217</strong> | "VASCULAR SYSTEM – To include examination for varicose veins, character and feel of pulse, peripheral pulses, evidence of peripheral circulatory disease." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code>, <code class="language-plaintext highlighter-rouge">interpretation</code> normal / abnormal |
+| <strong>218</strong> | "ABDOMEN, HERNIA, LIVER, SPLEEN – To include inspection of abdomen; palpation of internal organs; check for inguinal hernias in particular." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code>, <code class="language-plaintext highlighter-rouge">interpretation</code> normal / abnormal |
+| <strong>219</strong> | "ANUS, RECTUM – Examination only or clinical indication following an informed consent." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code>, <code class="language-plaintext highlighter-rouge">interpretation</code> normal / abnormal |
+| <strong>220</strong> | "GENITO-URINARY SYSTEM – To include renal palpation; inspection palpation male/female reproductive organs only on clinical indication following an informed consent." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code>, <code class="language-plaintext highlighter-rouge">interpretation</code> normal / abnormal |
+| <strong>221</strong> | "ENDOCRINE SYSTEM – To include inspection, palpation for evidence of hormonal abnormalities/imbalance; thyroid gland." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code>, <code class="language-plaintext highlighter-rouge">interpretation</code> normal / abnormal |
+| <strong>222</strong> | "UPPER AND LOWER LIMBS, JOINTS – To include full range of movements of joints and limbs, any deformities, weakness or loss. Evidence of arthritis." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code>, <code class="language-plaintext highlighter-rouge">interpretation</code> normal / abnormal |
+| <strong>223</strong> | "SPINE, OTHER MUSCULOSKELETAL – To include range of movements, abnormalities of joints." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code>, <code class="language-plaintext highlighter-rouge">interpretation</code> normal / abnormal |
+| <strong>224</strong> | "NEUROLOGIC – REFLEXES ETC. To include reflexes, sensation, power, vestibular system – balance, romberg test, etc." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code>, <code class="language-plaintext highlighter-rouge">interpretation</code> normal / abnormal |
+| <strong>225</strong> | "MENTAL HEALTH – To include appearance, appropriate mood/thought, unusual behaviour." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code>, <code class="language-plaintext highlighter-rouge">interpretation</code> normal / abnormal — ⚠️ label "Psychiatric" on the ATCO and LAPL forms |
+| <strong>226</strong> | "SKIN, IDENTIFYING MARKS AND LYMPHATICS – To include inspection of skin; inspection, palpation for lymphadenopathy, etc. Briefly describe scars, tattoos, birthmarks, etc. which could be used for identification purposes." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code>, <code class="language-plaintext highlighter-rouge">interpretation</code> normal / abnormal |
+| <strong>227</strong> | "GENERAL SYSTEMIC – All other areas, systems and nutritional status." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code>, <code class="language-plaintext highlighter-rouge">interpretation</code> normal / abnormal |
+| <strong>228</strong> | "NOTES – Any notes, comments or abnormalities to be described – extra notes if required on separate sheet of paper, signed and dated." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation.note</code> of the abnormal items — ⚠️ free text, see gap no. 3 |
+| <strong>229</strong> | "DISTANT VISION AT 5/6 METRES – Each eye to be examined separately and then both together. First without correction, then with spectacles (if used) and lastly with contact lenses, if used. Record visual acuity in appropriate …" | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code> per eye and binocular, <code class="language-plaintext highlighter-rouge">component</code> uncorrected / spectacles / contact lenses |
+| <strong>230</strong> | "INTERMEDIATE VISION AT 100 CM – Each eye to be examined separately and then both together. First without correction, then with spectacles if used and lastly with contact lenses if used. Record visual acuity in appropriate boxes …" | idem 229, boolean value "reads N14 at 100 cm" |
+| <strong>231</strong> | "NEAR VISION AT 30-50 CM. – Each eye to be examined separately and then both together. First without correction, then with spectacles if used and lastly with contact lenses, if used. Record visual acuity in appropriate boxes as …" | idem 229, boolean value "reads N5 at 30-50 cm" |
+| <strong>232</strong> | "SPECTACLES – Tick appropriate box signifying whether spectacles are or are not worn by applicant. If used, state whether unifocal, bifocal, varifocal or look-over." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code>, boolean + type (unifocal, bifocal, varifocal, look-over) |
+| <strong>233</strong> | "CONTACT LENSES – Tick appropriate box signifying if contact lenses are or are not worn. If worn, state type from the following list; hard, soft, gas-permeable or disposable." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code>, boolean + type (hard, soft, gas-permeable, disposable) |
+| <strong>313</strong> | "COLOUR PERCEPTION – Tick appropriate box signifying if colour perception is normal or not. If abnormal; state number of plates of the first 15 of the pseudo-isochromatic plates (Ishihara 24 plates) have not been read correctly." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code>: normal / abnormal, and number of plates misread among the first 15 |
+| <strong>234</strong> | "HEARING – Tick appropriate box to indicate hearing level ability as tested separately in each ear at 2 m." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code> per ear, conversational voice at 2 m |
+| <strong>235</strong> | "URINALYSIS – State whether result of urinalysis is normal or not by ticking appropriate box. If no abnormal constituents, state NIL in each appropriate box." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code>, normal / abnormal, <code class="language-plaintext highlighter-rouge">component</code> glucose, protein, blood, other |
+| <strong>236</strong> | "PULMONARY FUNCTION – When required or on indication, state actual FEV1/FVC value obtained in % and state whether normal or not with reference to height, age, sex and race." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code>, FEV1/FVC in %, <code class="language-plaintext highlighter-rouge">interpretation</code> |
+| <strong>236(a)</strong> | "OSA screening: Determine the risk of OSA using appropriate diagnostic tool." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code>: at risk yes / no, treatment in progress — <strong>pilot only</strong> |
+| <strong>237</strong> | "HAEMOGLOBIN – Enter actual haemoglobin test result and state units used. Then state whether normal value or not, by ticking appropriate box." | <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code>, <code class="language-plaintext highlighter-rouge">valueQuantity</code> with the declared unit |
+| <strong>238–244</strong> | "ACCOMPANYING REPORTS – One box opposite each of these sections must be ticked. If the test is not required and has not been performed, then tick the NOT PERFORMED box. If the test has been performed (whether required or on …" | one <code class="language-plaintext highlighter-rouge">AeromedicalObservation</code> per attached report: not performed / normal / abnormal |
+| <strong>247</strong> | "AME RECOMMENDATION – The applicant’s name, date of birth and reference number, should be entered here in block capitals. The applicable class of medical certificate should be indicated by a tick in the appropriate box. If a fit …" | <code class="language-plaintext highlighter-rouge">FitnessAssessment.valueCodeableConcept</code> (outcome) + <code class="language-plaintext highlighter-rouge">AeromedicalValidity</code> per class — ⚠️ see gap no. 4 |
+| <strong>248</strong> | "COMMENTS, LIMITATIONS, ETC. – The AME’s findings and assessment of any abnormality in the history or examination, should be entered here. The AME should also state any limitation required." | <code class="language-plaintext highlighter-rouge">limitations</code> section of the document — 🔑 <strong>the only place</strong> where the limitation codes live |
+| <strong>249</strong> | "AME DETAILS – The AME should sign the declaration, complete his or her name and address in block capitals, contact details and lastly stamp the relevant section with his or her designated AME stamp incorporating his or her AME …" | <code class="language-plaintext highlighter-rouge">AeromedicalExaminer</code> (qualification <code class="language-plaintext highlighter-rouge">ameCertificate</code>) and <code class="language-plaintext highlighter-rouge">Composition.attester</code> |
+| <strong>250</strong> | "PLACE AND DATE – The place (town or city) and the date of examination should be entered here. The date of examination is the date of the general examination and not the date of finalisation of the form. If the medical examination …" | <code class="language-plaintext highlighter-rouge">FitnessAssessment.effectiveDateTime</code> (date of the general examination, not of the finalisation); place: <code class="language-plaintext highlighter-rouge">ExaminationEvent.place</code> |
+<!-- /GÉNÉRÉ:items --></p>
+
+<h4 id="gaps-noted-while-rebuilding">Gaps noted while rebuilding</h4>
+
+<ol>
+  <li><strong>Ophthalmology and otorhinolaryngology reports.</strong> The instructions say that, if an otorhinolaryngology report is attached, 209, 210, 211 and 234 may be omitted; if an ophthalmology report is attached, 212, 213, 214 and 229 to 233. These reports have their own forms (<code class="language-plaintext highlighter-rouge">GM1 ARA.MED.135(b);(c)</code>), <strong>not modelled at this lot</strong>.</li>
+  <li><strong>201: four boxes on the form, three categories in the instructions. Settled on 25 November 2026.</strong> The laid-out form (AMC1 ARA.MED.135(b);(c), <em>Easy Access Rules for Aircrew</em>, Nov 2025, page 1686 of 1870; the LAPL form, page 1687) bears four boxes: "Initial", "Revalidation", "Renewal", "Special referral" (the ATCO form: "Referral", <code class="language-plaintext highlighter-rouge">AMC1 ATCO.AR.F.020</code>). "Extended Renewal/Revalidation" does <strong>not</strong> appear in the form: it is only in the completion instructions (page 1689 of 1870), which describe "Initial", "Renewal/Revalidation" and "Extended Renewal/Revalidation". The Questionnaires reproduce exactly the four boxes; <code class="language-plaintext highlighter-rouge">ExaminationTypeCS</code> carries <code class="language-plaintext highlighter-rouge">initial</code>, <code class="language-plaintext highlighter-rouge">revalidation</code>, <code class="language-plaintext highlighter-rouge">renewal</code>, <code class="language-plaintext highlighter-rouge">special-referral</code>. The text does not define "Special referral" for the general examination; the only definition found is that of the ophthalmology instructions ("NON-ROUTINE examination for assessment of an ophthalmological symptom or finding"). The evidence is kept in the source repository and is not published.</li>
+  <li><strong>228 and 248 are free text</strong> by construction of the form. The model keeps 248 as the single place for the limitation <strong>codes</strong> (<code class="language-plaintext highlighter-rouge">limitations</code> section); the comment remains text, flagged as such.</li>
+  <li><strong>247 carries more than an outcome</strong>: a recommendation <strong>per class</strong> ("fit for a lower class of medical certificate (e.g. class 2), but also be deferred or recommended as unfit for a higher class", say the instructions), the Part-MED references in case of unfitness, the reason for and the recipient of a referral. The model carries the outcome and the validity per class; <strong>the reason for and the recipient of a referral are not yet modelled</strong>.</li>
+</ol>
+
+
+
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+  <script type="text/javascript" src="assets/js/flags.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container" data-fhir="generated">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+
+
+
+          IG © 2026+ Medcore SAS.  
+          Package org.aeromedical-fhir.easa#0.2.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Generated 
+  <span title="2026-12-01 22:03:00 +0000">
+    2026-12-01
+  </span>
+
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

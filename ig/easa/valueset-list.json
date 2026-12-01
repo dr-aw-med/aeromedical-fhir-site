@@ -1,0 +1,180 @@
+{
+  "codeSystems" : [{
+    "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/aeromedical-class-vs",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "AeromedicalClassVS",
+    "title" : "Aeromedical Class (value set)",
+    "description" : "Classes 1, 2, 3 (ICAO), LAPL (specific to the EU) and cabin crew (which is not a class of certificate).",
+    "systems" : ["https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-class"],
+    "oids" : ["2.25.337946871179614059502958299119580988825.48.1"],
+    "sources" : ["2.25.337946871179614059502958299119580988825.48.1"]
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/aeromedical-document-status-vs",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "DocumentStatusVS",
+    "title" : "Aeromedical Document Status (value set)",
+    "description" : "new, released, suspended, revoked — ARA.MED.160(b)(2).",
+    "systems" : ["https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-status"],
+    "oids" : ["2.25.337946871179614059502958299119580988825.48.2"],
+    "sources" : ["2.25.337946871179614059502958299119580988825.48.2"]
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/aeromedical-document-type-vs",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "AeromedicalDocumentTypeVS",
+    "title" : "Aeromedical Document Type (value set)",
+    "description" : "Medical certificate, or cabin crew medical report.",
+    "systems" : ["https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-type"],
+    "oids" : ["2.25.337946871179614059502958299119580988825.48.3"],
+    "sources" : ["2.25.337946871179614059502958299119580988825.48.3"]
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/aeromedical-examination-type-vs",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "ExaminationTypeVS",
+    "title" : "Aeromedical Examination Type (value set)",
+    "description" : "Initial, revalidation, renewal.",
+    "systems" : ["https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-examination-type"],
+    "oids" : ["2.25.337946871179614059502958299119580988825.48.4"],
+    "sources" : ["2.25.337946871179614059502958299119580988825.48.4"]
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/disclosure-level-vs",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "DisclosureLevelVS",
+    "title" : "Disclosure Level (value set)",
+    "description" : "EAMR notification, certificate or report, referral file.",
+    "systems" : ["https://aeromedical-fhir.org/ig/easa/CodeSystem/disclosure-level"],
+    "oids" : ["2.25.337946871179614059502958299119580988825.48.5"],
+    "sources" : ["2.25.337946871179614059502958299119580988825.48.5"]
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/fitness-outcome-vs",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "FitnessOutcomeVS",
+    "title" : "Fitness Outcome (value set)",
+    "description" : "Fit, fit with limitations, unfit, referred.",
+    "systems" : ["https://aeromedical-fhir.org/ig/easa/CodeSystem/fitness-outcome"],
+    "oids" : ["2.25.337946871179614059502958299119580988825.48.6"],
+    "sources" : ["2.25.337946871179614059502958299119580988825.48.6"]
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/item-coding-status-vs",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "ItemCodingStatusVS",
+    "title" : "Questionnaire Item Coding Status (value set)",
+    "description" : "A single status: the question has no verified official code.",
+    "systems" : ["https://aeromedical-fhir.org/ig/easa/CodeSystem/item-coding-status-cs"],
+    "oids" : ["2.25.337946871179614059502958299119580988825.48.7"],
+    "sources" : ["2.25.337946871179614059502958299119580988825.48.7"]
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/licence-type-vs",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "LicenceTypeVS",
+    "title" : "Licence or Attestation Type (value set)",
+    "description" : "Licence or attestation held by the applicant or certificate holder.",
+    "systems" : ["https://aeromedical-fhir.org/ig/easa/CodeSystem/licence-type"],
+    "oids" : ["2.25.337946871179614059502958299119580988825.48.8"],
+    "sources" : ["2.25.337946871179614059502958299119580988825.48.8"]
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/limitation-any-vs",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "LimitationAnyVS",
+    "title" : "Limitation Codes — any regulation",
+    "description" : "Union of the three official lists, for a consumer that accepts all classes.\n\n⚠️ **This set does not say which code goes with which class.** A shared code — `TML`, `VDL`,\n`CCL`, `HAL`, `SIC`, `SSL` — appears in it several times, once per regulation, and with\nDIFFERENT official labels. The set specific to the regulation is to be preferred as soon as the class\nis known, that is, almost always: the class is mandatory on the document.",
+    "systems" : ["https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med",
+    "https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-cabin-crew",
+    "https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-atco-med"],
+    "oids" : ["2.25.337946871179614059502958299119580988825.48.9"],
+    "sources" : ["2.25.337946871179614059502958299119580988825.48.9"]
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/limitation-cabin-crew-vs",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "LimitationCabinCrewVS",
+    "title" : "Limitation Codes — cabin crew medical report",
+    "description" : "The limitations of AMC1 MED.C.035. Cabin crew. Contains MCL, OOL and CVL, specific to cabin crew.",
+    "systems" : ["https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-cabin-crew"],
+    "oids" : ["2.25.337946871179614059502958299119580988825.48.10"],
+    "sources" : ["2.25.337946871179614059502958299119580988825.48.10"]
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/limitation-part-atco-med-vs",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "LimitationPartAtcoMedVS",
+    "title" : "Limitation Codes — Part-ATCO.MED (class 3)",
+    "description" : "The 11 codes of AMC2 ATCO.MED.B.001(a). Class 3. Contains VXL and VXN, specific to this class.",
+    "systems" : ["https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-atco-med"],
+    "oids" : ["2.25.337946871179614059502958299119580988825.48.11"],
+    "sources" : ["2.25.337946871179614059502958299119580988825.48.11"]
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/limitation-part-med-vs",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "LimitationPartMedVS",
+    "title" : "Limitation Codes — Part-MED (pilots)",
+    "description" : "The 18 codes of AMC2 MED.B.001(a). Classes 1, 2 and LAPL.",
+    "systems" : ["https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med"],
+    "oids" : ["2.25.337946871179614059502958299119580988825.48.12"],
+    "sources" : ["2.25.337946871179614059502958299119580988825.48.12"]
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/limitation-regulation-vs",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "LimitationRegulationVS",
+    "title" : "Limitation Source Regulation (value set)",
+    "description" : "From which official list a limitation code is taken.",
+    "systems" : ["https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-regulation"],
+    "oids" : ["2.25.337946871179614059502958299119580988825.48.13"],
+    "sources" : ["2.25.337946871179614059502958299119580988825.48.13"]
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/sic-due-event-vs",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "SicDueEventVS",
+    "title" : "SIC Due Event (value set)",
+    "description" : "Event-based timing of a SIC instruction. A single code.",
+    "systems" : ["https://aeromedical-fhir.org/ig/easa/CodeSystem/sic-due-event"],
+    "oids" : ["2.25.337946871179614059502958299119580988825.48.14"],
+    "sources" : ["2.25.337946871179614059502958299119580988825.48.14"]
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/sic-examination-vs",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "SicExaminationVS",
+    "title" : "SIC Examination (closed list)",
+    "description" : "Examinations or tests requested by a SIC instruction and **absent from the examination form**.\n\n🔴 **LIST EMPTY ON PURPOSE.** Editor's decision (Medcore SAS), 13 November 2026: the item of the form (201 to\n250) first; otherwise a closed list **that the editor completes**. No code is invented\nhere — neither SNOMED CT nor LOINC cited from memory. As long as it is empty, only an item of the\nform is valid.",
+    "systems" : ["https://aeromedical-fhir.org/ig/easa/CodeSystem/sic-examination"],
+    "oids" : ["2.25.337946871179614059502958299119580988825.48.15"],
+    "sources" : ["2.25.337946871179614059502958299119580988825.48.15"]
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/sic-interval-unit-vs",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "SicIntervalUnitVS",
+    "title" : "SIC Interval Unit (UCUM)",
+    "description" : "Units of a timing interval: day, week, month, year — in UCUM.",
+    "systems" : ["http://unitsofmeasure.org"],
+    "oids" : ["2.25.337946871179614059502958299119580988825.48.16"],
+    "sources" : ["2.25.337946871179614059502958299119580988825.48.16"]
+  }]
+}

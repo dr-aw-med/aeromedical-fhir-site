@@ -1,0 +1,1684 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ImplementationGuide xmlns="http://hl7.org/fhir">
+  <id value="org.aeromedical-fhir.easa"/>
+  <language value="en"/>
+  <text>
+    <status value="generated"/><div xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en"><p class="res-header-id"><b>Generated Narrative: ImplementationGuide org.aeromedical-fhir.easa</b></p><a name="org.aeromedical-fhir.easa"> </a><a name="hcorg.aeromedical-fhir.easa"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: en</p></div><h2>AeromedicalEU</h2><p>The official URL for this implementation guide is: </p><pre>https://aeromedical-fhir.org/ig/easa/ImplementationGuide/org.aeromedical-fhir.easa</pre><div><p>FHIR profiles, extensions and terminologies for European aeromedical fitness data. Covers classes 1, 2 and 3, the LAPL and the cabin crew medical report. Describes the data that the software of the examining doctor (AME, GMP or OHMP) transmits to the licensing authority or, for the cabin crew medical report, to the competent authority — not the document that the authority then issues.</p>
+</div></div>
+  </text>
+  <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.identifier">
+    <valueIdentifier>
+      <system value="urn:ietf:rfc:3986"/>
+      <value value="urn:oid:2.25.337946871179614059502958299119580988825"/>
+    </valueIdentifier>
+  </extension>
+  <url value="https://aeromedical-fhir.org/ig/easa/ImplementationGuide/org.aeromedical-fhir.easa"/>
+  <version value="0.2.0"/>
+  <name value="AeromedicalEU"/>
+  <title value="Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED)"/>
+  <status value="draft"/>
+  <date value="2026-12-01T22:03:34+00:00"/>
+  <publisher value="Medcore SAS"/>
+  <description value="FHIR profiles, extensions and terminologies for European aeromedical fitness data. Covers classes 1, 2 and 3, the LAPL and the cabin crew medical report. Describes the data that the software of the examining doctor (AME, GMP or OHMP) transmits to the licensing authority or, for the cabin crew medical report, to the competent authority — not the document that the authority then issues."/>
+  <packageId value="org.aeromedical-fhir.easa"/>
+  <license value="CC0-1.0"/>
+  <fhirVersion value="4.0.1"/>
+  <dependsOn id="hl7tx">
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment">
+      <valueMarkdown value="Automatically added as a dependency - all IGs depend on HL7 Terminology"/>
+    </extension>
+    <uri value="http://terminology.hl7.org/ImplementationGuide/hl7.terminology"/>
+    <packageId value="hl7.terminology.r4"/>
+    <version value="7.5.0"/>
+  </dependsOn>
+  <dependsOn id="hl7ext">
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment">
+      <valueMarkdown value="Automatically added as a dependency - all IGs depend on the HL7 Extension Pack"/>
+    </extension>
+    <uri value="http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions"/>
+    <packageId value="hl7.fhir.uv.extensions.r4"/>
+    <version value="5.4.1"/>
+  </dependsOn>
+  <dependsOn id="hl7_fhir_uv_ips">
+    <uri value="http://hl7.org/fhir/uv/ips/ImplementationGuide/hl7.fhir.uv.ips"/>
+    <packageId value="hl7.fhir.uv.ips"/>
+    <version value="2.0.1"/>
+  </dependsOn>
+  <dependsOn id="hl7_fhir_uv_sdc">
+    <uri value="http://hl7.org/fhir/uv/sdc/ImplementationGuide/hl7.fhir.uv.sdc"/>
+    <packageId value="hl7.fhir.uv.sdc"/>
+    <version value="3.0.0"/>
+  </dependsOn>
+  <dependsOn id="hl7_fhir_uv_tools_r4">
+    <uri value="http://hl7.org/fhir/tools/ImplementationGuide/hl7.fhir.uv.tools"/>
+    <packageId value="hl7.fhir.uv.tools.r4"/>
+    <version value="1.3.1"/>
+  </dependsOn>
+  <definition>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="copyrightyear"/>
+      </extension>
+      <extension url="value">
+        <valueString value="2026+"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="releaselabel"/>
+      </extension>
+      <extension url="value">
+        <valueString value="ci-build"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="auto-oid-root"/>
+      </extension>
+      <extension url="value">
+        <valueString value="2.25.337946871179614059502958299119580988825"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="no-validate"/>
+      </extension>
+      <extension url="value">
+        <valueString value="Bundle/BundleNegativeCabinCrewOutcome"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="no-validate"/>
+      </extension>
+      <extension url="value">
+        <valueString value="Bundle/BundleNegativeCertificate"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="no-validate"/>
+      </extension>
+      <extension url="value">
+        <valueString value="Bundle/BundleNegativeCertificateExamResults"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="no-validate"/>
+      </extension>
+      <extension url="value">
+        <valueString value="Bundle/BundleNegativeCertificateExtraSectionCondition"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="no-validate"/>
+      </extension>
+      <extension url="value">
+        <valueString value="Bundle/BundleNegativeCertificateSubsectionCondition"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="no-validate"/>
+      </extension>
+      <extension url="value">
+        <valueString value="Bundle/BundleNegativeEamr"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="no-validate"/>
+      </extension>
+      <extension url="value">
+        <valueString value="Bundle/BundleNegativeEamrSubsectionCondition"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="no-validate"/>
+      </extension>
+      <extension url="value">
+        <valueString value="Composition/NegativeCabinCrewReportWithLimitedFit"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="no-validate"/>
+      </extension>
+      <extension url="value">
+        <valueString value="Composition/NegativeCertificateExamResults"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="no-validate"/>
+      </extension>
+      <extension url="value">
+        <valueString value="Composition/NegativeCertificateExtraSectionCondition"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="no-validate"/>
+      </extension>
+      <extension url="value">
+        <valueString value="Composition/NegativeCertificateSubsectionCondition"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="no-validate"/>
+      </extension>
+      <extension url="value">
+        <valueString value="Composition/NegativeCertificateWithAssessmentDetail"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="no-validate"/>
+      </extension>
+      <extension url="value">
+        <valueString value="Composition/NegativeEamrSubsectionCondition"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="no-validate"/>
+      </extension>
+      <extension url="value">
+        <valueString value="Composition/NegativeEamrWithAssessmentDetail"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="no-validate"/>
+      </extension>
+      <extension url="value">
+        <valueString value="Questionnaire/NegativeQuestionnaireCodeAndMark"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="no-validate"/>
+      </extension>
+      <extension url="value">
+        <valueString value="Questionnaire/NegativeQuestionnaireNeitherCodeNorMark"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="autoload-resources"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-liquid-template"/>
+      </extension>
+      <extension url="value">
+        <valueString value="template/liquid"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-liquid-template"/>
+      </extension>
+      <extension url="value">
+        <valueString value="input/liquid"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-image-source"/>
+      </extension>
+      <extension url="value">
+        <valueString value="input/images-source"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-image-source"/>
+      </extension>
+      <extension url="value">
+        <valueString value="template/images-source"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-qa"/>
+      </extension>
+      <extension url="value">
+        <valueString value="temp/qa"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-temp"/>
+      </extension>
+      <extension url="value">
+        <valueString value="temp/pages"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-output"/>
+      </extension>
+      <extension url="value">
+        <valueString value="output"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-suppressed-warnings"/>
+      </extension>
+      <extension url="value">
+        <valueString value="input/ignoreWarnings.txt"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-history"/>
+      </extension>
+      <extension url="value">
+        <valueString value="https://aeromedical-fhir.org/ig/easa/history.html"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="template-html"/>
+      </extension>
+      <extension url="value">
+        <valueString value="template-page.html"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="template-md"/>
+      </extension>
+      <extension url="value">
+        <valueString value="template-page-md.html"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-contact"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-context"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-copyright"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-jurisdiction"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-license"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-publisher"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-version"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-wg"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="active-tables"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="fmm-definition"/>
+      </extension>
+      <extension url="value">
+        <valueString value="http://hl7.org/fhir/versions.html#maturity"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="propagate-status"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="excludelogbinaryformat"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="tabbed-snapshots"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="i18n-default-lang"/>
+      </extension>
+      <extension url="value">
+        <valueString value="en"/>
+      </extension>
+    </extension>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/adverse-decision-presence"/>
+      </reference>
+      <name value="Adverse Decision Presence"/>
+      <description value="Existence of a denial, a suspension or a revocation, **without the reason**.&#xA;&#xA;🔑 Same reason: ARA.MED.160(b)(2) transmits the &quot;status of that certificate (new,&#xA;released, suspended or revoked)&quot;, and the EDPS notification specifies &quot;reasons for which a&#xA;medical certificate has been denied, suspended or revoked will not be recorded in the&#xA;EAMR&quot;.&#xA;&#xA;⚠️ The regulation names &quot;suspended or revoked&quot;; the EDPS notification adds &quot;denied&quot;.&#xA;The difference is real and not resolved here: the extension carries all three, and the&#xA;audit document reports it."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/aeromedical-centre"/>
+      </reference>
+      <name value="Aeromedical Centre (AeMC)"/>
+      <description value="Aero-medical centre.&#xA;&#xA;⚠️ **Its regulatory basis is not in Part-MED.** The previous version cited&#xA;`MED.D.005`, which is the *application for an AME certificate*. Verified by enumeration:&#xA;Subpart D of Part-MED has no AeMC section. The approval of AeMCs falls under&#xA;**Part-ORA (Annex VII)** on the aircrew side, and under **ATCO.AR.F.015** on the air&#xA;traffic control side.&#xA;🩺 Part-ORA has not yet been acquired: no article reference is therefore cited here."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/aeromedical-class"/>
+      </reference>
+      <name value="Aeromedical Class"/>
+      <description value="Fitness class. **Mandatory on every fitness document**: without it, neither the&#xA;validity period, nor the applicable list of limitations, nor the recipient of a referral&#xA;is determined."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/aeromedical-class"/>
+      </reference>
+      <name value="Aeromedical Class (code system)"/>
+      <description value="Aeromedical fitness class. Classes 1, 2 and 3: ICAO classes.&#xA;LAPL: specific to the Union, with no ICAO equivalent. `cabin-crew` is not a class of&#xA;certificate — see `AeromedicalDocumentTypeCS`."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/aeromedical-class-vs"/>
+      </reference>
+      <name value="Aeromedical Class (value set)"/>
+      <description value="Classes 1, 2, 3 (ICAO), LAPL (specific to the EU) and cabin crew (which is not a class of certificate)."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/aeromedical-document"/>
+      </reference>
+      <name value="Aeromedical Document"/>
+      <description value="**A single fitness document profile**, whatever the class and whatever the&#xA;disclosure level. What varies is carried by three mandatory extensions: the&#xA;class, the document type, and the level.&#xA;&#xA;🔑 **Does NOT derive from `Composition-uv-ips`, and this must be said.** The IPS profile imposes the&#xA;sections of a patient summary — allergies, medications, problems — none of which makes&#xA;sense on a fitness document, and it requires some of them. Deriving from it would force a&#xA;fitness document to carry empty clinical sections in order to be valid. `Patient`,&#xA;`Practitioner` and `Organization`, for their part, do derive from it: their IPS constraints are&#xA;exactly those the authority needs.&#xA;&#xA;⚠️ **`status` is NOT fixed to `#final`.** The previous version imposed it, making&#xA;a corrected document (`amended`) or one issued in error&#xA;(`entered-in-error`) inexpressible — although both states exist in the life of a certificate."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/aeromedical-document-kind"/>
+      </reference>
+      <name value="Aeromedical Document Kind (local codes)"/>
+      <description value="LOCAL codes for the type of the document resources.&#xA;&#xA;⚠️ **Set pending verification, not by preference.** LOINC `18842-5` &quot;Discharge summary&quot;&#xA;(document type) and `51848-0` &quot;Assessment note&quot; (examination report) were used without&#xA;verification. Replacing a wrong code with another code cited from memory would be the same&#xA;defect. This is recorded as an open question."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/aeromedical-section"/>
+      </reference>
+      <name value="Aeromedical Document Sections"/>
+      <description value="Codes of the sections of the fitness document. The previous version used `#demographics` and `#fitness-decision` WITHOUT a system, which identifies nothing."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/aeromedical-document-status-ext"/>
+      </reference>
+      <name value="Aeromedical Document Status"/>
+      <description value="Status of the document — new, released, suspended, revoked. An axis DISTINCT from the type of visit."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/aeromedical-document-status"/>
+      </reference>
+      <name value="Aeromedical Document Status (code system)"/>
+      <description value="Status of the fitness document. Values taken from ARA.MED.160(b)(2)."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/aeromedical-document-status-vs"/>
+      </reference>
+      <name value="Aeromedical Document Status (value set)"/>
+      <description value="new, released, suspended, revoked — ARA.MED.160(b)(2)."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/aeromedical-document-type"/>
+      </reference>
+      <name value="Aeromedical Document Type"/>
+      <description value="Nature of the document: medical certificate, or cabin crew medical report (MED.C.030).&#xA;&#xA;🔑 **Determined by the class, not chosen.** Classes 1, 2, 3 and LAPL → certificate;&#xA;cabin crew → report. An invariant of the profile checks it."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/aeromedical-document-type"/>
+      </reference>
+      <name value="Aeromedical Document Type (code system)"/>
+      <description value="Nature of the fitness document issued. Determined by the class, not chosen."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/aeromedical-document-type-vs"/>
+      </reference>
+      <name value="Aeromedical Document Type (value set)"/>
+      <description value="Medical certificate, or cabin crew medical report."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/aeromedical-exam-report"/>
+      </reference>
+      <name value="Aeromedical Examination Report"/>
+      <description value="The examination report, which groups the findings of the aero-medical examination form.&#xA;&#xA;⚠️ **`referral-file` level only.** This report goes neither to the EAMR nor onto the&#xA;certificate: it goes only to the medical assessor designated by the class — MED.A.050,&#xA;ATCO.MED.A.050.&#xA;&#xA;🔑 Does not derive from `DiagnosticReport-uv-ips`, which is profiled for the laboratory and&#xA;imaging reports of a patient summary. A fitness examination report covers some&#xA;forty heterogeneous items — biometrics, vision, hearing, ECG, spirometry,&#xA;laboratory tests — and fits in neither of these two categories.&#xA;&#xA;⚠️ **The code is LOCAL**, for the same reason as the document type: LOINC `51848-0`&#xA;&quot;Assessment note&quot; was set in the previous version without verification. This is recorded&#xA;as an open question."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/aeromedical-examination-type"/>
+      </reference>
+      <name value="Aeromedical Examination Type (code system)"/>
+      <description value="Nature of the visit that produces the document. An axis distinct from the status."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/aeromedical-examination-type-vs"/>
+      </reference>
+      <name value="Aeromedical Examination Type (value set)"/>
+      <description value="Initial, revalidation, renewal."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/aeromedical-examiner"/>
+      </reference>
+      <name value="Aeromedical Examiner (AME) or medical assessor"/>
+      <description value="Physician who conducts the assessment or who issues the document: AME (MED.D.011), physician of an AeMC,&#xA;authorised general medical practitioner (GMP, MED.D.035), occupational health medical practitioner (OHMP, MED.D.040), or&#xA;**medical assessor of the licensing authority** — the term of the text, used 67 times in&#xA;Part-MED.&#xA;&#xA;🔑 **No extension for the authorisation.** `Practitioner.qualification` already carries everything&#xA;needed: `code` (what is authorised), `identifier` (the number of the AME&#xA;certificate), `period` (its validity — 3 years at most, MED.D.030) and `issuer` (the competent&#xA;authority). The previous version duplicated it as an extension, hence a second source&#xA;of truth."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/aeromedical-limitation"/>
+      </reference>
+      <name value="Aeromedical Limitation"/>
+      <description value="A limitation borne by the document. The code comes from the official list of the regulation&#xA;applicable to the class — three lists, see `LimitationAnyVS`.&#xA;&#xA;🔑 **Set in ONE place only**: the &quot;limitations&quot; section of the document. The previous&#xA;version set it on `Composition` AND on `ClinicalImpression`, that is, two sources of&#xA;truth for the same fact.&#xA;&#xA;⚠️ At the `eamr-notification` level, this extension IS NOT used: the EAMR receives&#xA;only the PRESENCE of a limitation, as a boolean — &quot;status of limitations&quot;,&#xA;ARA.MED.160(b)(2), and &quot;details of the limitations will not be recorded in the EAMR&quot;&#xA;(EDPS notification 2016-0271, note \*\*)."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/aeromedical-observation"/>
+      </reference>
+      <name value="Aeromedical Observation"/>
+      <description value="The result of an item of the aero-medical examination form.&#xA;&#xA;🔑 Derives from no IPS observation profile, and this is deliberate: the observation&#xA;profiles of IPS 2.0.1 are **specific** — `Observation-results-laboratory-pathology`,&#xA;`Observation-results-radiology`, pregnancy, tobacco, alcohol. None covers a visual&#xA;acuity, an audiometric threshold or an examination category. The base profile&#xA;`Observation` is the right parent, and the observations that DO FALL under an IPS category&#xA;(a laboratory test, for example) can derive from it in a later lot."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/aeromedical-role"/>
+      </reference>
+      <name value="Aeromedical Role"/>
+      <description value="Authorised role, for the slice of `Practitioner.qualification`."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/aeromedical-validity"/>
+      </reference>
+      <name value="Aeromedical Validity"/>
+      <description value="A validity period, for ONE class.&#xA;&#xA;🔴 **Repeatable, and it is the official format that requires it.** `ARA.MED.130(a)(9)` asks for&#xA;the expiry date &quot;for: (i) Class 1, (ii) **Class 1 single-pilot commercial&#xA;operations carrying passengers**, (iii) Class 2, (iv) LAPL&quot; — that is, up to **four**&#xA;dates on a single certificate, one of them for the single-pilot commercial case, which is&#xA;6 months for holders having reached the age of 40 (MED.A.045(a)(2)(i)) when the general case is 12 months.&#xA;&#xA;⚠️ A cardinality of `1..1` on the class, taken literally, would make this certificate&#xA;inexpressible. The mandate asked for &quot;a mandatory class field&quot;: it is — at least&#xA;one class, each with its validity."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/aircraft-crew-member"/>
+      </reference>
+      <name value="Aircraft Crew Member"/>
+      <description value="Applicant or certificate holder — pilot, air traffic controller or cabin crew member — subject to an&#xA;aeromedical fitness assessment.&#xA;&#xA;Derives from `Patient-uv-ips`: the identity constraints of the international patient summary&#xA;are those the authority needs, and deriving from it makes the data reusable by&#xA;any system that already reads the IPS."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Questionnaire"/>
+      </extension>
+      <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
+        <valueCanonical value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/easa-form-questionnaire"/>
+      </extension>
+      <reference>
+        <reference value="Questionnaire/ApplicationFormQuestionnaire"/>
+      </reference>
+      <name value="Application form for a medical certificate"/>
+      <description value="The application form for a medical certificate: items 1 to 31 and history 101 to 179. Each `linkId` is the box number of the official form; each label is copied from the English text of EASA."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Questionnaire"/>
+      </extension>
+      <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
+        <valueCanonical value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/easa-form-questionnaire"/>
+      </extension>
+      <reference>
+        <reference value="Questionnaire/CabinCrewMedicalReportQuestionnaire"/>
+      </reference>
+      <name value="Cabin crew medical report"/>
+      <description value="The cabin crew medical report: the boxes of the example form of GM1 MED.C.030(b), in the order of the form. `linkId` = Roman numeral of the box; a line without a Roman numeral has no `FormItem`. The limitation codes are those of AMC1 MED.C.035."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/aviation-authority"/>
+      </reference>
+      <name value="Competent or licensing authority"/>
+      <description value="Competent authority, or licensing authority.&#xA;&#xA;⚠️ The text distinguishes the two and the guide must not conflate them: the *licensing&#xA;authority* suspends and revokes (MED.A.046(a)), receives the class 1 and 2 referrals&#xA;(MED.A.050(a)) and feeds the EAMR (ARA.MED.160); the *competent authority* certifies AMEs&#xA;and receives the notifications concerning cabin crew (MED.A.025(a)(3))."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/disclosure-level"/>
+      </reference>
+      <name value="Disclosure Level"/>
+      <description value="Disclosure level, and therefore recipient. Three levels: EAMR notification (class 1&#xA;only, no medical data), certificate or report (licensing authority; competent authority for the cabin crew report),&#xA;referral file (designated medical assessor)."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/disclosure-level"/>
+      </reference>
+      <name value="Disclosure Level (code system)"/>
+      <description value="Disclosure level. Each level has ONE recipient and a content that follows from it.&#xA;It is the axis that makes the model usable without betraying medical confidentiality: the&#xA;further the recipient is from care, the less the document carries."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/disclosure-level-vs"/>
+      </reference>
+      <name value="Disclosure Level (value set)"/>
+      <description value="EAMR notification, certificate or report, referral file."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/easa-form-questionnaire"/>
+      </reference>
+      <name value="EASA Form Questionnaire"/>
+      <description value="An EASA form described as a `Questionnaire`: `linkId` = box number, verbatim&#xA;label, and each question either **coded** (`item.code`) or **marked as not coded**&#xA;(`ItemCodingStatus`)."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/examination-event"/>
+      </reference>
+      <name value="Examination Event"/>
+      <description value="Place of the examination — required by ARA.MED.160(b)(2) for the EAMR notification, and by ARA.MED.130(a)(10) on the certificate.&#xA;&#xA;🔑 **The State of the assessment** (`state`) is an element separate from the place (`place`, a string) — editor's decision (Medcore SAS),&#xA;25 November 2026, an element common to pilots and cabin crew. AMC1 MED.C.030(b)(1): &quot;The&#xA;State where the aero-medical assessment of the Cabin Crew Attestation (CCA) applicant/holder was&#xA;conducted (I)&quot;.&#xA;&#xA;🔑 **Confirmed by editor's decision (Medcore SAS), 26 November 2026**: `state` is the State in which the certificate was&#xA;made, the State of the assessment, for pilots as for cabin crew.&#xA;&#xA;⚠️ **Still open: item (I) of the pilot certificate does not say the same thing.** ARA.MED.130(a)(1)&#xA;writes &quot;State where the pilot licence has been issued or applied for (I)&quot;, the State of the licence, not&#xA;that of the assessment. This element therefore does NOT carry item (I) of the pilot certificate: putting it there&#xA;would assert what the text does not say. If the State of the licence must appear, it needs its own&#xA;element, to be decided by the editor (Medcore SAS)."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/form-item"/>
+      </reference>
+      <name value="Examination Form Item"/>
+      <description value="The item number of the EASA aero-medical examination form — for example `206` for&#xA;blood pressure.&#xA;&#xA;🔑 **The numbering comes from the FORM, not from the Part-MED text.** The pilot examination&#xA;form is in `AMC1 ARA.MED.135(b);(c)` (Part-ARA, Annex VI), that of the controller in&#xA;`AMC1 ATCO.AR.F.020`. Compared item by item (see the `mapping` page): **same numbering**&#xA;201-244, 247-250 and 313 in both, and in the LAPL form. Three differences: `236a`&#xA;(OSA screening) exists on the pilot side only, classes 1-3; the label of 225 varies&#xA;(&quot;Mental health&quot; / &quot;Psychiatric&quot;); and 245-246 exist nowhere.&#xA;&#xA;⚠️ The previous version based the &quot;common form&quot; on box (2) &quot;Class 1 / Class 2 /&#xA;Class 3&quot;: that is a box of the APPLICATION form (`AMC1 ATCO.AR.F.020`;&#xA;the ophthalmology and otorhinolaryngology forms have one too), absent from the examination form. And it&#xA;presented these numbers as &quot;Part-MED examination items&quot;, which is wrong."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/aeromedical-examination-type"/>
+      </reference>
+      <name value="Examination Type"/>
+      <description value="Nature of the visit — initial, revalidation, renewal. An axis DISTINCT from the status of the document."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Patient"/>
+      </extension>
+      <reference>
+        <reference value="Patient/ExampleControllerClass3"/>
+      </reference>
+      <name value="Example — air traffic controller (fictitious)"/>
+      <description value="Fictitious controller, subject to class 3 — ATCO.MED.A.030(a), Regulation (EU) 2015/340."/>
+      <exampleCanonical value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aircraft-crew-member"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Patient"/>
+      </extension>
+      <reference>
+        <reference value="Patient/ExamplePilotClass1"/>
+      </reference>
+      <name value="Example — airline pilot (fictitious)"/>
+      <description value="Fictitious pilot, holder of an ATPL, hence subject to class 1 — MED.A.030(c)(5)."/>
+      <exampleCanonical value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aircraft-crew-member"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Practitioner"/>
+      </extension>
+      <reference>
+        <reference value="Practitioner/ExampleAME"/>
+      </reference>
+      <name value="Example — AME (fictitious)"/>
+      <description value="Fictitious aero-medical examiner, authorised for classes 2 and LAPL — MED.D.011."/>
+      <exampleCanonical value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-examiner"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Condition"/>
+      </extension>
+      <reference>
+        <reference value="Condition/ExampleConditionFictive"/>
+      </reference>
+      <name value="Example — assessed condition (fictitious)"/>
+      <description value="Fictitious condition, to which the SIC limitation of the example is attached.&#xA;&#xA;⚠️ No SNOMED CT or ICD-10 code is set: a code cited from memory would be the defect&#xA;that this guide denounces. The text alone carries the condition, in this example."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/ExampleBloodPressure"/>
+      </reference>
+      <name value="Example — blood pressure (item 206 of the form)"/>
+      <description value="Fictitious blood pressure: systolic 128 mmHg, diastolic 78 mmHg.&#xA;&#xA;🔑 The item of the form is **(206) &quot;Blood pressure — seated resting&quot;**, and not (204)&#xA;as the previous version of the mapping page stated — verified in&#xA;`AMC1 ATCO.AR.F.020`."/>
+      <exampleCanonical value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-observation"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Composition"/>
+      </extension>
+      <reference>
+        <reference value="Composition/ExampleCabinCrewReport"/>
+      </reference>
+      <name value="Example — cabin crew medical report"/>
+      <description value="Fictitious cabin crew medical report — MED.C.030, format GM1 MED.C.030(b).&#xA;&#xA;🔑 **The document type is `cabin-crew-medical-report`, not `medical-certificate`**, and&#xA;the invariant `pnc-report` makes it mandatory. Cabin crew hold a *cabin crew attestation*&#xA;(CC.CCA.100) and receive a *report*: the text does not issue them a medical certificate.&#xA;&#xA;⚠️ The validity is **60 months**, the ceiling of MED.C.005(b) — &quot;at intervals of&#xA;**maximum** 60 months&quot;. It is a CEILING: a national authority may require less, and&#xA;several do. The example uses the ceiling because it is the only figure that the&#xA;European text gives.&#xA;&#xA;🔑 The limitation used is **`MCL`**, specific to cabin crew — AMC1 MED.C.035(a)."/>
+      <exampleCanonical value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Patient"/>
+      </extension>
+      <reference>
+        <reference value="Patient/ExampleCabinCrew"/>
+      </reference>
+      <name value="Example — cabin crew member (fictitious)"/>
+      <description value="Fictitious cabin crew member, holder of a cabin crew attestation — CC.CCA.100. Receives a medical report, not a certificate."/>
+      <exampleCanonical value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aircraft-crew-member"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Composition"/>
+      </extension>
+      <reference>
+        <reference value="Composition/ExampleCertificateClass1"/>
+      </reference>
+      <name value="Example — class 1 medical certificate (&quot;certificate&quot; level)"/>
+      <description value="Fictitious class 1 certificate, intended for the licensing authority. It carries the limitation&#xA;CODES, and two expiry dates: ordinary class 1, and the line &quot;Class 1&#xA;single-pilot commercial operations carrying passengers&quot; of ARA.MED.130(a)(9)(ii) — 6 months&#xA;for holders having reached the age of 40 according to MED.A.045(a)(2)(i), against 12 months in the general case."/>
+      <exampleCanonical value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Composition"/>
+      </extension>
+      <reference>
+        <reference value="Composition/ExampleCertificateClass3"/>
+      </reference>
+      <name value="Example — class 3 medical certificate (air traffic controller)"/>
+      <description value="Fictitious class 3 certificate. Validity of **12 months** and not 24: the holder has&#xA;reached the age of 40 — ATCO.MED.A.045(a)(2).&#xA;&#xA;🔑 The limitation used is **`VXL`**, which **does not exist** in the list for pilots:&#xA;&quot;Correction for defective distant vision depending on the working environment&quot;,&#xA;AMC2 ATCO.MED.B.001(a). It is the demonstration that a flat, single set of limitations&#xA;would be wrong."/>
+      <exampleCanonical value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/BundleCabinCrewReport"/>
+      </reference>
+      <name value="Example — complete cabin crew report, outcome &quot;fit&quot; (document Bundle)"/>
+      <description value="`ExampleCabinCrewReport` with the resources it cites. It is in this form that the invariant&#xA;`pnc-outcome-fit-or-unfit` reads the outcome: this example must **succeed** where&#xA;`BundleNegativeCabinCrewOutcome` fails."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/BundleReferralFileSic"/>
+      </reference>
+      <name value="Example — complete referral file, with condition and SIC instructions (document Bundle)"/>
+      <description value="The referral file of `ExampleReferralFileSic` with all the resources it cites.&#xA;It is the only level where the condition (`focus`) and the SIC instructions are allowed. This example&#xA;must **succeed** where the two negative Bundles fail."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Composition"/>
+      </extension>
+      <reference>
+        <reference value="Composition/ExampleEamrNotification"/>
+      </reference>
+      <name value="Example — EAMR notification (&quot;eamr-notification&quot; level)"/>
+      <description value="The SAME fact as the previous example, seen by the EAMR. Class 1 only — ARA.MED.160(b).&#xA;&#xA;🔑 Comparing the two instances is the best way to see what the level removes:&#xA;here, **the presence of a limitation as a boolean and nothing more**. No `VDL` code, no&#xA;`OML`, no examination result, no reason. It is a requirement of the text, not a&#xA;design precaution — &quot;details of the limitations will not be recorded in the EAMR&quot;,&#xA;EDPS notification 2016-0271."/>
+      <exampleCanonical value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="DiagnosticReport"/>
+      </extension>
+      <reference>
+        <reference value="DiagnosticReport/ExampleExamReport"/>
+      </reference>
+      <name value="Example — examination report (&quot;referral-file&quot; level only)"/>
+      <description value="Fictitious examination report. Goes NEITHER to the EAMR NOR onto the certificate."/>
+      <exampleCanonical value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-exam-report"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/ExampleFitnessCabinCrew"/>
+      </reference>
+      <name value="Example — fitness assessment, cabin crew"/>
+      <description value="Fit, under Part-MED Subpart C. The outcome of a cabin crew report is &quot;fit&quot; or &quot;unfit&quot; (MED.C.030(b)); the limitation of the example is read in the limitations section of the report, not in the outcome."/>
+      <exampleCanonical value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/fitness-assessment"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/ExampleFitnessClass1"/>
+      </reference>
+      <name value="Example — fitness assessment, class 1"/>
+      <description value="Fit with limitation. Revalidation visit, document released."/>
+      <exampleCanonical value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/fitness-assessment"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/ExampleFitnessClass1Sic"/>
+      </reference>
+      <name value="Example — fitness assessment, class 1, with condition and SIC instructions"/>
+      <description value="Fit with SIC limitation. Carries the condition (`focus`) and **two** instructions, to show&#xA;the two forms of timing: an interval, and &quot;at the next revalidation&quot;. The examination is&#xA;item **206** of the form (blood pressure).&#xA;&#xA;🔑 To be referenced only from a document of the `referral-file` level. See the negative&#xA;examples."/>
+      <exampleCanonical value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/fitness-assessment"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/ExampleFitnessClass3"/>
+      </reference>
+      <name value="Example — fitness assessment, class 3"/>
+      <description value="Fit with limitation, under Part-ATCO.MED."/>
+      <exampleCanonical value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/fitness-assessment"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Organization"/>
+      </extension>
+      <reference>
+        <reference value="Organization/ExampleAuthority"/>
+      </reference>
+      <name value="Example — licensing authority (fictitious)"/>
+      <description value="Fictitious authority, so that the references of the examples resolve."/>
+      <exampleCanonical value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aviation-authority"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Practitioner"/>
+      </extension>
+      <reference>
+        <reference value="Practitioner/ExampleAssessor"/>
+      </reference>
+      <name value="Example — medical assessor of the licensing authority (fictitious)"/>
+      <description value="The term of the text, and not &quot;AMS&quot;: &quot;medical assessor of the licensing authority&quot;, used 67 times in Part-MED."/>
+      <exampleCanonical value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-examiner"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Composition"/>
+      </extension>
+      <reference>
+        <reference value="Composition/ExampleReferralFile"/>
+      </reference>
+      <name value="Example — referral file (&quot;referral-file&quot; level)"/>
+      <description value="Fictitious referral file, class 1. Recipient: **the medical assessor of the licensing&#xA;authority** — MED.A.050(a), and not &quot;the AMS&quot;, a term that has zero occurrences in the text.&#xA;&#xA;🔑 It is the only level that carries the `exam-results` section. The invariant&#xA;`eamr-no-medical-data` forbids it from appearing on an EAMR notification."/>
+      <exampleCanonical value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Composition"/>
+      </extension>
+      <reference>
+        <reference value="Composition/ExampleReferralFileSic"/>
+      </reference>
+      <name value="Example — referral file carrying the condition and the SIC instructions"/>
+      <description value="Fictitious referral file, class 1, whose fitness assessment carries the condition and the&#xA;SIC instructions. It is the only level where they are allowed, together with the complete file of the&#xA;applicant or certificate holder."/>
+      <exampleCanonical value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="QuestionnaireResponse"/>
+      </extension>
+      <reference>
+        <reference value="QuestionnaireResponse/ExampleApplicationFormResponse"/>
+      </reference>
+      <name value="Example — response to the application form (extract)"/>
+      <description value="A few items of the application form, for a fictitious pilot. History: 101 to 103 only."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="QuestionnaireResponse"/>
+      </extension>
+      <reference>
+        <reference value="QuestionnaireResponse/ExampleCabinCrewMedicalReportResponse"/>
+      </reference>
+      <name value="Example — response to the cabin crew medical report"/>
+      <description value="The medical report of a fictitious cabin crew member, with the MCL limitation (AMC1 MED.C.035). The answer &quot;fit&quot; in box II and the limitation in box XII are two distinct elements, as in the text of MED.C.030."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="QuestionnaireResponse"/>
+      </extension>
+      <reference>
+        <reference value="QuestionnaireResponse/ExampleExaminationReportResponse"/>
+      </reference>
+      <name value="Example — response to the examination report, classes 1, 2 and 3 (extract)"/>
+      <description value="A few items of the examination report for a fictitious pilot."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="QuestionnaireResponse"/>
+      </extension>
+      <reference>
+        <reference value="QuestionnaireResponse/ExampleExaminationReportLaplResponse"/>
+      </reference>
+      <name value="Example — response to the examination report, LAPL (extract)"/>
+      <description value="The LAPL variant: item 225 is entitled &quot;Psychiatric&quot; there."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/fitness-assessment"/>
+      </reference>
+      <name value="Fitness Assessment"/>
+      <description value="The fitness assessment: its outcome, the nature of the visit that produced it, the status of the&#xA;document, the date and the place of the examination.&#xA;&#xA;⚠️ **The status of the document and the type of visit are two separate axes**, carried by two&#xA;distinct elements. The previous version mixed them in two code sets&#xA;sharing three values, so that a certificate issued on revalidation and then suspended&#xA;could not be represented."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/fitness-outcome"/>
+      </reference>
+      <name value="Fitness Outcome (code system)"/>
+      <description value="Outcome of the fitness assessment. Three outcomes, and referral is one of them."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/fitness-outcome-vs"/>
+      </reference>
+      <name value="Fitness Outcome (value set)"/>
+      <description value="Fit, fit with limitations, unfit, referred."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/licence-type-ext"/>
+      </reference>
+      <name value="Licence or Attestation Type"/>
+      <description value="Licence or attestation held by the applicant or certificate holder. Determines the class required — MED.A.030(c), ATCO.MED.A.030(a), CC.GEN.025(b)(2)."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/licence-type"/>
+      </reference>
+      <name value="Licence or Attestation Type (code system)"/>
+      <description value="Licence or attestation held by the applicant or certificate holder. Determines the class required — MED.A.030(c)."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/licence-type-vs"/>
+      </reference>
+      <name value="Licence or Attestation Type (value set)"/>
+      <description value="Licence or attestation held by the applicant or certificate holder."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/limitation-cabin-crew"/>
+      </reference>
+      <name value="Limitation Codes (cabin crew medical report)"/>
+      <description value="Limitation codes for the cabin crew medical report.&#xA;Source: AMC1 MED.C.035. `MCL` and `OOL` are specific to it; `CVL` too."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/limitation-part-atco-med"/>
+      </reference>
+      <name value="Limitation Codes (Part-ATCO.MED, class 3)"/>
+      <description value="Limitation codes for class 3 medical certificates — air traffic controllers.&#xA;Source: AMC2 ATCO.MED.B.001(a), Regulation (EU) 2015/340. A list DISTINCT from that of&#xA;pilots: `VXL` and `VXN` are specific to it, the operational codes of pilots (OML,&#xA;OCL, OSL, OPL, ORL, OAL, APL, AHL, VCL) are absent from it, and the labels of the shared&#xA;codes differ from those of Part-MED."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/limitation-part-med"/>
+      </reference>
+      <name value="Limitation Codes (Part-MED, pilots)"/>
+      <description value="Limitation codes for pilot medical certificates — classes 1, 2 and LAPL.&#xA;Source: AMC2 MED.B.001(a). The labels are those of the official table, without&#xA;rewording: &quot;The following abbreviations for limitations codes should be used on&#xA;the medical certificates as applicable&quot;."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/limitation-any-vs"/>
+      </reference>
+      <name value="Limitation Codes — any regulation"/>
+      <description value="Union of the three official lists, for a consumer that accepts all classes.&#xA;&#xA;⚠️ **This set does not say which code goes with which class.** A shared code — `TML`, `VDL`,&#xA;`CCL`, `HAL`, `SIC`, `SSL` — appears in it several times, once per regulation, and with&#xA;DIFFERENT official labels. The set specific to the regulation is to be preferred as soon as the class&#xA;is known, that is, almost always: the class is mandatory on the document."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/limitation-cabin-crew-vs"/>
+      </reference>
+      <name value="Limitation Codes — cabin crew medical report"/>
+      <description value="The limitations of AMC1 MED.C.035. Cabin crew. Contains MCL, OOL and CVL, specific to cabin crew."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/limitation-part-atco-med-vs"/>
+      </reference>
+      <name value="Limitation Codes — Part-ATCO.MED (class 3)"/>
+      <description value="The 11 codes of AMC2 ATCO.MED.B.001(a). Class 3. Contains VXL and VXN, specific to this class."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/limitation-part-med-vs"/>
+      </reference>
+      <name value="Limitation Codes — Part-MED (pilots)"/>
+      <description value="The 18 codes of AMC2 MED.B.001(a). Classes 1, 2 and LAPL."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/limitation-presence"/>
+      </reference>
+      <name value="Limitation Presence"/>
+      <description value="Presence of a limitation, as a boolean, **without the limitation itself**.&#xA;&#xA;🔑 It is the only limitation element that the EAMR notification carries, and it is a&#xA;requirement, not a design choice: ARA.MED.160(b)(2) transmits only the &quot;status of&#xA;limitations&quot;, and EDPS notification 2016-0271 specifies &quot;details of the limitations&#xA;will not be recorded in the EAMR&quot;."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/limitation-regulation"/>
+      </reference>
+      <name value="Limitation Source Regulation (code system)"/>
+      <description value="The regulation whose list of limitations is used. Necessary because the same code has different official labels depending on the regulation."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/limitation-regulation-vs"/>
+      </reference>
+      <name value="Limitation Source Regulation (value set)"/>
+      <description value="From which official list a limitation code is taken."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Questionnaire"/>
+      </extension>
+      <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
+        <valueCanonical value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/easa-form-questionnaire"/>
+      </extension>
+      <reference>
+        <reference value="Questionnaire/ExaminationReportClass123Questionnaire"/>
+      </reference>
+      <name value="Medical examination report form for class 1, 2 and 3 applicants"/>
+      <description value="The medical examination report for classes 1, 2 and 3: items 201 to 250 and 313. Each `linkId` is the item number; each label is copied from the English text of EASA."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Questionnaire"/>
+      </extension>
+      <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
+        <valueCanonical value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/easa-form-questionnaire"/>
+      </extension>
+      <reference>
+        <reference value="Questionnaire/ExaminationReportLaplQuestionnaire"/>
+      </reference>
+      <name value="Medical examination report form for LAPL applicants"/>
+      <description value="LAPL variant of the medical examination report. Differences from classes 1, 2 and 3: 225 &quot;Psychiatric&quot;, no 236a, AME/GMP at items 247 and 249."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/NegativeFitnessCabinCrewWithLimitations"/>
+      </reference>
+      <name value="NEGATIVE (its Composition) — cabin crew assessment whose outcome is &quot;fit-with-limitations&quot;"/>
+      <description value="Assessment valid in itself; it is the cabin crew report citing it that the invariant `pnc-outcome-fit-or-unfit` rejects. FICTITIOUS DATA."/>
+      <exampleCanonical value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/fitness-assessment"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/BundleNegativeCabinCrewOutcome"/>
+      </reference>
+      <name value="NEGATIVE — Bundle: cabin crew report whose outcome is &quot;fit-with-limitations&quot; (must fail)"/>
+      <description value="🔴 **INVALID ON PURPOSE.** `NegativeCabinCrewReportWithLimitedFit` with the resources it cites, in a `document` Bundle:&#xA;it is in this form that the invariant can read the outcome. Must fail on `pnc-outcome-fit-or-unfit`."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/BundleNegativeCertificateExamResults"/>
+      </reference>
+      <name value="NEGATIVE — Bundle: certificate carrying exam-results (must fail)"/>
+      <description value="🔴 **INVALID ON PURPOSE.** `NegativeCertificateExamResults` and what it cites, as a `document` Bundle. Must fail on `certificate-no-exam-results`."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/BundleNegativeCertificate"/>
+      </reference>
+      <name value="NEGATIVE — Bundle: certificate carrying the condition and the SIC instructions (must fail)"/>
+      <description value="🔴 **INVALID ON PURPOSE.** `NegativeCertificateWithAssessmentDetail` with the resources it cites, in a `document` Bundle:&#xA;it is in this form that the invariant can read the fitness assessment. Must fail."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/BundleNegativeCertificateExtraSectionCondition"/>
+      </reference>
+      <name value="NEGATIVE — Bundle: certificate, additional section carrying a Condition (must fail)"/>
+      <description value="🔴 **INVALID ON PURPOSE.** `NegativeCertificateExtraSectionCondition` and what it cites, as a `document` Bundle. Must fail on `certificate-no-assessment-detail`."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/BundleNegativeCertificateSubsectionCondition"/>
+      </reference>
+      <name value="NEGATIVE — Bundle: certificate, subsection carrying a Condition (must fail)"/>
+      <description value="🔴 **INVALID ON PURPOSE.** `NegativeCertificateSubsectionCondition` and what it cites, as a `document` Bundle. Must fail on `certificate-no-assessment-detail`."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/BundleNegativeEamr"/>
+      </reference>
+      <name value="NEGATIVE — Bundle: EAMR notification carrying the condition and the SIC instructions (must fail)"/>
+      <description value="🔴 **INVALID ON PURPOSE.** `NegativeEamrWithAssessmentDetail` with the resources it cites, in a `document` Bundle:&#xA;it is in this form that the invariant can read the fitness assessment. Must fail."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/BundleNegativeEamrSubsectionCondition"/>
+      </reference>
+      <name value="NEGATIVE — Bundle: EAMR notification, subsection carrying a Condition (must fail)"/>
+      <description value="🔴 **INVALID ON PURPOSE.** `NegativeEamrSubsectionCondition` and what it cites, as a `document` Bundle. Must fail on `eamr-no-assessment-detail`."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Composition"/>
+      </extension>
+      <reference>
+        <reference value="Composition/NegativeCabinCrewReportWithLimitedFit"/>
+      </reference>
+      <name value="NEGATIVE — cabin crew report whose outcome is &quot;fit-with-limitations&quot; (must fail)"/>
+      <description value="🔴 **INVALID ON PURPOSE.** Cabin crew report whose fitness assessment (`NegativeFitnessCabinCrewWithLimitations`)&#xA;carries `fit-with-limitations`. The text says &quot;fit or unfit&quot;; the limitations are a separate element.&#xA;Must fail on `pnc-outcome-fit-or-unfit`."/>
+      <exampleCanonical value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Composition"/>
+      </extension>
+      <reference>
+        <reference value="Composition/NegativeCertificateWithAssessmentDetail"/>
+      </reference>
+      <name value="NEGATIVE — certificate carrying the condition and the SIC instructions (must fail)"/>
+      <description value="🔴 **INVALID ON PURPOSE.** Certificate of the `certificate` level whose fitness assessment&#xA;(`ExampleFitnessClass1Sic`) carries `focus` and `SicInstruction`. Must fail on&#xA;`certificate-no-assessment-detail`."/>
+      <exampleCanonical value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Composition"/>
+      </extension>
+      <reference>
+        <reference value="Composition/NegativeCertificateExamResults"/>
+      </reference>
+      <name value="NEGATIVE — certificate carrying the exam-results section (must fail)"/>
+      <description value="🔴 **INVALID ON PURPOSE.** Certificate of the `certificate` level carrying the `exam-results` section, reserved for the `referral-file` level. Must fail on `certificate-no-exam-results`."/>
+      <exampleCanonical value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Composition"/>
+      </extension>
+      <reference>
+        <reference value="Composition/NegativeCertificateSubsectionCondition"/>
+      </reference>
+      <name value="NEGATIVE — certificate in which a subsection carries a Condition (must fail)"/>
+      <description value="🔴 **INVALID ON PURPOSE.** Certificate whose `fitness` section has a **subsection** that cites a `Condition`. Must fail on `certificate-no-assessment-detail`."/>
+      <exampleCanonical value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Composition"/>
+      </extension>
+      <reference>
+        <reference value="Composition/NegativeCertificateExtraSectionCondition"/>
+      </reference>
+      <name value="NEGATIVE — certificate with an additional section carrying a Condition (must fail)"/>
+      <description value="🔴 **INVALID ON PURPOSE.** Certificate in which an **additional** section (the slicing of `section` is open) cites a `Condition`. Must fail on `certificate-no-assessment-detail`."/>
+      <exampleCanonical value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Composition"/>
+      </extension>
+      <reference>
+        <reference value="Composition/NegativeEamrWithAssessmentDetail"/>
+      </reference>
+      <name value="NEGATIVE — EAMR notification carrying the condition and the SIC instructions (must fail)"/>
+      <description value="🔴 **INVALID ON PURPOSE.** EAMR notification whose fitness assessment&#xA;(`ExampleFitnessClass1Sic`) carries `focus` and `SicInstruction`. Must fail on&#xA;`eamr-no-assessment-detail`."/>
+      <exampleCanonical value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Composition"/>
+      </extension>
+      <reference>
+        <reference value="Composition/NegativeEamrSubsectionCondition"/>
+      </reference>
+      <name value="NEGATIVE — EAMR notification in which a subsection carries a Condition (must fail)"/>
+      <description value="🔴 **INVALID ON PURPOSE.** EAMR notification whose `limitations` section has a **subsection** that cites a `Condition`. Must fail on `eamr-no-assessment-detail`."/>
+      <exampleCanonical value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Questionnaire"/>
+      </extension>
+      <reference>
+        <reference value="Questionnaire/NegativeQuestionnaireCodeAndMark"/>
+      </reference>
+      <name value="NEGATIVE — question both coded and marked as not coded (must fail)"/>
+      <description value="🔴 **INVALID ON PURPOSE.** Question 202 carries an `item.code` AND `ItemCodingStatus`: contradictory, rejected by `item-coded-or-marked-uncoded`. FICTITIOUS DATA."/>
+      <exampleCanonical value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/easa-form-questionnaire"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Questionnaire"/>
+      </extension>
+      <reference>
+        <reference value="Questionnaire/NegativeQuestionnaireNeitherCodeNorMark"/>
+      </reference>
+      <name value="NEGATIVE — question neither coded nor marked as not coded (must fail)"/>
+      <description value="🔴 **INVALID ON PURPOSE.** Question 202 has neither `item.code` nor the `ItemCodingStatus` extension: the invariant `item-coded-or-marked-uncoded` must reject it. FICTITIOUS DATA."/>
+      <exampleCanonical value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/easa-form-questionnaire"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/item-coding-status"/>
+      </reference>
+      <name value="Questionnaire Item Coding Status"/>
+      <description value="Declares that a question has no verified official code: `uncoded`.&#xA;&#xA;To be set on every question that has no `item.code`. The `EasaFormQuestionnaire` profile requires&#xA;one or the other — neither both nor none — on each question that is neither a group nor a&#xA;display."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/item-coding-status-cs"/>
+      </reference>
+      <name value="Questionnaire Item Coding Status (code system)"/>
+      <description value="Closed vocabulary of `ItemCodingStatus`."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/item-coding-status-vs"/>
+      </reference>
+      <name value="Questionnaire Item Coding Status (value set)"/>
+      <description value="A single status: the question has no verified official code."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/regulatory-basis"/>
+      </reference>
+      <name value="Regulatory Basis"/>
+      <description value="Applicable regulatory reference, cited as it is written in the text — for&#xA;example `MED.B.010`, `AMC1 MED.B.025`, `ATCO.MED.B.010`.&#xA;&#xA;⚠️ A free string, on purpose: the four regulations covered do not have the same reference&#xA;syntax, and a closed value set would have to enumerate several hundred articles&#xA;for little gain. 🩺 To be reconsidered if a need for validation arises."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/sic-due-event"/>
+      </reference>
+      <name value="SIC Due Event (code system)"/>
+      <description value="Event-based timing of a SIC instruction. Editor's decision (Medcore SAS), 13 November 2026: a date, an interval, or &quot;at the next revalidation&quot; — these three only."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/sic-due-event-vs"/>
+      </reference>
+      <name value="SIC Due Event (value set)"/>
+      <description value="Event-based timing of a SIC instruction. A single code."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/sic-examination-vs"/>
+      </reference>
+      <name value="SIC Examination (closed list)"/>
+      <description value="Examinations or tests requested by a SIC instruction and **absent from the examination form**.&#xA;&#xA;🔴 **LIST EMPTY ON PURPOSE.** Editor's decision (Medcore SAS), 13 November 2026: the item of the form (201 to&#xA;250) first; otherwise a closed list **that the editor completes**. No code is invented&#xA;here — neither SNOMED CT nor LOINC cited from memory. As long as it is empty, only an item of the&#xA;form is valid."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/sic-examination"/>
+      </reference>
+      <name value="SIC Examination (local, closed list)"/>
+      <description value="Examinations or tests of a SIC instruction that are absent from the examination form.&#xA;&#xA;⚠️ LABEL — **LIST TO BE COMPLETED** by the editor (editor's decision (Medcore SAS), 13 November 2026). No&#xA;concept until that is done."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/sic-instruction"/>
+      </reference>
+      <name value="SIC Instruction"/>
+      <description value="An instruction associated with a **SIC** limitation (specific medical examination(s)): which&#xA;examination or test is requested, and by when. One instance per instruction.&#xA;&#xA;References: the SIC code is defined by **AMC2 MED.B.001(b)(8)**; the instruction is defined by&#xA;**GM1 MED.A.025(a)(4)** — the AME or the AeMC must obtain &quot;details of the specific medical&#xA;condition and any associated instructions&quot; from the *medical assessor of the applicant's&#xA;licensing authority*.&#xA;&#xA;🔑 **Three elements, all closed — no free string.**&#xA;- `limitation`: the SIC code, in `LimitationAnyVS` — the same code as on the certificate,&#xA;  not a second copy of the label;&#xA;- the **examination**: the item number of the examination form (201 to 250) when the item exists,&#xA;  otherwise a code from the `SicExaminationVS` set. Exactly one of the two;&#xA;- the **timing**: a date, an interval, or &quot;at the next revalidation&quot;. These three&#xA;  only, exactly one.&#xA;&#xA;⚠️ **The condition is not carried here**: it is `FitnessAssessment.focus`.&#xA;&#xA;⚠️ **`referral-file` level or complete file only.** Neither the certificate nor the&#xA;EAMR notification carries it — invariants `certificate-no-assessment-detail` and&#xA;`eamr-no-assessment-detail`. The format of the certificate (ARA.MED.130(a)(8)) lists only the&#xA;limitations; neither the condition nor the instruction has an item there.&#xA;&#xA;⚠️ **An instruction that fits no code is not represented here.** This is not&#xA;a defect of this extension: it does not accept a free string. The assessor's&#xA;letter travels as a document, outside this extension."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/sic-interval-unit-vs"/>
+      </reference>
+      <name value="SIC Interval Unit (UCUM)"/>
+      <description value="Units of a timing interval: day, week, month, year — in UCUM."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <page>
+      <nameUrl value="toc.html"/>
+      <title value="Table of Contents"/>
+      <generation value="html"/>
+      <page>
+        <nameUrl value="index.html"/>
+        <title value="Home"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <nameUrl value="scope.html"/>
+        <title value="Scope and regulatory basis"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <nameUrl value="levels.html"/>
+        <title value="Three levels, three recipients"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <nameUrl value="profiles.html"/>
+        <title value="Profiles"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <nameUrl value="terminology.html"/>
+        <title value="Terminology"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <nameUrl value="mapping.html"/>
+        <title value="Examination form items"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <nameUrl value="epl.html"/>
+        <title value="Electronic personnel licence (XVa-XVd)"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <nameUrl value="related-work.html"/>
+        <title value="Related work"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <nameUrl value="sources.html"/>
+        <title value="Sources"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <nameUrl value="version-history.html"/>
+        <title value="Version history"/>
+        <generation value="markdown"/>
+      </page>
+    </page>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/capabilities"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/examples"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/extensions"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/models"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/operations"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/profiles"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/resources"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/vocabulary"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/maps"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/testing"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/history"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="fsh-generated/resources"/>
+    </parameter>
+    <parameter>
+      <code value="path-pages"/>
+      <value value="template/config"/>
+    </parameter>
+    <parameter>
+      <code value="path-pages"/>
+      <value value="input/assets"/>
+    </parameter>
+    <parameter>
+      <code value="path-pages"/>
+      <value value="input/images"/>
+    </parameter>
+    <parameter>
+      <code value="path-tx-cache"/>
+      <value value="input-cache/txcache"/>
+    </parameter>
+  </definition>
+</ImplementationGuide>

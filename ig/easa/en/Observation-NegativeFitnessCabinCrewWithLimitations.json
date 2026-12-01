@@ -1,0 +1,36 @@
+{
+  "resourceType" : "Observation",
+  "id" : "NegativeFitnessCabinCrewWithLimitations",
+  "meta" : {
+    "profile" : ["https://aeromedical-fhir.org/ig/easa/StructureDefinition/fitness-assessment"]
+  },
+  "language" : "en",
+  "text" : {
+    "status" : "extensions",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Observation NegativeFitnessCabinCrewWithLimitations</b></p><a name=\"NegativeFitnessCabinCrewWithLimitations\"> </a><a name=\"hcNegativeFitnessCabinCrewWithLimitations\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-fitness-assessment.html\">Fitness Assessment</a></p></div><p><b>Examination Type</b>: initial</p><p><b>status</b>: Final</p><p><b>code</b>: <span title=\"Codes:{https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section fitness}\">Fitness assessment</span></p><p><b>subject</b>: <a href=\"Patient-ExampleCabinCrew.html\">Lou EXEMPLE-PNC  (no stated gender), DoB: 1995-07-20</a></p><p><b>effective</b>: 2026-06-01</p><p><b>performer</b>: <a href=\"Practitioner-ExampleAME.html\">Camille EXEMPLE (urn:example:ame#AME-XX-00000)</a></p><p><b>value</b>: <span title=\"Codes:{https://aeromedical-fhir.org/ig/easa/CodeSystem/fitness-outcome fit-with-limitations}\">Fit with limitation(s)</span></p></div>"
+  },
+  "extension" : [{
+    "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-examination-type",
+    "valueCode" : "initial"
+  }],
+  "status" : "final",
+  "code" : {
+    "coding" : [{
+      "system" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section",
+      "code" : "fitness"
+    }]
+  },
+  "subject" : {
+    "reference" : "Patient/ExampleCabinCrew"
+  },
+  "effectiveDateTime" : "2026-06-01",
+  "performer" : [{
+    "reference" : "Practitioner/ExampleAME"
+  }],
+  "valueCodeableConcept" : {
+    "coding" : [{
+      "system" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/fitness-outcome",
+      "code" : "fit-with-limitations"
+    }]
+  }
+}

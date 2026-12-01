@@ -1,0 +1,76 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-cabin-crew> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "limitation-cabin-crew"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem limitation-cabin-crew</b></p><a name=\"limitation-cabin-crew\"> </a><a name=\"hclimitation-cabin-crew\"> </a><p>This case-sensitive code system <code>https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-cabin-crew</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">MCL<a name=\"limitation-cabin-crew-MCL\"> </a></td><td>A restriction to operate only in multi-cabin crew operations</td></tr><tr><td style=\"white-space:nowrap\">OAL<a name=\"limitation-cabin-crew-OAL\"> </a></td><td>A restriction to specified aircraft type(s)</td></tr><tr><td style=\"white-space:nowrap\">OOL<a name=\"limitation-cabin-crew-OOL\"> </a></td><td>A restriction to a specified type of operation</td></tr><tr><td style=\"white-space:nowrap\">TML<a name=\"limitation-cabin-crew-TML\"> </a></td><td>A requirement to undergo the next aero-medical examination and assessment at an earlier date than required by MED.C.005(b)</td></tr><tr><td style=\"white-space:nowrap\">SIC<a name=\"limitation-cabin-crew-SIC\"> </a></td><td>A requirement to undergo specific medical examination(s)</td></tr><tr><td style=\"white-space:nowrap\">CVL<a name=\"limitation-cabin-crew-CVL\"> </a></td><td>A requirement for visual correction</td></tr><tr><td style=\"white-space:nowrap\">CCL<a name=\"limitation-cabin-crew-CCL\"> </a></td><td>A requirement for visual correction by means of contact lenses that correct for defective vision</td></tr><tr><td style=\"white-space:nowrap\">HAL<a name=\"limitation-cabin-crew-HAL\"> </a></td><td>A requirement to use hearing aids</td></tr><tr><td style=\"white-space:nowrap\">SSL<a name=\"limitation-cabin-crew-SSL\"> </a></td><td>Special restriction as specified</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-cabin-crew"] ;
+  fhir:CodeSystem.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
+     fhir:Identifier.value [ fhir:value "urn:oid:2.25.337946871179614059502958299119580988825.16.12" ]
+  ] ;
+  fhir:CodeSystem.version [ fhir:value "0.2.0"] ;
+  fhir:CodeSystem.name [ fhir:value "LimitationCabinCrewCS"] ;
+  fhir:CodeSystem.title [ fhir:value "Limitation Codes (cabin crew medical report)"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "false"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-01T22:03:34+00:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.publisher [ fhir:value "Medcore SAS"] ;
+  fhir:CodeSystem.description [ fhir:value "Limitation codes for the cabin crew medical report.\nSource: AMC1 MED.C.035. `MCL` and `OOL` are specific to it; `CVL` too."] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "9"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MCL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "A restriction to operate only in multi-cabin crew operations" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OAL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "A restriction to specified aircraft type(s)" ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OOL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "A restriction to a specified type of operation" ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "TML" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "A requirement to undergo the next aero-medical examination and assessment at an earlier date than required by MED.C.005(b)" ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SIC" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "A requirement to undergo specific medical examination(s)" ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CVL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "A requirement for visual correction" ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CCL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "A requirement for visual correction by means of contact lenses that correct for defective vision" ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HAL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "A requirement to use hearing aids" ]
+  ], [
+     fhir:index 8 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SSL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Special restriction as specified" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-cabin-crew.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

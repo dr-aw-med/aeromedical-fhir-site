@@ -1,0 +1,197 @@
+{
+  "codeSystems" : [{
+    "url" : "http://unitsofmeasure.org",
+    "version" : "3.0.1",
+    "status" : "active",
+    "name" : "UCUM",
+    "title" : "Unified Code for Units of Measure (UCUM)",
+    "description" : "The Unified Code for Units of Measure (UCUM) is a code system intended to include all units of measures being contemporarily used in international science, engineering, and business. The purpose is to facilitate unambiguous electronic communication of quantities together with their units. The focus is on electronic communication, as opposed to communication between humans. A typical application of The Unified Code for Units of Measure are electronic data interchange (EDI) protocols, but there is nothing that prevents it from being used in other types of machine communication.",
+    "oids" : ["2.16.840.1.113883.6.8"],
+    "uses" : {
+    },
+    "ValueSet-sic-interval-unit-vs.html" : "SIC Interval Unit (UCUM)"
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-class",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "AeromedicalClassCS",
+    "title" : "Aeromedical Class (code system)",
+    "description" : "Aeromedical fitness class. Classes 1, 2 and 3: ICAO classes.\nLAPL: specific to the Union, with no ICAO equivalent. `cabin-crew` is not a class of\ncertificate — see `AeromedicalDocumentTypeCS`.",
+    "oids" : ["2.25.337946871179614059502958299119580988825.16.1"],
+    "uses" : {
+    },
+    "ValueSet-aeromedical-class-vs.html" : "Aeromedical Class (value set)"
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-status",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "DocumentStatusCS",
+    "title" : "Aeromedical Document Status (code system)",
+    "description" : "Status of the fitness document. Values taken from ARA.MED.160(b)(2).",
+    "oids" : ["2.25.337946871179614059502958299119580988825.16.3"],
+    "uses" : {
+    },
+    "ValueSet-aeromedical-document-status-vs.html" : "Aeromedical Document Status (value set)"
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-type",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "AeromedicalDocumentTypeCS",
+    "title" : "Aeromedical Document Type (code system)",
+    "description" : "Nature of the fitness document issued. Determined by the class, not chosen.",
+    "oids" : ["2.25.337946871179614059502958299119580988825.16.4"],
+    "uses" : {
+    },
+    "ValueSet-aeromedical-document-type-vs.html" : "Aeromedical Document Type (value set)"
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-examination-type",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "ExaminationTypeCS",
+    "title" : "Aeromedical Examination Type (code system)",
+    "description" : "Nature of the visit that produces the document. An axis distinct from the status.",
+    "oids" : ["2.25.337946871179614059502958299119580988825.16.5"],
+    "uses" : {
+    },
+    "ValueSet-aeromedical-examination-type-vs.html" : "Aeromedical Examination Type (value set)"
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/disclosure-level",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "DisclosureLevelCS",
+    "title" : "Disclosure Level (code system)",
+    "description" : "Disclosure level. Each level has ONE recipient and a content that follows from it.\nIt is the axis that makes the model usable without betraying medical confidentiality: the\nfurther the recipient is from care, the less the document carries.",
+    "oids" : ["2.25.337946871179614059502958299119580988825.16.8"],
+    "uses" : {
+    },
+    "ValueSet-disclosure-level-vs.html" : "Disclosure Level (value set)"
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/fitness-outcome",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "FitnessOutcomeCS",
+    "title" : "Fitness Outcome (code system)",
+    "description" : "Outcome of the fitness assessment. Three outcomes, and referral is one of them.",
+    "oids" : ["2.25.337946871179614059502958299119580988825.16.9"],
+    "uses" : {
+    },
+    "ValueSet-fitness-outcome-vs.html" : "Fitness Outcome (value set)"
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/item-coding-status-cs",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "ItemCodingStatusCS",
+    "title" : "Questionnaire Item Coding Status (code system)",
+    "description" : "Closed vocabulary of `ItemCodingStatus`.",
+    "oids" : ["2.25.337946871179614059502958299119580988825.16.10"],
+    "uses" : {
+    },
+    "ValueSet-item-coding-status-vs.html" : "Questionnaire Item Coding Status (value set)"
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/licence-type",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "LicenceTypeCS",
+    "title" : "Licence or Attestation Type (code system)",
+    "description" : "Licence or attestation held by the applicant or certificate holder. Determines the class required — MED.A.030(c).",
+    "oids" : ["2.25.337946871179614059502958299119580988825.16.11"],
+    "uses" : {
+    },
+    "ValueSet-licence-type-vs.html" : "Licence or Attestation Type (value set)"
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-cabin-crew",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "LimitationCabinCrewCS",
+    "title" : "Limitation Codes (cabin crew medical report)",
+    "description" : "Limitation codes for the cabin crew medical report.\nSource: AMC1 MED.C.035. `MCL` and `OOL` are specific to it; `CVL` too.",
+    "oids" : ["2.25.337946871179614059502958299119580988825.16.12"],
+    "uses" : {
+    },
+    "ValueSet-limitation-any-vs.html" : "Limitation Codes — any regulation",
+    "ValueSet-limitation-cabin-crew-vs.html" : "Limitation Codes — cabin crew medical report"
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-atco-med",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "LimitationPartAtcoMedCS",
+    "title" : "Limitation Codes (Part-ATCO.MED, class 3)",
+    "description" : "Limitation codes for class 3 medical certificates — air traffic controllers.\nSource: AMC2 ATCO.MED.B.001(a), Regulation (EU) 2015/340. A list DISTINCT from that of\npilots: `VXL` and `VXN` are specific to it, the operational codes of pilots (OML,\nOCL, OSL, OPL, ORL, OAL, APL, AHL, VCL) are absent from it, and the labels of the shared\ncodes differ from those of Part-MED.",
+    "oids" : ["2.25.337946871179614059502958299119580988825.16.13"],
+    "uses" : {
+    },
+    "ValueSet-limitation-any-vs.html" : "Limitation Codes — any regulation",
+    "ValueSet-limitation-part-atco-med-vs.html" : "Limitation Codes — Part-ATCO.MED (class 3)"
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "LimitationPartMedCS",
+    "title" : "Limitation Codes (Part-MED, pilots)",
+    "description" : "Limitation codes for pilot medical certificates — classes 1, 2 and LAPL.\nSource: AMC2 MED.B.001(a). The labels are those of the official table, without\nrewording: \"The following abbreviations for limitations codes should be used on\nthe medical certificates as applicable\".",
+    "oids" : ["2.25.337946871179614059502958299119580988825.16.14"],
+    "uses" : {
+    },
+    "ValueSet-limitation-any-vs.html" : "Limitation Codes — any regulation",
+    "ValueSet-limitation-part-med-vs.html" : "Limitation Codes — Part-MED (pilots)"
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-regulation",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "LimitationRegulationCS",
+    "title" : "Limitation Source Regulation (code system)",
+    "description" : "The regulation whose list of limitations is used. Necessary because the same code has different official labels depending on the regulation.",
+    "oids" : ["2.25.337946871179614059502958299119580988825.16.15"],
+    "uses" : {
+    },
+    "ValueSet-limitation-regulation-vs.html" : "Limitation Source Regulation (value set)"
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/sic-due-event",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "SicDueEventCS",
+    "title" : "SIC Due Event (code system)",
+    "description" : "Event-based timing of a SIC instruction. Editor's decision (Medcore SAS), 13 November 2026: a date, an interval, or \"at the next revalidation\" — these three only.",
+    "oids" : ["2.25.337946871179614059502958299119580988825.16.16"],
+    "uses" : {
+    },
+    "ValueSet-sic-due-event-vs.html" : "SIC Due Event (value set)"
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/sic-examination",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "SicExaminationCS",
+    "title" : "SIC Examination (local, closed list)",
+    "description" : "Examinations or tests of a SIC instruction that are absent from the examination form.\n\n⚠️ LABEL — **LIST TO BE COMPLETED** by the editor (editor's decision (Medcore SAS), 13 November 2026). No\nconcept until that is done.",
+    "oids" : ["2.25.337946871179614059502958299119580988825.16.17"],
+    "uses" : {
+    },
+    "ValueSet-sic-examination-vs.html" : "SIC Examination (closed list)"
+  },
+  {
+    "url" : "urn:iso:std:iso:3166",
+    "version" : "1.0.1",
+    "status" : "active",
+    "name" : "ISO3166Part1",
+    "title" : "ISO 3166-1 Codes for the representation of names of countries and their subdivisions — Part 1: Country code",
+    "description" : "ISO 3166-1 establishes codes that represent the current names of countries, dependencies, and other areas of particular geopolitical interest, on the basis of country names obtained from the United Nations.",
+    "oids" : ["1.0.3166.1"],
+    "uses" : {
+    },
+    "http://hl7.org/fhir/R4/valueset-iso3166-1-2.html" : "Iso 3166 Part 1: 2 Letter Codes"
+  }]
+}

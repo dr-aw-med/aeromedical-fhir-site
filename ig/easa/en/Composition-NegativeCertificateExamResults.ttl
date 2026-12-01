@@ -1,0 +1,107 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://aeromedical-fhir.org/ig/easa/Composition/NegativeCertificateExamResults> a fhir:Composition ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "NegativeCertificateExamResults"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document" ;
+       fhir:index -1 ;
+       fhir:link <https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "extensions" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Composition NegativeCertificateExamResults</b></p><a name=\"NegativeCertificateExamResults\"> </a><a name=\"hcNegativeCertificateExamResults\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-aeromedical-document.html\">Aeromedical Document</a></p></div><p><b>Aeromedical Document Type</b>: medical-certificate</p><p><b>Disclosure Level</b>: certificate</p><p><b>Aeromedical Class</b>: class-1</p><blockquote><p><b>Aeromedical Validity</b></p><ul><li>class: class-1</li><li>expiryDate: 2027-04-23</li></ul></blockquote><p><b>status</b>: Final</p><p><b>type</b>: <span title=\"Codes:{https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind aeromedical-document}\">Aeromedical document</span></p><p><b>date</b>: 2026-04-23</p><p><b>author</b>: <a href=\"Practitioner-ExampleAME.html\">Camille EXEMPLE (urn:example:ame#AME-XX-00000)</a></p><p><b>title</b>: NEGATIVE — NegativeCertificateExamResults (must fail)</p><p><b>custodian</b>: <a href=\"Organization-ExampleAuthority.html\">Civil aviation authority (fictitious example) (Licensing authority)</a></p></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index -1 ;
+     fhir:Extension.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document-type" ] ;
+     fhir:Extension.valueCode [ fhir:value "medical-certificate" ]
+  ], [
+     fhir:index -1 ;
+     fhir:Extension.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/disclosure-level" ] ;
+     fhir:Extension.valueCode [ fhir:value "certificate" ]
+  ], [
+     fhir:index -1 ;
+     fhir:Extension.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-class" ] ;
+     fhir:Extension.valueCode [ fhir:value "class-1" ]
+  ], [
+     fhir:index -1 ;
+     fhir:Element.extension [
+       fhir:index -1 ;
+       fhir:Extension.url [ fhir:value "class" ] ;
+       fhir:Extension.valueCode [ fhir:value "class-1" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Extension.url [ fhir:value "expiryDate" ] ;
+       fhir:Extension.valueDate [ fhir:value "2027-04-23"^^xsd:date ]
+     ] ;
+     fhir:Extension.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-validity" ]
+  ] ;
+  fhir:Composition.status [ fhir:value "final"] ;
+  fhir:Composition.type [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind" ] ;
+       fhir:Coding.code [ fhir:value "aeromedical-document" ]
+     ]
+  ] ;
+  fhir:Composition.subject [
+     fhir:link <https://aeromedical-fhir.org/ig/easa/Patient/ExamplePilotClass1> ;
+     fhir:Reference.reference [ fhir:value "Patient/ExamplePilotClass1" ]
+  ] ;
+  fhir:Composition.date [ fhir:value "2026-04-23"^^xsd:date] ;
+  fhir:Composition.author [
+     fhir:index -1 ;
+     fhir:link <https://aeromedical-fhir.org/ig/easa/Practitioner/ExampleAME> ;
+     fhir:Reference.reference [ fhir:value "Practitioner/ExampleAME" ]
+  ] ;
+  fhir:Composition.title [ fhir:value "NEGATIVE — NegativeCertificateExamResults (must fail)"] ;
+  fhir:Composition.custodian [
+     fhir:link <https://aeromedical-fhir.org/ig/easa/Organization/ExampleAuthority> ;
+     fhir:Reference.reference [ fhir:value "Organization/ExampleAuthority" ]
+  ] ;
+  fhir:Composition.section [
+     fhir:index -1 ;
+     fhir:Composition.section.code [
+       fhir:CodeableConcept.coding [
+         fhir:index -1 ;
+         fhir:Coding.system [ fhir:value "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section" ] ;
+         fhir:Coding.code [ fhir:value "fitness" ]
+       ]
+     ] ;
+     fhir:Composition.section.entry [
+       fhir:index -1 ;
+       fhir:link <https://aeromedical-fhir.org/ig/easa/Observation/ExampleFitnessClass1> ;
+       fhir:Reference.reference [ fhir:value "Observation/ExampleFitnessClass1" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:Composition.section.code [
+       fhir:CodeableConcept.coding [
+         fhir:index -1 ;
+         fhir:Coding.system [ fhir:value "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section" ] ;
+         fhir:Coding.code [ fhir:value "exam-results" ]
+       ]
+     ] ;
+     fhir:Composition.section.entry [
+       fhir:index -1 ;
+       fhir:link <https://aeromedical-fhir.org/ig/easa/DiagnosticReport/ExampleExamReport> ;
+       fhir:Reference.reference [ fhir:value "DiagnosticReport/ExampleExamReport" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://aeromedical-fhir.org/ig/easa/Composition/NegativeCertificateExamResults.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

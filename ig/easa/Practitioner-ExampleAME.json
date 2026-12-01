@@ -1,0 +1,39 @@
+{
+  "resourceType" : "Practitioner",
+  "id" : "ExampleAME",
+  "meta" : {
+    "profile" : ["https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-examiner"]
+  },
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Practitioner ExampleAME</b></p><a name=\"ExampleAME\"> </a><a name=\"hcExampleAME\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-aeromedical-examiner.html\">Aeromedical Examiner (AME) or medical assessor</a></p></div><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">Camille EXEMPLE (urn:example:ame#AME-XX-00000)</p><hr/><table class=\"grid\"><tr><td style=\"background-color: #f3f5da\" title=\"Certification, licensure, or training pertaining to the provision of care\">Qualification:</td><td colspan=\"3\"><span title=\"Codes:{https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-role ame}\">Aero-medical examiner (AME)</span><ul><li>Identifier: <code>urn:example:ame</code>/AME-XX-00000</li><li>Valid Period: 2024-01-01 --&gt; 2026-12-31</li><li>Issued By: <a href=\"Organization-ExampleAuthority.html\">Civil aviation authority (fictitious example) (Licensing authority)</a></li></ul></td></tr></table></div>"
+  },
+  "identifier" : [{
+    "system" : "urn:example:ame",
+    "value" : "AME-XX-00000"
+  }],
+  "name" : [{
+    "family" : "EXEMPLE",
+    "given" : ["Camille"],
+    "prefix" : ["Dr"]
+  }],
+  "qualification" : [{
+    "identifier" : [{
+      "system" : "urn:example:ame",
+      "value" : "AME-XX-00000"
+    }],
+    "code" : {
+      "coding" : [{
+        "system" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-role",
+        "code" : "ame"
+      }]
+    },
+    "period" : {
+      "start" : "2024-01-01",
+      "end" : "2026-12-31"
+    },
+    "issuer" : {
+      "reference" : "Organization/ExampleAuthority"
+    }
+  }]
+}

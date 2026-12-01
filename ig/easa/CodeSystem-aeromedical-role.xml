@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="aeromedical-role"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem aeromedical-role</b></p><a name="aeromedical-role"> </a><a name="hcaeromedical-role"> </a><p>This case-sensitive code system <code>https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-role</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">ame<a name="aeromedical-role-ame"> </a></td><td>Aero-medical examiner (AME)</td><td>MED.D.011; ATCO.MED.C.001.</td></tr><tr><td style="white-space:nowrap">aemc-physician<a name="aeromedical-role-aemc-physician"> </a></td><td>AeMC physician</td><td>Physician practising within an aero-medical centre.</td></tr><tr><td style="white-space:nowrap">gmp<a name="aeromedical-role-gmp"> </a></td><td>General medical practitioner (GMP)</td><td>MED.D.035. May issue LAPL certificates depending on national law.</td></tr><tr><td style="white-space:nowrap">ohmp<a name="aeromedical-role-ohmp"> </a></td><td>Occupational health medical practitioner (OHMP)</td><td>MED.D.040. Cabin crew assessments.</td></tr><tr><td style="white-space:nowrap">medical-assessor<a name="aeromedical-role-medical-assessor"> </a></td><td>Medical assessor of the licensing authority</td><td>The term of the text, used 67 times in Part-MED. Receives the class 1 and 2 referrals — MED.A.050(a).</td></tr></table></div>
+  </text>
+  <url value="https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-role"/>
+  <identifier>
+    <system value="urn:ietf:rfc:3986"/>
+    <value value="urn:oid:2.25.337946871179614059502958299119580988825.16.6"/>
+  </identifier>
+  <version value="0.2.0"/>
+  <name value="AeromedicalRoleCS"/>
+  <title value="Aeromedical Role"/>
+  <status value="draft"/>
+  <experimental value="false"/>
+  <date value="2026-12-01T22:03:34+00:00"/>
+  <publisher value="Medcore SAS"/>
+  <description value="Authorised role, for the slice of `Practitioner.qualification`."/>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="5"/>
+  <concept>
+    <code value="ame"/>
+    <display value="Aero-medical examiner (AME)"/>
+    <definition value="MED.D.011; ATCO.MED.C.001."/>
+  </concept>
+  <concept>
+    <code value="aemc-physician"/>
+    <display value="AeMC physician"/>
+    <definition value="Physician practising within an aero-medical centre."/>
+  </concept>
+  <concept>
+    <code value="gmp"/>
+    <display value="General medical practitioner (GMP)"/>
+    <definition value="MED.D.035. May issue LAPL certificates depending on national law."/>
+  </concept>
+  <concept>
+    <code value="ohmp"/>
+    <display value="Occupational health medical practitioner (OHMP)"/>
+    <definition value="MED.D.040. Cabin crew assessments."/>
+  </concept>
+  <concept>
+    <code value="medical-assessor"/>
+    <display value="Medical assessor of the licensing authority"/>
+    <definition value="The term of the text, used 67 times in Part-MED. Receives the class 1 and 2 referrals — MED.A.050(a)."/>
+  </concept>
+</CodeSystem>

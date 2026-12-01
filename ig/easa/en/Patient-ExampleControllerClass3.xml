@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Patient xmlns="http://hl7.org/fhir">
+  <id value="ExampleControllerClass3"/>
+  <meta>
+    <profile value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aircraft-crew-member"/>
+  </meta>
+  <language value="en"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: Patient ExampleControllerClass3</b></p><a name="ExampleControllerClass3"> </a><a name="hcExampleControllerClass3"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-aircraft-crew-member.html">Aircraft Crew Member</a></p></div><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Sacha EXEMPLE-ATCO  (no stated gender), DoB: 1979-11-02 ( License number: XX.ATCO.00000)</p><hr/><table class="grid"><tr><td style="background-color: #f3f5da" title="Licence or attestation held by the applicant or certificate holder. Determines the class required — MED.A.030(c), ATCO.MED.A.030(a), CC.GEN.025(b)(2)."><a href="StructureDefinition-licence-type-ext.html">Licence or Attestation Type</a></td><td colspan="3">ATCO</td></tr></table></div>
+  </text>
+  <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/licence-type-ext">
+    <valueCode value="ATCO"/>
+  </extension>
+  <identifier>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+        <code value="LN"/>
+      </coding>
+    </type>
+    <system value="urn:example:licence"/>
+    <value value="XX.ATCO.00000"/>
+  </identifier>
+  <name>
+    <family value="EXEMPLE-ATCO"/>
+    <given value="Sacha"/>
+  </name>
+  <birthDate value="1979-11-02"/>
+</Patient>
