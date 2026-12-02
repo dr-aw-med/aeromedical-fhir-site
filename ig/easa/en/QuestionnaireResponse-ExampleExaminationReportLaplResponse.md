@@ -1,4 +1,4 @@
-# Example — response to the examination report, LAPL (extract) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
+# Example — response to the examination report, LAPL (extract) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.4.0
 
 ## Example QuestionnaireResponse: Example — response to the examination report, LAPL (extract)
 

@@ -1,4 +1,4 @@
-# Aeromedical Class (code system) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
+# Aeromedical Class (code system) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.4.0
 
 ## CodeSystem: Aeromedical Class (code system) 
 
@@ -23,14 +23,32 @@ This Code system is referenced in the definition of the following value sets:
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:2.25.337946871179614059502958299119580988825.16.1"
   }],
-  "version" : "0.3.0",
+  "version" : "0.4.0",
   "name" : "AeromedicalClassCS",
   "title" : "Aeromedical Class (code system)",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-01T22:33:49+00:00",
+  "date" : "2026-12-02T03:30:22+00:00",
   "publisher" : "Medcore SAS",
+  "contact" : [{
+    "name" : "Medcore SAS",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://aeromedical-fhir.org"
+    },
+    {
+      "system" : "email",
+      "value" : "contact@aeromedical-fhir.org"
+    }]
+  }],
   "description" : "Aeromedical fitness class. Classes 1, 2 and 3: ICAO classes.\nLAPL: specific to the Union, with no ICAO equivalent. `cabin-crew` is not a class of\ncertificate — see `AeromedicalDocumentTypeCS`.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "http://unstats.un.org/unsd/methods/m49/m49.htm",
+      "code" : "150",
+      "display" : "Europe"
+    }]
+  }],
   "caseSensitive" : true,
   "content" : "complete",
   "count" : 5,

@@ -1,4 +1,4 @@
-# Three levels, three recipients - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
+# Three levels, three recipients - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.4.0
 
 ## Three levels, three recipients
 
@@ -14,7 +14,7 @@ A single examination produces different documents depending on **who receives th
 
 #### Level 1 — the EAMR notification
 
-`ARA.MED.160(b)` (**Easy Access Rules for Aircrew**, Regulation (EU) No 1178/2011, Nov 2025, Annex VI (Part-ARA), [https://www.easa.europa.eu/en/downloads/115485/en](https://www.easa.europa.eu/en/downloads/115485/en)) limits the exchange to holders of and applicants for a **class 1** certificate: "For the purposes of medical certification and oversight of applicants for and holders of **class 1** medical certificates…". The certificate data exchanged are, according to `(b)(2)`:
+`ARA.MED.160(b)` (**Easy Access Rules for Aircrew**, Regulation (EU) No 1178/2011, Nov 2026, Annex VI (Part-ARA), [https://www.easa.europa.eu/en/downloads/115485/en](https://www.easa.europa.eu/en/downloads/115485/en)) limits the exchange to holders of and applicants for a **class 1** certificate: "For the purposes of medical certification and oversight of applicants for and holders of **class 1** medical certificates…". The certificate data exchanged are, according to `(b)(2)`:
 
 > "date of the medical examination […] ; dates of issuing and of expiration of the class 1 medical certificate; place of the examination; **status of limitations**; status of that certificate (new, released, suspended or revoked); unique reference number of the medical assessor of the licensing authority; AME or AeMC issuing that certificate and of its competent authority."
 
@@ -30,7 +30,7 @@ Cabin crew do **not** receive a certificate: `MED.C.030` issues them a **cabin c
 
 #### Level 3 — the referral file
 
-`MED.A.050` (**Easy Access Rules for Aircrew**, Regulation (EU) No 1178/2011, Nov 2025, Annex IV (Part-MED), [https://www.easa.europa.eu/en/downloads/115485/en](https://www.easa.europa.eu/en/downloads/115485/en)):
+`MED.A.050` (**Easy Access Rules for Aircrew**, Regulation (EU) No 1178/2011, Nov 2026, Annex IV (Part-MED), [https://www.easa.europa.eu/en/downloads/115485/en](https://www.easa.europa.eu/en/downloads/115485/en)):
 
 > "(a) If an applicant for a class 1 or class 2 medical certificate is referred to the medical assessor of the licensing authority in accordance with point MED.B.001, the AeMC or AME shall transfer the relevant medical documentation to the licensing authority. (b) If an applicant for a LAPL medical certificate is referred to an AME or AeMC in accordance with point MED.B.001, the GMP shall transfer the relevant medical documentation to the AeMC or AME."
 

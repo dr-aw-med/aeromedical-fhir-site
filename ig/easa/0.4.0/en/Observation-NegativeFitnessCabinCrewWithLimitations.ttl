@@ -1,0 +1,60 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://aeromedical-fhir.org/ig/easa/Observation/NegativeFitnessCabinCrewWithLimitations> a fhir:Observation ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "NegativeFitnessCabinCrewWithLimitations"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/fitness-assessment" ;
+       fhir:index -1 ;
+       fhir:link <https://aeromedical-fhir.org/ig/easa/StructureDefinition/fitness-assessment>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "extensions" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Observation NegativeFitnessCabinCrewWithLimitations</b></p><a name=\"NegativeFitnessCabinCrewWithLimitations\"> </a><a name=\"hcNegativeFitnessCabinCrewWithLimitations\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-fitness-assessment.html\">Fitness Assessment</a></p></div><p><b>Examination Type</b>: initial</p><p><b>status</b>: Final</p><p><b>code</b>: <span title=\"Codes:{https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section fitness}\">Fitness assessment</span></p><p><b>subject</b>: <a href=\"Patient-ExampleCabinCrew.html\">Lou EXEMPLE-PNC  (no stated gender), DoB: 1995-07-20</a></p><p><b>effective</b>: 2026-06-01</p><p><b>performer</b>: <a href=\"Practitioner-ExampleAME.html\">Camille EXEMPLE (urn:example:ame#AME-XX-00000)</a></p><p><b>value</b>: <span title=\"Codes:{https://aeromedical-fhir.org/ig/easa/CodeSystem/fitness-outcome fit-with-limitations}\">Fit with limitation(s)</span></p></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index -1 ;
+     fhir:Extension.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-examination-type" ] ;
+     fhir:Extension.valueCode [ fhir:value "initial" ]
+  ] ;
+  fhir:Observation.status [ fhir:value "final"] ;
+  fhir:Observation.code [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section" ] ;
+       fhir:Coding.code [ fhir:value "fitness" ]
+     ]
+  ] ;
+  fhir:Observation.subject [
+     fhir:link <https://aeromedical-fhir.org/ig/easa/Patient/ExampleCabinCrew> ;
+     fhir:Reference.reference [ fhir:value "Patient/ExampleCabinCrew" ]
+  ] ;
+  fhir:Observation.effectiveDateTime [ fhir:value "2026-06-01"^^xsd:date] ;
+  fhir:Observation.performer [
+     fhir:index -1 ;
+     fhir:link <https://aeromedical-fhir.org/ig/easa/Practitioner/ExampleAME> ;
+     fhir:Reference.reference [ fhir:value "Practitioner/ExampleAME" ]
+  ] ;
+  fhir:Observation.valueCodeableConcept [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "https://aeromedical-fhir.org/ig/easa/CodeSystem/fitness-outcome" ] ;
+       fhir:Coding.code [ fhir:value "fit-with-limitations" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://aeromedical-fhir.org/ig/easa/Observation/NegativeFitnessCabinCrewWithLimitations.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

@@ -6,7 +6,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Sources - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0</title>
+    <title>Sources - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.4.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -58,7 +58,11 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED)</span>
             <br/>
-            <span style="display:inline-block;">0.3.0 - ci-build
+            <span style="display:inline-block;">0.4.0 - draft
+
+
+
+  <span title="">150</span>
 
 
             </span>
@@ -154,7 +158,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) - Local Development build (v0.3.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://aeromedical-fhir.org/ig/easa/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">This page is part of the Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) (v0.4.0: Release 1 Draft) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://aeromedical-fhir.org/ig/easa/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Sources</h2>
   
 
@@ -199,6 +203,30 @@ ignored by <code class="language-plaintext highlighter-rouge">grep -n</code> / <
 drifts with the pagination.</li>
 </ol>
 
+<h4 id="revisions-read">Revisions read</h4>
+
+<p>Every reference, quotation and form label of this guide was first read in the revision of November
+2025 (<em>Easy Access Rules for Aircrew</em>) and in the Revision from March 2024 (<em>Easy Access Rules for
+ATCO Licensing</em>), and re-read on 1 December 2026 in the revisions of November 2026 of both documents.</p>
+
+<p>How the re-reading was done: Part-MED compared word by word; Part-ARA (Subpart MED), Part-CC,
+Part-ATCO.MED and Part-ATCO.AR (Section F) checked by targeted comparison of every quotation, of the
+636 form labels and of the 38 limitation codes. The forms of <code class="language-plaintext highlighter-rouge">AMC1 ATCO.AR.F.020</code> were not re-read box
+by box: this guide takes only their item numbering.</p>
+
+<p>Differences found:</p>
+
+<ul>
+  <li><strong>Aircrew: page numbers only.</strong> In addition, <code class="language-plaintext highlighter-rouge">FCL.200</code> now bears a single version ("Applicants for a
+PPL or a GPL shall be at least 17 years old", Regulation (EU) 2025/134), where the revision of
+November 2025 printed the versions applicable before and from 18 February 2026.</li>
+  <li><strong>ATCO.</strong> <code class="language-plaintext highlighter-rouge">ATCO.MED.A.030(a)</code> now bears a single version, that of Regulation (EU) 2023/893, with the
+exception "except when the privileges are exercised in a synthetic training device environment"; it
+is quoted in full on the home page. <code class="language-plaintext highlighter-rouge">AMC1 ATCO.MED.B.001</code> bears two versions (applicable until
+31 December 2028; from 1 January 2029, ED Decision 2026/004/R), which this guide does not quote.
+The 11 limitation codes of <code class="language-plaintext highlighter-rouge">AMC2 ATCO.MED.B.001</code> are unchanged.</li>
+</ul>
+
 <h4 id="the-sources">The sources</h4>
 
 <table>
@@ -215,22 +243,22 @@ drifts with the pagination.</li>
     <tr>
       <td><strong>Part-MED</strong> — Easy Access Rules for Aircrew, Reg. (EU) No 1178/2011, ANNEX IV</td>
       <td>classes 1, 2, LAPL; cabin crew (Subpart C); limitation codes (AMC2 MED.B.001)</td>
-      <td><strong>Nov 2025</strong></td>
-      <td>extracts not published, official sources below (same document as the next line)</td>
+      <td><strong>Nov 2026</strong>; first read in Nov 2025</td>
+      <td>extracts (of Nov 2025) not published, official sources below (same document as the next line)</td>
       <td><code class="language-plaintext highlighter-rouge">49882376c70245fab3f2fa51d42fb711b3f14ee440dbca74a66e8ce78aec90eb</code> <em>(of the extracted text file, not of a PDF)</em></td>
     </tr>
     <tr>
       <td><strong>Easy Access Rules for Aircrew</strong> — Reg. (EU) No 1178/2011, complete document</td>
       <td>common source of the next three lines</td>
-      <td><strong>Nov 2025</strong>, 1869 pages (<code class="language-plaintext highlighter-rouge">pdfinfo</code>); the printed folios read "Page … of 1870". This is the only edition this guide refers to</td>
-      <td>https://www.easa.europa.eu/en/downloads/115485/en — ⚠️ on 1 December 2026 this address serves a later edition (folios "Nov 2026", 2094 pages, SHA-256 <code class="language-plaintext highlighter-rouge">03d9a030c060a5bf26acd0fded68ece9c7e734b26d195589a8d6272d087b7352</code>)</td>
-      <td><code class="language-plaintext highlighter-rouge">96ff0e38e48eba950633a70b056a06d8a60548bf097257aa55c134393d0272b7</code></td>
+      <td><strong>Nov 2026</strong>, 2094 pages (<code class="language-plaintext highlighter-rouge">pdfinfo</code>), folios "Page … of 2094". This is the edition this guide refers to. First read in the edition of Nov 2025 (1869 pages, SHA-256 <code class="language-plaintext highlighter-rouge">96ff0e38e48eba950633a70b056a06d8a60548bf097257aa55c134393d0272b7</code>)</td>
+      <td>https://www.easa.europa.eu/en/downloads/115485/en (served this edition on 1 December 2026)</td>
+      <td><code class="language-plaintext highlighter-rouge">03d9a030c060a5bf26acd0fded68ece9c7e734b26d195589a8d6272d087b7352</code></td>
     </tr>
     <tr>
       <td>↳ <strong>Part-ARA, subpart MED</strong> — ANNEX VI</td>
       <td><code class="language-plaintext highlighter-rouge">ARA.MED.130</code> <strong>format of the certificate</strong> and validity per class (a)(9); <code class="language-plaintext highlighter-rouge">ARA.MED.160</code> EAMR; <code class="language-plaintext highlighter-rouge">ARA.MED.150</code> record-keeping; <code class="language-plaintext highlighter-rouge">ARA.MED.125</code> referral; <strong>AMC1 ARA.MED.135(a) and (b);(c): application and examination forms</strong> (classes 1, 2, 3; LAPL), from which the item numbering comes</td>
       <td>idem</td>
-      <td>idem — extracts not published, official sources below; lines 77284 to 79070 of the complete text, <strong>verified identical</strong> to the PDF above on 9 October 2026</td>
+      <td>idem — extracts not published, official sources below; lines 77284 to 79070 of the complete text of Nov 2025, <strong>verified identical</strong> to the PDF of Nov 2025 on 9 October 2026</td>
       <td>idem</td>
     </tr>
     <tr>
@@ -250,9 +278,9 @@ drifts with the pagination.</li>
     <tr>
       <td><strong>Part-ATCO.MED</strong> — Easy Access Rules for ATCO Licensing, Reg. (EU) 2015/340, ANNEX IV</td>
       <td><strong>class 3</strong>: certificate, validity, referral, limitations (AMC2 ATCO.MED.B.001)</td>
-      <td><strong>Revision from March 2024</strong>, corrected on 8 July 2024</td>
+      <td><strong>Revision from November 2026</strong>, 551 pages. First read in the Revision from March 2024, corrected on 8 July 2024 (702 pages, SHA-256 <code class="language-plaintext highlighter-rouge">3e7233b5f0a611a42c6479ce63b2e30b584f4a70de7c0694f115a801230a34cc</code>)</td>
       <td>PDF: https://www.easa.europa.eu/en/downloads/19632/en · page: https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-air-traffic-controllers-licensing-and</td>
-      <td><code class="language-plaintext highlighter-rouge">3e7233b5f0a611a42c6479ce63b2e30b584f4a70de7c0694f115a801230a34cc</code></td>
+      <td><code class="language-plaintext highlighter-rouge">24cf0d0cef38700da38321903e06ba716a0bf2e793353b3e16227698cad35b04</code></td>
     </tr>
     <tr>
       <td><strong>Part-ATCO.AR, section F</strong> — same document, ANNEX II</td>
@@ -353,11 +381,11 @@ but whoever follows the reference must know where to look.</p>
 
 
 
-          IG © 2026+ Medcore SAS.  
-          Package org.aeromedical-fhir.easa#0.3.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://aeromedical-fhir.org">Medcore SAS</a>.  
+          Package org.aeromedical-fhir.easa#0.4.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-01 22:33:00 +0000">
-    2026-12-01
+  <span title="2026-12-02 03:30:00 +0000">
+    2026-12-02
   </span>
 
           <br/>

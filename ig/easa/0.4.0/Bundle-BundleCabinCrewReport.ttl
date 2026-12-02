@@ -1,0 +1,307 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://aeromedical-fhir.org/ig/easa/Bundle/BundleCabinCrewReport> a fhir:Bundle ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "BundleCabinCrewReport"] ;
+  fhir:Bundle.identifier [
+     fhir:Identifier.system [ fhir:value "urn:example:bundle" ] ;
+     fhir:Identifier.value [ fhir:value "bundle-cabin-crew-report" ]
+  ] ;
+  fhir:Bundle.type [ fhir:value "document"] ;
+  fhir:Bundle.timestamp [ fhir:value "2026-06-01T10:00:00Z"^^xsd:dateTime] ;
+  fhir:Bundle.entry [
+     fhir:index 0 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "http://example.org/fhir/Composition/ExampleCabinCrewReport" ] ;
+     fhir:Bundle.entry.resource <http://example.org/fhir/Composition/ExampleCabinCrewReport>
+  ], [
+     fhir:index 1 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "http://example.org/fhir/Patient/ExampleCabinCrew" ] ;
+     fhir:Bundle.entry.resource <http://example.org/fhir/Patient/ExampleCabinCrew>
+  ], [
+     fhir:index 2 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "http://example.org/fhir/Practitioner/ExampleAME" ] ;
+     fhir:Bundle.entry.resource <http://example.org/fhir/Practitioner/ExampleAME>
+  ], [
+     fhir:index 3 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "http://example.org/fhir/Observation/ExampleFitnessCabinCrew" ] ;
+     fhir:Bundle.entry.resource <http://example.org/fhir/Observation/ExampleFitnessCabinCrew>
+  ] .
+
+<http://example.org/fhir/Composition/ExampleCabinCrewReport> a fhir:Composition ;
+  fhir:Resource.id [ fhir:value "ExampleCabinCrewReport"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document" ;
+       fhir:index 0 ;
+       fhir:link <https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "extensions" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Composition_ExampleCabinCrewReport\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Composition ExampleCabinCrewReport</b></p><a name=\"ExampleCabinCrewReport\"> </a><a name=\"hcExampleCabinCrewReport\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-aeromedical-document.html\">Aeromedical Document</a></p></div><p><b>Aeromedical Document Type</b>: cabin-crew-medical-report</p><p><b>Disclosure Level</b>: certificate</p><p><b>Aeromedical Class</b>: cabin-crew</p><blockquote><p><b>Aeromedical Validity</b></p><ul><li>class: cabin-crew</li><li>expiryDate: 2031-06-01</li></ul></blockquote><blockquote><p><b>Examination Event</b></p><ul><li>state: <span title=\"Codes:{urn:iso:std:iso:3166 FR}\">France</span></li></ul></blockquote><p><b>status</b>: Final</p><p><b>type</b>: <span title=\"Codes:{https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind aeromedical-document}\">Aeromedical document</span></p><p><b>date</b>: 2026-06-01</p><p><b>author</b>: <a href=\"Practitioner-ExampleAME.html\">Camille EXEMPLE (urn:example:ame#AME-XX-00000)</a></p><p><b>title</b>: Cabin crew medical report (fictitious example)</p></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index 0 ;
+     fhir:Extension.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document-type" ] ;
+     fhir:Extension.valueCode [ fhir:value "cabin-crew-medical-report" ]
+  ], [
+     fhir:index 1 ;
+     fhir:Extension.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/disclosure-level" ] ;
+     fhir:Extension.valueCode [ fhir:value "certificate" ]
+  ], [
+     fhir:index 2 ;
+     fhir:Extension.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-class" ] ;
+     fhir:Extension.valueCode [ fhir:value "cabin-crew" ]
+  ], [
+     fhir:index 3 ;
+     fhir:Element.extension [
+       fhir:index 0 ;
+       fhir:Extension.url [ fhir:value "class" ] ;
+       fhir:Extension.valueCode [ fhir:value "cabin-crew" ]
+     ], [
+       fhir:index 1 ;
+       fhir:Extension.url [ fhir:value "expiryDate" ] ;
+       fhir:Extension.valueDate [ fhir:value "2031-06-01"^^xsd:date ]
+     ] ;
+     fhir:Extension.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-validity" ]
+  ], [
+     fhir:index 4 ;
+     fhir:Element.extension [
+       fhir:index 0 ;
+       fhir:Extension.url [ fhir:value "state" ] ;
+       fhir:Extension.valueCodeableConcept [
+         fhir:CodeableConcept.coding [
+           fhir:index 0 ;
+           fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+           fhir:Coding.code [ fhir:value "FR" ] ;
+           fhir:Coding.display [ fhir:value "France" ]
+         ]
+       ]
+     ] ;
+     fhir:Extension.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/examination-event" ]
+  ] ;
+  fhir:Composition.status [ fhir:value "final"] ;
+  fhir:Composition.type [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind" ] ;
+       fhir:Coding.code [ fhir:value "aeromedical-document" ]
+     ]
+  ] ;
+  fhir:Composition.subject [
+     fhir:link <https://aeromedical-fhir.org/ig/easa/Patient/ExampleCabinCrew> ;
+     fhir:Reference.reference [ fhir:value "Patient/ExampleCabinCrew" ]
+  ] ;
+  fhir:Composition.date [ fhir:value "2026-06-01"^^xsd:date] ;
+  fhir:Composition.author [
+     fhir:index 0 ;
+     fhir:link <https://aeromedical-fhir.org/ig/easa/Practitioner/ExampleAME> ;
+     fhir:Reference.reference [ fhir:value "Practitioner/ExampleAME" ]
+  ] ;
+  fhir:Composition.title [ fhir:value "Cabin crew medical report (fictitious example)"] ;
+  fhir:Composition.section [
+     fhir:index 0 ;
+     fhir:Composition.section.code [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section" ] ;
+         fhir:Coding.code [ fhir:value "fitness" ]
+       ]
+     ] ;
+     fhir:Composition.section.entry [
+       fhir:index 0 ;
+       fhir:link <https://aeromedical-fhir.org/ig/easa/Observation/ExampleFitnessCabinCrew> ;
+       fhir:Reference.reference [ fhir:value "Observation/ExampleFitnessCabinCrew" ]
+     ]
+  ], [
+     fhir:index 1 ;
+     fhir:Element.extension [
+       fhir:index 0 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCoding [
+           fhir:Coding.system [ fhir:value "https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-cabin-crew" ] ;
+           fhir:Coding.code [ fhir:value "MCL" ]
+         ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "regulation" ] ;
+         fhir:Extension.valueCode [ fhir:value "med-c" ]
+       ], [
+         fhir:index 2 ;
+         fhir:Extension.url [ fhir:value "text" ] ;
+         fhir:Extension.valueString [ fhir:value "A restriction to operate only in multi-cabin crew operations" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-limitation" ]
+     ] ;
+     fhir:Composition.section.code [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section" ] ;
+         fhir:Coding.code [ fhir:value "limitations" ]
+       ]
+     ] ;
+     fhir:Composition.section.text [
+       fhir:Narrative.status [ fhir:value "generated" ] ;
+       fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\">Limitations: MCL.</div>"
+     ]
+  ] .
+
+<http://example.org/fhir/Patient/ExampleCabinCrew> a fhir:Patient ;
+  fhir:Resource.id [ fhir:value "ExampleCabinCrew"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aircraft-crew-member" ;
+       fhir:index 0 ;
+       fhir:link <https://aeromedical-fhir.org/ig/easa/StructureDefinition/aircraft-crew-member>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Patient_ExampleCabinCrew\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Patient ExampleCabinCrew</b></p><a name=\"ExampleCabinCrew\"> </a><a name=\"hcExampleCabinCrew\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-aircraft-crew-member.html\">Aircraft Crew Member</a></p></div><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">Lou EXEMPLE-PNC  (no stated gender), DoB: 1995-07-20</p><hr/><table class=\"grid\"><tr><td style=\"background-color: #f3f5da\" title=\"The nationality of the patient.\">Patient Nationality:</td><td colspan=\"3\"><ul><li>code: <span title=\"Codes:{urn:iso:std:iso:3166 FR}\">France</span></li></ul></td></tr><tr><td style=\"background-color: #f3f5da\" title=\"Licence or attestation held by the applicant or certificate holder. Determines the class required — MED.A.030(c), ATCO.MED.A.030(a), CC.GEN.025(b)(2).\"><a href=\"StructureDefinition-licence-type-ext.html\">Licence or Attestation Type</a></td><td colspan=\"3\">CCA</td></tr></table></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index 0 ;
+     fhir:Extension.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/licence-type-ext" ] ;
+     fhir:Extension.valueCode [ fhir:value "CCA" ]
+  ], [
+     fhir:index 1 ;
+     fhir:Element.extension [
+       fhir:index 0 ;
+       fhir:Extension.url [ fhir:value "code" ] ;
+       fhir:Extension.valueCodeableConcept [
+         fhir:CodeableConcept.coding [
+           fhir:index 0 ;
+           fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+           fhir:Coding.code [ fhir:value "FR" ] ;
+           fhir:Coding.display [ fhir:value "France" ]
+         ]
+       ]
+     ] ;
+     fhir:Extension.url [ fhir:value "http://hl7.org/fhir/StructureDefinition/patient-nationality" ]
+  ] ;
+  fhir:Patient.name [
+     fhir:index 0 ;
+     fhir:HumanName.family [ fhir:value "EXEMPLE-PNC" ] ;
+     fhir:HumanName.given [
+       fhir:value "Lou" ;
+       fhir:index 0
+     ]
+  ] ;
+  fhir:Patient.birthDate [ fhir:value "1995-07-20"^^xsd:date] .
+
+<http://example.org/fhir/Practitioner/ExampleAME> a fhir:Practitioner ;
+  fhir:Resource.id [ fhir:value "ExampleAME"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-examiner" ;
+       fhir:index 0 ;
+       fhir:link <https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-examiner>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Practitioner_ExampleAME\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Practitioner ExampleAME</b></p><a name=\"ExampleAME\"> </a><a name=\"hcExampleAME\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-aeromedical-examiner.html\">Aeromedical Examiner (AME) or medical assessor</a></p></div><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">Camille EXEMPLE (urn:example:ame#AME-XX-00000)</p><hr/><table class=\"grid\"><tr><td style=\"background-color: #f3f5da\" title=\"Certification, licensure, or training pertaining to the provision of care\">Qualification:</td><td colspan=\"3\"><span title=\"Codes:{https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-role ame}\">Aero-medical examiner (AME)</span><ul><li>Identifier: <code>urn:example:ame</code>/AME-XX-00000</li><li>Valid Period: 2024-01-01 --&gt; 2026-12-31</li><li>Issued By: <a href=\"Organization-ExampleAuthority.html\">Civil aviation authority (fictitious example) (Licensing authority)</a></li></ul></td></tr></table></div>"
+  ] ;
+  fhir:Practitioner.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "urn:example:ame" ] ;
+     fhir:Identifier.value [ fhir:value "AME-XX-00000" ]
+  ] ;
+  fhir:Practitioner.name [
+     fhir:index 0 ;
+     fhir:HumanName.family [ fhir:value "EXEMPLE" ] ;
+     fhir:HumanName.given [
+       fhir:value "Camille" ;
+       fhir:index 0
+     ] ;
+     fhir:HumanName.prefix [
+       fhir:value "Dr" ;
+       fhir:index 0
+     ]
+  ] ;
+  fhir:Practitioner.qualification [
+     fhir:index 0 ;
+     fhir:Practitioner.qualification.identifier [
+       fhir:index 0 ;
+       fhir:Identifier.system [ fhir:value "urn:example:ame" ] ;
+       fhir:Identifier.value [ fhir:value "AME-XX-00000" ]
+     ] ;
+     fhir:Practitioner.qualification.code [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-role" ] ;
+         fhir:Coding.code [ fhir:value "ame" ]
+       ]
+     ] ;
+     fhir:Practitioner.qualification.period [
+       fhir:Period.start [ fhir:value "2024-01-01"^^xsd:date ] ;
+       fhir:Period.end [ fhir:value "2026-12-31"^^xsd:date ]
+     ] ;
+     fhir:Practitioner.qualification.issuer [
+       fhir:link <https://aeromedical-fhir.org/ig/easa/Organization/ExampleAuthority> ;
+       fhir:Reference.reference [ fhir:value "Organization/ExampleAuthority" ]
+     ]
+  ] .
+
+<http://example.org/fhir/Observation/ExampleFitnessCabinCrew> a fhir:Observation ;
+  fhir:Resource.id [ fhir:value "ExampleFitnessCabinCrew"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/fitness-assessment" ;
+       fhir:index 0 ;
+       fhir:link <https://aeromedical-fhir.org/ig/easa/StructureDefinition/fitness-assessment>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "extensions" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Observation_ExampleFitnessCabinCrew\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation ExampleFitnessCabinCrew</b></p><a name=\"ExampleFitnessCabinCrew\"> </a><a name=\"hcExampleFitnessCabinCrew\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-fitness-assessment.html\">Fitness Assessment</a></p></div><p><b>Examination Type</b>: initial</p><p><b>Regulatory Basis</b>: MED.C.005(b)</p><p><b>status</b>: Final</p><p><b>code</b>: <span title=\"Codes:{https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section fitness}\">Fitness assessment</span></p><p><b>subject</b>: <a href=\"Patient-ExampleCabinCrew.html\">Lou EXEMPLE-PNC  (no stated gender), DoB: 1995-07-20</a></p><p><b>effective</b>: 2026-06-01</p><p><b>performer</b>: <a href=\"Practitioner-ExampleAME.html\">Camille EXEMPLE (urn:example:ame#AME-XX-00000)</a></p><p><b>value</b>: <span title=\"Codes:{https://aeromedical-fhir.org/ig/easa/CodeSystem/fitness-outcome fit}\">Fit</span></p></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index 0 ;
+     fhir:Extension.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-examination-type" ] ;
+     fhir:Extension.valueCode [ fhir:value "initial" ]
+  ], [
+     fhir:index 1 ;
+     fhir:Extension.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/regulatory-basis" ] ;
+     fhir:Extension.valueString [ fhir:value "MED.C.005(b)" ]
+  ] ;
+  fhir:Observation.status [ fhir:value "final"] ;
+  fhir:Observation.code [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section" ] ;
+       fhir:Coding.code [ fhir:value "fitness" ]
+     ]
+  ] ;
+  fhir:Observation.subject [
+     fhir:link <https://aeromedical-fhir.org/ig/easa/Patient/ExampleCabinCrew> ;
+     fhir:Reference.reference [ fhir:value "Patient/ExampleCabinCrew" ]
+  ] ;
+  fhir:Observation.effectiveDateTime [ fhir:value "2026-06-01"^^xsd:date] ;
+  fhir:Observation.performer [
+     fhir:index 0 ;
+     fhir:link <https://aeromedical-fhir.org/ig/easa/Practitioner/ExampleAME> ;
+     fhir:Reference.reference [ fhir:value "Practitioner/ExampleAME" ]
+  ] ;
+  fhir:Observation.valueCodeableConcept [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "https://aeromedical-fhir.org/ig/easa/CodeSystem/fitness-outcome" ] ;
+       fhir:Coding.code [ fhir:value "fit" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://aeromedical-fhir.org/ig/easa/Bundle/BundleCabinCrewReport.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

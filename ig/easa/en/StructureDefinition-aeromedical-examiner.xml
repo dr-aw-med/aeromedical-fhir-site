@@ -26,13 +26,31 @@
     <system value="urn:ietf:rfc:3986"/>
     <value value="urn:oid:2.25.337946871179614059502958299119580988825.42.9"/>
   </identifier>
-  <version value="0.3.0"/>
+  <version value="0.4.0"/>
   <name value="AeromedicalExaminer"/>
   <title value="Aeromedical Examiner (AME) or medical assessor"/>
   <status value="draft"/>
-  <date value="2026-12-01T22:33:49+00:00"/>
+  <date value="2026-12-02T03:30:22+00:00"/>
   <publisher value="Medcore SAS"/>
+  <contact>
+    <name value="Medcore SAS"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://aeromedical-fhir.org"/>
+    </telecom>
+    <telecom>
+      <system value="email"/>
+      <value value="contact@aeromedical-fhir.org"/>
+    </telecom>
+  </contact>
   <description value="Physician who conducts the assessment or who issues the document: AME (MED.D.011), physician of an AeMC,&#xA;authorised general medical practitioner (GMP, MED.D.035), occupational health medical practitioner (OHMP, MED.D.040), or&#xA;**medical assessor of the licensing authority** — the term of the text, used 67 times in&#xA;Part-MED.&#xA;&#xA;**No extension for the authorisation.** `Practitioner.qualification` already carries everything&#xA;needed: `code` (what is authorised), `identifier` (the number of the AME&#xA;certificate), `period` (its validity — 3 years at most, MED.D.030) and `issuer` (the competent&#xA;authority). The previous version duplicated it as an extension, hence a second source&#xA;of truth."/>
+  <jurisdiction>
+    <coding>
+      <system value="http://unstats.un.org/unsd/methods/m49/m49.htm"/>
+      <code value="150"/>
+      <display value="Europe"/>
+    </coding>
+  </jurisdiction>
   <fhirVersion value="4.0.1"/>
   <mapping>
     <identity value="v2"/>

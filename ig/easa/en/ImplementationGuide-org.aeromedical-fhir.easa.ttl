@@ -22,13 +22,35 @@
      ]
   ] ;
   fhir:ImplementationGuide.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/ImplementationGuide/org.aeromedical-fhir.easa"] ;
-  fhir:ImplementationGuide.version [ fhir:value "0.3.0"] ;
+  fhir:ImplementationGuide.version [ fhir:value "0.4.0"] ;
   fhir:ImplementationGuide.name [ fhir:value "AeromedicalEU"] ;
   fhir:ImplementationGuide.title [ fhir:value "Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED)"] ;
   fhir:ImplementationGuide.status [ fhir:value "draft"] ;
-  fhir:ImplementationGuide.date [ fhir:value "2026-12-01T22:33:49+00:00"^^xsd:dateTime] ;
+  fhir:ImplementationGuide.date [ fhir:value "2026-12-02T03:30:22+00:00"^^xsd:dateTime] ;
   fhir:ImplementationGuide.publisher [ fhir:value "Medcore SAS"] ;
+  fhir:ImplementationGuide.contact [
+     fhir:index -1 ;
+     fhir:ContactDetail.name [ fhir:value "Medcore SAS" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index -1 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://aeromedical-fhir.org" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ContactPoint.system [ fhir:value "email" ] ;
+       fhir:ContactPoint.value [ fhir:value "contact@aeromedical-fhir.org" ]
+     ]
+  ] ;
   fhir:ImplementationGuide.description [ fhir:value "FHIR profiles, extensions and terminologies for European aeromedical fitness data. Covers classes 1, 2 and 3, the LAPL and the cabin crew medical report. Describes the data that the software of the examining doctor (AME, GMP or OHMP) transmits to the licensing authority or, for the cabin crew medical report, to the competent authority — not the document that the authority then issues."] ;
+  fhir:ImplementationGuide.jurisdiction [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "http://unstats.un.org/unsd/methods/m49/m49.htm" ] ;
+       fhir:Coding.code [ fhir:value "150" ] ;
+       fhir:Coding.display [ fhir:value "Europe" ]
+     ]
+  ] ;
   fhir:ImplementationGuide.packageId [ fhir:value "org.aeromedical-fhir.easa"] ;
   fhir:ImplementationGuide.license [ fhir:value "CC0-1.0"] ;
   fhir:ImplementationGuide.fhirVersion [
@@ -51,20 +73,6 @@
      fhir:ImplementationGuide.dependsOn.version [ fhir:value "7.5.0" ]
   ], [
      fhir:index -1 ;
-     fhir:Element.id [ fhir:value "hl7ext" ] ;
-     fhir:Element.extension [
-       fhir:index -1 ;
-       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment" ] ;
-       fhir:Extension.valueMarkdown [ fhir:value "Automatically added as a dependency - all IGs depend on the HL7 Extension Pack" ]
-     ] ;
-     fhir:ImplementationGuide.dependsOn.uri [
-       fhir:value "http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions" ;
-       fhir:link <http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions>
-     ] ;
-     fhir:ImplementationGuide.dependsOn.packageId [ fhir:value "hl7.fhir.uv.extensions.r4" ] ;
-     fhir:ImplementationGuide.dependsOn.version [ fhir:value "5.4.1" ]
-  ], [
-     fhir:index -1 ;
      fhir:Element.id [ fhir:value "hl7_fhir_uv_ips" ] ;
      fhir:ImplementationGuide.dependsOn.uri [
        fhir:value "http://hl7.org/fhir/uv/ips/ImplementationGuide/hl7.fhir.uv.ips" ;
@@ -80,7 +88,16 @@
        fhir:link <http://hl7.org/fhir/uv/sdc/ImplementationGuide/hl7.fhir.uv.sdc>
      ] ;
      fhir:ImplementationGuide.dependsOn.packageId [ fhir:value "hl7.fhir.uv.sdc" ] ;
-     fhir:ImplementationGuide.dependsOn.version [ fhir:value "3.0.0" ]
+     fhir:ImplementationGuide.dependsOn.version [ fhir:value "4.0.0" ]
+  ], [
+     fhir:index -1 ;
+     fhir:Element.id [ fhir:value "hl7_fhir_uv_extensions_r4" ] ;
+     fhir:ImplementationGuide.dependsOn.uri [
+       fhir:value "http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions" ;
+       fhir:link <http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions>
+     ] ;
+     fhir:ImplementationGuide.dependsOn.packageId [ fhir:value "hl7.fhir.uv.extensions.r4" ] ;
+     fhir:ImplementationGuide.dependsOn.version [ fhir:value "5.4.1" ]
   ], [
      fhir:index -1 ;
      fhir:Element.id [ fhir:value "hl7_fhir_uv_tools_r4" ] ;
@@ -113,7 +130,7 @@
        ], [
          fhir:index -1 ;
          fhir:Extension.url [ fhir:value "value" ] ;
-         fhir:Extension.valueString [ fhir:value "ci-build" ]
+         fhir:Extension.valueString [ fhir:value "draft" ]
        ] ;
        fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
      ], [
@@ -138,6 +155,18 @@
          fhir:index -1 ;
          fhir:Extension.url [ fhir:value "value" ] ;
          fhir:Extension.valueString [ fhir:value "Bundle/BundleNegativeCabinCrewOutcome" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "no-validate" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "Bundle/BundleNegativeCabinCrewTwoCodings" ]
        ] ;
        fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
      ], [
@@ -210,6 +239,18 @@
          fhir:index -1 ;
          fhir:Extension.url [ fhir:value "value" ] ;
          fhir:Extension.valueString [ fhir:value "Bundle/BundleNegativeEamrSubsectionCondition" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "no-validate" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "Composition/NegativeCabinCrewReportTwoCodings" ]
        ] ;
        fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
      ], [
@@ -1114,6 +1155,23 @@
        fhir:Element.extension [
          fhir:index -1 ;
          fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Organization" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://aeromedical-fhir.org/ig/easa/Organization/ExampleAeMC> ;
+         fhir:Reference.reference [ fhir:value "Organization/ExampleAeMC" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Example — aero-medical centre (fictitious)" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Fictitious aero-medical centre (AeMC). FICTITIOUS DATA." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-centre" ;
+         fhir:link <https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-centre>
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
          fhir:Extension.valueString [ fhir:value "Patient" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
@@ -1818,6 +1876,20 @@
          fhir:Extension.valueString [ fhir:value "Bundle" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://aeromedical-fhir.org/ig/easa/Bundle/BundleNegativeCabinCrewTwoCodings> ;
+         fhir:Reference.reference [ fhir:value "Bundle/BundleNegativeCabinCrewTwoCodings" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "NEGATIVE — Bundle: cabin crew report, section code with two codings (must fail)" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "**INVALID ON PURPOSE.** `NegativeCabinCrewReportTwoCodings` with the resources it cites, in a `document` Bundle.\nMust fail on `pnc-outcome-fit-or-unfit`." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Bundle" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
          fhir:link <https://aeromedical-fhir.org/ig/easa/Bundle/BundleNegativeCertificateExamResults> ;
          fhir:Reference.reference [ fhir:value "Bundle/BundleNegativeCertificateExamResults" ]
        ] ;
@@ -1907,6 +1979,23 @@
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "NEGATIVE — cabin crew report whose outcome is \"fit-with-limitations\" (must fail)" ] ;
        fhir:ImplementationGuide.definition.resource.description [ fhir:value "**INVALID ON PURPOSE.** Cabin crew report whose fitness assessment (`NegativeFitnessCabinCrewWithLimitations`)\ncarries `fit-with-limitations`. The text says \"fit or unfit\"; the limitations are a separate element.\nMust fail on `pnc-outcome-fit-or-unfit`." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document" ;
+         fhir:link <https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document>
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Composition" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://aeromedical-fhir.org/ig/easa/Composition/NegativeCabinCrewReportTwoCodings> ;
+         fhir:Reference.reference [ fhir:value "Composition/NegativeCabinCrewReportTwoCodings" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "NEGATIVE — cabin crew report, outcome \"fit-with-limitations\", section code with two codings (must fail)" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "**INVALID ON PURPOSE.** Same defect as `NegativeCabinCrewReportWithLimitedFit`, but the code of the\nfitness section carries **two codings**: the code of this guide and a code of the sending system.\nAn invariant that compares `code.coding.code` to a single value does not see this section and\nlets the report pass. Must fail on `pnc-outcome-fit-or-unfit`." ] ;
        fhir:ImplementationGuide.definition.resource.exampleCanonical [
          fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document" ;
          fhir:link <https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document>

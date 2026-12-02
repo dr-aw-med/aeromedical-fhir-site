@@ -1,0 +1,64 @@
+{
+  "resourceType" : "Composition",
+  "id" : "NegativeCabinCrewReportTwoCodings",
+  "meta" : {
+    "profile" : ["https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"]
+  },
+  "text" : {
+    "status" : "extensions",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Composition NegativeCabinCrewReportTwoCodings</b></p><a name=\"NegativeCabinCrewReportTwoCodings\"> </a><a name=\"hcNegativeCabinCrewReportTwoCodings\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-aeromedical-document.html\">Aeromedical Document</a></p></div><p><b>Aeromedical Document Type</b>: cabin-crew-medical-report</p><p><b>Disclosure Level</b>: certificate</p><p><b>Aeromedical Class</b>: cabin-crew</p><blockquote><p><b>Aeromedical Validity</b></p><ul><li>class: cabin-crew</li><li>expiryDate: 2031-06-01</li></ul></blockquote><p><b>status</b>: Final</p><p><b>type</b>: <span title=\"Codes:{https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind aeromedical-document}\">Aeromedical document</span></p><p><b>date</b>: 2026-06-01</p><p><b>author</b>: <a href=\"Practitioner-ExampleAME.html\">Camille EXEMPLE (urn:example:ame#AME-XX-00000)</a></p><p><b>title</b>: NEGATIVE — cabin crew medical report, two codings on the section code (must fail)</p></div>"
+  },
+  "extension" : [{
+    "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document-type",
+    "valueCode" : "cabin-crew-medical-report"
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/disclosure-level",
+    "valueCode" : "certificate"
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-class",
+    "valueCode" : "cabin-crew"
+  },
+  {
+    "extension" : [{
+      "url" : "class",
+      "valueCode" : "cabin-crew"
+    },
+    {
+      "url" : "expiryDate",
+      "valueDate" : "2031-06-01"
+    }],
+    "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-validity"
+  }],
+  "status" : "final",
+  "type" : {
+    "coding" : [{
+      "system" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind",
+      "code" : "aeromedical-document"
+    }]
+  },
+  "subject" : {
+    "reference" : "Patient/ExampleCabinCrew"
+  },
+  "date" : "2026-06-01",
+  "author" : [{
+    "reference" : "Practitioner/ExampleAME"
+  }],
+  "title" : "NEGATIVE — cabin crew medical report, two codings on the section code (must fail)",
+  "section" : [{
+    "code" : {
+      "coding" : [{
+        "system" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section",
+        "code" : "fitness"
+      },
+      {
+        "system" : "urn:example:section",
+        "code" : "decision"
+      }]
+    },
+    "entry" : [{
+      "reference" : "Observation/NegativeFitnessCabinCrewWithLimitations"
+    }]
+  }]
+}

@@ -1,4 +1,4 @@
-# Example — fitness assessment, class 1, with condition and SIC instructions - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
+# Example — fitness assessment, class 1, with condition and SIC instructions - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.4.0
 
 ## Example Observation: Example — fitness assessment, class 1, with condition and SIC instructions
 

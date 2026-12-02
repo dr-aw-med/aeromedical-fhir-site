@@ -1,7 +1,7 @@
 {
   "codeSystems" : [{
     "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/aeromedical-class-vs",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "AeromedicalClassVS",
     "title" : "Aeromedical Class (value set)",
@@ -12,7 +12,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/aeromedical-document-status-vs",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "DocumentStatusVS",
     "title" : "Aeromedical Document Status (value set)",
@@ -23,7 +23,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/aeromedical-document-type-vs",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "AeromedicalDocumentTypeVS",
     "title" : "Aeromedical Document Type (value set)",
@@ -34,7 +34,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/aeromedical-examination-type-vs",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "ExaminationTypeVS",
     "title" : "Aeromedical Examination Type (value set)",
@@ -45,7 +45,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/disclosure-level-vs",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "DisclosureLevelVS",
     "title" : "Disclosure Level (value set)",
@@ -56,7 +56,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/fitness-outcome-vs",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "FitnessOutcomeVS",
     "title" : "Fitness Outcome (value set)",
@@ -67,7 +67,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/item-coding-status-vs",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "ItemCodingStatusVS",
     "title" : "Questionnaire Item Coding Status (value set)",
@@ -78,7 +78,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/licence-type-vs",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "LicenceTypeVS",
     "title" : "Licence or Attestation Type (value set)",
@@ -89,7 +89,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/limitation-any-vs",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "LimitationAnyVS",
     "title" : "Limitation Codes — any regulation",
@@ -102,7 +102,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/limitation-cabin-crew-vs",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "LimitationCabinCrewVS",
     "title" : "Limitation Codes — cabin crew medical report",
@@ -113,7 +113,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/limitation-part-atco-med-vs",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "LimitationPartAtcoMedVS",
     "title" : "Limitation Codes — Part-ATCO.MED (class 3)",
@@ -124,7 +124,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/limitation-part-med-vs",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "LimitationPartMedVS",
     "title" : "Limitation Codes — Part-MED (pilots)",
@@ -135,7 +135,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/limitation-regulation-vs",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "LimitationRegulationVS",
     "title" : "Limitation Source Regulation (value set)",
@@ -146,7 +146,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/sic-due-event-vs",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "SicDueEventVS",
     "title" : "SIC Due Event (value set)",
@@ -157,7 +157,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/sic-examination-vs",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "SicExaminationVS",
     "title" : "SIC Examination (closed list)",
@@ -168,7 +168,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/sic-interval-unit-vs",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "SicIntervalUnitVS",
     "title" : "SIC Interval Unit (UCUM)",

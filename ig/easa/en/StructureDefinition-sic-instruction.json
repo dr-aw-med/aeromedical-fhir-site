@@ -11,13 +11,31 @@
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:2.25.337946871179614059502958299119580988825.42.24"
   }],
-  "version" : "0.3.0",
+  "version" : "0.4.0",
   "name" : "SicInstruction",
   "title" : "SIC Instruction",
   "status" : "draft",
-  "date" : "2026-12-01T22:33:49+00:00",
+  "date" : "2026-12-02T03:30:22+00:00",
   "publisher" : "Medcore SAS",
+  "contact" : [{
+    "name" : "Medcore SAS",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://aeromedical-fhir.org"
+    },
+    {
+      "system" : "email",
+      "value" : "contact@aeromedical-fhir.org"
+    }]
+  }],
   "description" : "An instruction associated with a **SIC** limitation (specific medical examination(s)): which\nexamination or test is requested, and by when. One instance per instruction.\n\nReferences: the SIC code is defined by **AMC2 MED.B.001(b)(8)**; the instruction is defined by\n**GM1 MED.A.025(a)(4)** — the AME or the AeMC must obtain \"details of the specific medical\ncondition and any associated instructions\" from the *medical assessor of the applicant's\nlicensing authority*.\n\n**Three elements, all closed — no free string.**\n- `limitation`: the SIC code, in `LimitationAnyVS` — the same code as on the certificate,\n  not a second copy of the label;\n- the **examination**: the item number of the examination form (201 to 250) when the item exists,\n  otherwise a code from the `SicExaminationVS` set. Exactly one of the two;\n- the **timing**: a date, an interval, or \"at the next revalidation\". These three\n  only, exactly one.\n\n⚠️ **The condition is not carried here**: it is `FitnessAssessment.focus`.\n\n⚠️ **`referral-file` level or complete file only.** Neither the certificate nor the\nEAMR notification carries it — invariants `certificate-no-assessment-detail` and\n`eamr-no-assessment-detail`. The format of the certificate (ARA.MED.130(a)(8)) lists only the\nlimitations; neither the condition nor the instruction has an item there.\n\n⚠️ **An instruction that fits no code is not represented here.** This is not\na defect of this extension: it does not accept a free string. The assessor's\nletter travels as a document, outside this extension.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "http://unstats.un.org/unsd/methods/m49/m49.htm",
+      "code" : "150",
+      "display" : "Europe"
+    }]
+  }],
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "rim",
@@ -71,7 +89,7 @@
         "key" : "sic-limitation-is-sic",
         "severity" : "error",
         "human" : "The instruction attaches to a SIC limitation, not to another one — GM1 MED.A.025(a)(4).",
-        "expression" : "extension.where(url = 'limitation').value.code = 'SIC'",
+        "expression" : "extension.where(url = 'limitation' and value.code = 'SIC').exists()",
         "source" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/sic-instruction"
       },
       {
@@ -1647,7 +1665,7 @@
         "key" : "sic-limitation-is-sic",
         "severity" : "error",
         "human" : "The instruction attaches to a SIC limitation, not to another one — GM1 MED.A.025(a)(4).",
-        "expression" : "extension.where(url = 'limitation').value.code = 'SIC'",
+        "expression" : "extension.where(url = 'limitation' and value.code = 'SIC').exists()",
         "source" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/sic-instruction"
       },
       {

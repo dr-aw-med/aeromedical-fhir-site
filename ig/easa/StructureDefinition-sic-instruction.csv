@@ -26,7 +26,7 @@ limitations; neither the condition nor the instruction has an item there.
 a defect of this extension: it does not accept a free string. The assessor's
 letter travels as a document, outside this extension.","","","","","","","","","",,,,,"",,,,"Extension",0,*,"ele-1","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
 ext-1:Must have either extensions or value[x], not both {extension.exists() != value.exists()}
-sic-limitation-is-sic:The instruction attaches to a SIC limitation, not to another one — GM1 MED.A.025(a)(4). {extension.where(url = 'limitation').value.code = 'SIC'}
+sic-limitation-is-sic:The instruction attaches to a SIC limitation, not to another one — GM1 MED.A.025(a)(4). {extension.where(url = 'limitation' and value.code = 'SIC').exists()}
 sic-examination-one:The examination is either an item of the form or a code from the closed list: exactly one of the two. {extension.where(url = 'formItem').count() + extension.where(url = 'listedExamination').count() = 1}
 sic-form-item-range:An item number of the examination form is one of the items 201 to 250 that exist: 245 and 246 exist in no form. {extension.where(url = 'formItem').value.empty() or extension.where(url = 'formItem').value.matches('^(20[1-9]|2[1-3][0-9]|24[0-4]|247|248|249|250|236a)$')}
 sic-due-one:The timing is exactly one of: a date, an interval, ""at the next revalidation"". {extension.where(url = 'dueDate').count() + extension.where(url = 'dueInterval').count() + extension.where(url = 'dueEvent').count() = 1}"

@@ -1,4 +1,4 @@
-# Scope and regulatory basis - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
+# Scope and regulatory basis - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.4.0
 
 ## Scope and regulatory basis
 
@@ -30,7 +30,7 @@ Each class covered has its explicit regulatory basis, re-read in the text. The f
 | **3** | **24 months; 12 months having reached the age of 40, ceases to be valid after the holder reaches the age of 41** | `ATCO.MED.A.045(a)(1)`and`(a)(2)` |
 | Cabin crew | **ceiling of 60 months**— "at intervals of**maximum**60 months" | `MED.C.005(b)` |
 
-Class 1, word for word — `MED.A.045(a)(1)` and `(a)(2)`, **Easy Access Rules for Aircrew**, Nov 2025, Annex IV (Part-MED), page 1454 of 1870 ([https://www.easa.europa.eu/en/downloads/115485/en](https://www.easa.europa.eu/en/downloads/115485/en)):
+Class 1, word for word — `MED.A.045(a)(1)` and `(a)(2)`, **Easy Access Rules for Aircrew**, Nov 2026, Annex IV (Part-MED), page 1609 of 2094 ([https://www.easa.europa.eu/en/downloads/115485/en](https://www.easa.europa.eu/en/downloads/115485/en)):
 
 > "(1) Class 1 medical certificates shall be valid for a period of 12 months. (2) By derogation from point (1), the period of validity of class 1 medical certificates shall be 6 months for licence holders who: (i) are engaged in single-pilot commercial air transport operations carrying passengers and have reached the age of 40; (ii) have reached the age of 60."
 

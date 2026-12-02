@@ -1,0 +1,78 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-regulation> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "limitation-regulation"] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem limitation-regulation</b></p><a name=\"limitation-regulation\"> </a><a name=\"hclimitation-regulation\"> </a><p>This case-sensitive code system <code>https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-regulation</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">part-med<a name=\"limitation-regulation-part-med\"> </a></td><td>Part-MED</td><td>AMC2 MED.B.001(a) — classes 1, 2 and LAPL.</td></tr><tr><td style=\"white-space:nowrap\">part-atco-med<a name=\"limitation-regulation-part-atco-med\"> </a></td><td>Part-ATCO.MED</td><td>AMC2 ATCO.MED.B.001(a) — class 3.</td></tr><tr><td style=\"white-space:nowrap\">med-c<a name=\"limitation-regulation-med-c\"> </a></td><td>Part-MED Subpart C</td><td>AMC1 MED.C.035 — cabin crew.</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-regulation"] ;
+  fhir:CodeSystem.identifier [
+     fhir:index -1 ;
+     fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
+     fhir:Identifier.value [ fhir:value "urn:oid:2.25.337946871179614059502958299119580988825.16.15" ]
+  ] ;
+  fhir:CodeSystem.version [ fhir:value "0.4.0"] ;
+  fhir:CodeSystem.name [ fhir:value "LimitationRegulationCS"] ;
+  fhir:CodeSystem.title [ fhir:value "Limitation Source Regulation (code system)"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "false"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T03:29:09+00:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.publisher [ fhir:value "Medcore SAS"] ;
+  fhir:CodeSystem.contact [
+     fhir:index -1 ;
+     fhir:ContactDetail.name [ fhir:value "Medcore SAS" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index -1 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://aeromedical-fhir.org" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ContactPoint.system [ fhir:value "email" ] ;
+       fhir:ContactPoint.value [ fhir:value "contact@aeromedical-fhir.org" ]
+     ]
+  ] ;
+  fhir:CodeSystem.description [ fhir:value "The regulation whose list of limitations is used. Necessary because the same code has different official labels depending on the regulation."] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "http://unstats.un.org/unsd/methods/m49/m49.htm" ] ;
+       fhir:Coding.code [ fhir:value "150" ] ;
+       fhir:Coding.display [ fhir:value "Europe" ]
+     ]
+  ] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "3"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "part-med" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Part-MED" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "AMC2 MED.B.001(a) — classes 1, 2 and LAPL." ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "part-atco-med" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Part-ATCO.MED" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "AMC2 ATCO.MED.B.001(a) — class 3." ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "med-c" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Part-MED Subpart C" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "AMC1 MED.C.035 — cabin crew." ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-regulation.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

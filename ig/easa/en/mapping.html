@@ -6,7 +6,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Examination form items - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0</title>
+    <title>Examination form items - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.4.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -58,7 +58,11 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED)</span>
             <br/>
-            <span style="display:inline-block;">0.3.0 - ci-build
+            <span style="display:inline-block;">0.4.0 - draft
+
+
+
+  <span title="">150</span>
 
 
             </span>
@@ -154,7 +158,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) - Local Development build (v0.3.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://aeromedical-fhir.org/ig/easa/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">This page is part of the Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) (v0.4.0: Release 1 Draft) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://aeromedical-fhir.org/ig/easa/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Examination form items</h2>
   
 
@@ -185,8 +189,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <p>The numbers 201 to 250 are those of the EASA <strong>examination form</strong>, <strong>not</strong> of the Part-MED text. The form is an acceptable means of compliance of <strong>Annex VI (Part-ARA)</strong>:</p>
 
 <ul>
-  <li><strong><code class="language-plaintext highlighter-rouge">AMC1 ARA.MED.135(b);(c)</code> Aero-medical forms</strong>, ED Decision 2025/002/R — <em>Easy Access Rules for Aircrew</em>, Regulation (EU) No 1178/2011, Nov 2025, Annex VI (Part-ARA), <a href="https://www.easa.europa.eu/en/downloads/115485/en">https://www.easa.europa.eu/en/downloads/115485/en</a>. Two forms: "MEDICAL EXAMINATION REPORT FORM FOR CLASS 1,2 &amp; 3 APPLICANTS" and "MEDICAL EXAMINATION REPORT FORM FOR LAPL APPLICANTS", followed by <strong>a single</strong> set of completion instructions;</li>
-  <li>on the controller side, <strong><code class="language-plaintext highlighter-rouge">AMC1 ATCO.AR.F.020</code> Aero-medical forms</strong> — <em>Easy Access Rules for ATCO Licensing</em>, Regulation (EU) 2015/340, Revision from March 2024, Annex II (Part-ATCO.AR), <a href="https://www.easa.europa.eu/en/downloads/19632/en">https://www.easa.europa.eu/en/downloads/19632/en</a>; form "AERO-MEDICAL EXAMINATION REPORT FORM FOR CLASS 1, CLASS 2 &amp; CLASS 3 APPLICANTS".</li>
+  <li><strong><code class="language-plaintext highlighter-rouge">AMC1 ARA.MED.135(b);(c)</code> Aero-medical forms</strong>, ED Decision 2025/002/R — <em>Easy Access Rules for Aircrew</em>, Regulation (EU) No 1178/2011, Nov 2026, Annex VI (Part-ARA), <a href="https://www.easa.europa.eu/en/downloads/115485/en">https://www.easa.europa.eu/en/downloads/115485/en</a>. Two forms: "MEDICAL EXAMINATION REPORT FORM FOR CLASS 1,2 &amp; 3 APPLICANTS" and "MEDICAL EXAMINATION REPORT FORM FOR LAPL APPLICANTS", followed by <strong>a single</strong> set of completion instructions;</li>
+  <li>on the controller side, <strong><code class="language-plaintext highlighter-rouge">AMC1 ATCO.AR.F.020</code> Aero-medical forms</strong> — <em>Easy Access Rules for ATCO Licensing</em>, Regulation (EU) 2015/340, Revision from November 2026, Annex II (Part-ATCO.AR), <a href="https://www.easa.europa.eu/en/downloads/19632/en">https://www.easa.europa.eu/en/downloads/19632/en</a>; form "AERO-MEDICAL EXAMINATION REPORT FORM FOR CLASS 1, CLASS 2 &amp; CLASS 3 APPLICANTS".</li>
 </ul>
 
 <h4 id="is-the-form-common-verified-on-part-ara-the-numbering-yes-the-content-almost">Is the form common? Verified on Part-ARA: the numbering yes, the content almost</h4>
@@ -244,7 +248,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h4 id="the-items-one-per-line">The items, one per line</h4>
 
-<p>The second column is the <strong>official completion instruction</strong>, quoted (truncated with "…" beyond two lines) from the instructions for completion of <code class="language-plaintext highlighter-rouge">AMC1 ARA.MED.135(b);(c)</code> (<em>Easy Access Rules for Aircrew</em>, Regulation (EU) No 1178/2011, Nov 2025, Annex VI (Part-ARA), <a href="https://www.easa.europa.eu/en/downloads/115485/en">https://www.easa.europa.eu/en/downloads/115485/en</a>). The last column is the target in this guide.</p>
+<p>The second column is the <strong>official completion instruction</strong>, quoted (truncated with "…" beyond two lines) from the instructions for completion of <code class="language-plaintext highlighter-rouge">AMC1 ARA.MED.135(b);(c)</code> (<em>Easy Access Rules for Aircrew</em>, Regulation (EU) No 1178/2011, Nov 2026, Annex VI (Part-ARA), <a href="https://www.easa.europa.eu/en/downloads/115485/en">https://www.easa.europa.eu/en/downloads/115485/en</a>). The last column is the target in this guide.</p>
 
 <!-- GÉNÉRÉ:items — ne pas éditer à la main : python3 scripts/generer_pages.py --ecrire -->
 <p>| item | official instruction | target in this guide |
@@ -300,7 +304,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <ol>
   <li><strong>Ophthalmology and otorhinolaryngology reports.</strong> The instructions say that, if an otorhinolaryngology report is attached, 209, 210, 211 and 234 may be omitted; if an ophthalmology report is attached, 212, 213, 214 and 229 to 233. These reports have their own forms (<code class="language-plaintext highlighter-rouge">GM1 ARA.MED.135(b);(c)</code>), <strong>not modelled at this lot</strong>.</li>
-  <li><strong>201: four boxes on the form, three categories in the instructions. Settled on 25 November 2026.</strong> The laid-out form (AMC1 ARA.MED.135(b);(c), <em>Easy Access Rules for Aircrew</em>, Nov 2025, page 1686 of 1870; the LAPL form, page 1687) bears four boxes: "Initial", "Revalidation", "Renewal", "Special referral" (the ATCO form: "Referral", <code class="language-plaintext highlighter-rouge">AMC1 ATCO.AR.F.020</code>). "Extended Renewal/Revalidation" does <strong>not</strong> appear in the form: it is only in the completion instructions (page 1689 of 1870), which describe "Initial", "Renewal/Revalidation" and "Extended Renewal/Revalidation". The Questionnaires reproduce exactly the four boxes; <code class="language-plaintext highlighter-rouge">ExaminationTypeCS</code> carries <code class="language-plaintext highlighter-rouge">initial</code>, <code class="language-plaintext highlighter-rouge">revalidation</code>, <code class="language-plaintext highlighter-rouge">renewal</code>, <code class="language-plaintext highlighter-rouge">special-referral</code>. The text does not define "Special referral" for the general examination; the only definition found is that of the ophthalmology instructions ("NON-ROUTINE examination for assessment of an ophthalmological symptom or finding"). The evidence is kept in the source repository and is not published.</li>
+  <li><strong>201: four boxes on the form, three categories in the instructions. Settled on 25 November 2026.</strong> The laid-out form (AMC1 ARA.MED.135(b);(c), <em>Easy Access Rules for Aircrew</em>, Nov 2026, page 1856 of 2094; the LAPL form, page 1857) bears four boxes: "Initial", "Revalidation", "Renewal", "Special referral" (the ATCO form: "Referral", <code class="language-plaintext highlighter-rouge">AMC1 ATCO.AR.F.020</code>). "Extended Renewal/Revalidation" does <strong>not</strong> appear in the form: it is only in the completion instructions (page 1859 of 2094), which describe "Initial", "Renewal/Revalidation" and "Extended Renewal/Revalidation". The Questionnaires reproduce exactly the four boxes; <code class="language-plaintext highlighter-rouge">ExaminationTypeCS</code> carries <code class="language-plaintext highlighter-rouge">initial</code>, <code class="language-plaintext highlighter-rouge">revalidation</code>, <code class="language-plaintext highlighter-rouge">renewal</code>, <code class="language-plaintext highlighter-rouge">special-referral</code>. The text does not define "Special referral" for the general examination; the only definition found is that of the ophthalmology instructions ("NON-ROUTINE examination for assessment of an ophthalmological symptom or finding"). The evidence is kept in the source repository and is not published.</li>
   <li><strong>228 and 248 are free text</strong> by construction of the form. The model keeps 248 as the single place for the limitation <strong>codes</strong> (<code class="language-plaintext highlighter-rouge">limitations</code> section); the comment remains text, flagged as such.</li>
   <li><strong>247 carries more than an outcome</strong>: a recommendation <strong>per class</strong> ("fit for a lower class of medical certificate (e.g. class 2), but also be deferred or recommended as unfit for a higher class", say the instructions), the Part-MED references in case of unfitness, the reason for and the recipient of a referral. The model carries the outcome and the validity per class; <strong>the reason for and the recipient of a referral are not yet modelled</strong>.</li>
 </ol>
@@ -330,11 +334,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
 
-          IG © 2026+ Medcore SAS.  
-          Package org.aeromedical-fhir.easa#0.3.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://aeromedical-fhir.org">Medcore SAS</a>.  
+          Package org.aeromedical-fhir.easa#0.4.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-01 22:33:00 +0000">
-    2026-12-01
+  <span title="2026-12-02 03:30:00 +0000">
+    2026-12-02
   </span>
 
           <br/>

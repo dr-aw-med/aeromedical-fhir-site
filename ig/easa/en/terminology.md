@@ -1,4 +1,4 @@
-# Terminology - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
+# Terminology - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.4.0
 
 ## Terminology
 
@@ -6,7 +6,21 @@
 
 > The tables on this page are **generated** from the resources produced by SUSHI (`scripts/generer_pages.py`), at lot 2.
 
-**No LOINC, SNOMED CT or ICD code is used at this lot**, and this is deliberate: a code from an external terminology is cited as **read** in that terminology, with its version, never from memory. The codes below are **local** to this guide, and each carries its regulatory basis in its definition.
+**External codes: seven LOINC codes and two SNOMED CT codes, carried by the questionnaires.** The three blood pressure codes also appear in the examination example. No ICD code is used.
+
+| | | | |
+| :--- | :--- | :--- | :--- |
+| LOINC | `8302-2` | Body height | code: FHIR R4 (4.0.1), value set`observation-vitalsignresult`; label: SDC 4.0.0 |
+| LOINC | `29463-7` | Body weight | FHIR R4 (4.0.1), value set`observation-vitalsignresult` |
+| LOINC | `85354-9` | Blood pressure panel with all children optional | FHIR R4 (4.0.1), blood pressure profile |
+| LOINC | `8480-6` | Systolic blood pressure | FHIR R4 (4.0.1), blood pressure profile |
+| LOINC | `8462-4` | Diastolic blood pressure | FHIR R4 (4.0.1), blood pressure profile |
+| LOINC | `8867-4` | Heart rate | FHIR R4 (4.0.1), value set`observation-vitalsignresult` |
+| LOINC | `72166-2` | Tobacco smoking status | IPS 2.0.1,`Observation-tobaccouse` |
+| SNOMED CT | `27171005` | Urinalysis | terminology server of the French Agence du Numérique en Santé, International Edition 20261101, 17 November 2026 |
+| SNOMED CT | `29303009` | Electrocardiographic procedure | idem |
+
+A code from an external terminology is written only once **read** at a source, never from memory; a question for which no code was read is marked as not coded. All the other codes of this guide, listed below, are **local**, and each carries its regulatory basis in its definition.
 
 #### Code systems
 

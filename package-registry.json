@@ -1,0 +1,21 @@
+{
+  "packages" : [{
+    "path" : "ig/easa/package-list.json",
+    "package-id" : "org.aeromedical-fhir.easa",
+    "title" : "Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED)",
+    "canonical" : "https://aeromedical-fhir.org/ig/easa",
+    "category" : "Administration",
+    "ci-build" : "https://build.fhir.org/ig/aeromedical-fhir/ig-easa",
+    "version-count" : 1,
+    "latest" : {
+      "version" : "0.4.0",
+      "date" : "2026-12-02",
+      "path" : "https://aeromedical-fhir.org/ig/easa/0.4.0"
+    },
+    "milestone" : {
+      "version" : "0.4.0",
+      "date" : "2026-12-02",
+      "path" : "https://aeromedical-fhir.org/ig/easa/0.4.0"
+    }
+  }]
+}

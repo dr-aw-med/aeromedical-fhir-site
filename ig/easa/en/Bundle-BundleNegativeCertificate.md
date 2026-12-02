@@ -1,4 +1,4 @@
-# NEGATIVE — Bundle: certificate carrying the condition and the SIC instructions (must fail) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
+# NEGATIVE — Bundle: certificate carrying the condition and the SIC instructions (must fail) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.4.0
 
 ## Example Bundle: NEGATIVE — Bundle: certificate carrying the condition and the SIC instructions (must fail)
 

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:fhir="http://hl7.org/fhir/feed" version="2.0">
+  <channel>
+    <title>Aeromedical FHIR publications</title>
+    <description>FHIR implementation guides published by Medcore SAS on aeromedical-fhir.org</description>
+    <link>https://aeromedical-fhir.org/publication-feed.xml</link>
+    <generator>HL7 FHIR IG Publisher (publication run in continuous integration)</generator>
+    <lastBuildDate>Wed, 02 Dec 2026 03:29:09 +0000</lastBuildDate>
+    <atom:link href="https://aeromedical-fhir.org/publication-feed.xml" rel="self" type="application/rss+xml"/>
+    <pubDate>Wed, 02 Dec 2026 03:29:09 +0000</pubDate>
+    <language>en</language>
+    <ttl>600</ttl>
+  
+    <item>
+      <title>Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) version 0.4.0</title>
+      <description>First versioned publication of the draft.</description>
+      <link>https://aeromedical-fhir.org/ig/easa/0.4.0/index.html</link>
+      <guid isPermaLink="true">https://aeromedical-fhir.org/ig/easa/0.4.0/index.html</guid>
+      <dc:creator>Medcore SAS</dc:creator>
+      <fhir:version>4.0.1</fhir:version>
+      <fhir:kind>IG</fhir:kind>
+      <pubDate>Wed, 02 Dec 2026 03:29:09 +0000</pubDate>
+      <fhir:details>Publication run at 02/12/2026 by runner using Version 3.0.8 (Git# 98a48c0ec0e0). Built 2026-11-27T08:17:08.703Z (4 days old) source id Unknown (todo)</fhir:details>
+    </item></channel>
+</rss>

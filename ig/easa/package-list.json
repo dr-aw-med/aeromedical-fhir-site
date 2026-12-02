@@ -1,0 +1,24 @@
+{
+  "list" : [{
+    "version" : "current",
+    "path" : "https://build.fhir.org/ig/aeromedical-fhir/ig-easa",
+    "status" : "ci-build",
+    "sequence" : "ci-build",
+    "desc" : "Continuous Integration Build (latest in version control) - Content subject to frequent changes"
+  },
+  {
+    "version" : "0.4.0",
+    "path" : "https://aeromedical-fhir.org/ig/easa/0.4.0",
+    "status" : "draft",
+    "sequence" : "Release 1",
+    "fhirversion" : "4.0.1",
+    "date" : "2026-12-02",
+    "current" : true,
+    "desc" : "First versioned publication of the draft."
+  }],
+  "package-id" : "org.aeromedical-fhir.easa",
+  "canonical" : "https://aeromedical-fhir.org/ig/easa",
+  "title" : "Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED)",
+  "category" : "Administration",
+  "introduction" : "FHIR profiles, extensions and terminologies for European aeromedical fitness data: classes 1, 2 and 3, the LAPL and the cabin crew medical report. Draft: not official, not endorsed by any authority."
+}

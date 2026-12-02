@@ -1,0 +1,52 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "aeromedical-document-kind",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem aeromedical-document-kind</b></p><a name=\"aeromedical-document-kind\"> </a><a name=\"hcaeromedical-document-kind\"> </a><p>This case-sensitive code system <code>https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">aeromedical-document<a name=\"aeromedical-document-kind-aeromedical-document\"> </a></td><td>Aeromedical document</td><td>Aeromedical fitness document.</td></tr><tr><td style=\"white-space:nowrap\">aeromedical-exam-report<a name=\"aeromedical-document-kind-aeromedical-exam-report\"> </a></td><td>Aeromedical examination report</td><td>Aero-medical examination report.</td></tr></table></div>"
+  },
+  "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind",
+  "identifier" : [{
+    "system" : "urn:ietf:rfc:3986",
+    "value" : "urn:oid:2.25.337946871179614059502958299119580988825.16.2"
+  }],
+  "version" : "0.4.0",
+  "name" : "AeromedicalDocumentKindCS",
+  "title" : "Aeromedical Document Kind (local codes)",
+  "status" : "draft",
+  "experimental" : false,
+  "date" : "2026-12-02T03:29:09+00:00",
+  "publisher" : "Medcore SAS",
+  "contact" : [{
+    "name" : "Medcore SAS",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://aeromedical-fhir.org"
+    },
+    {
+      "system" : "email",
+      "value" : "contact@aeromedical-fhir.org"
+    }]
+  }],
+  "description" : "LOCAL codes for the type of the document resources.\n\n⚠️ **Set pending verification, not by preference.** LOINC `18842-5` \"Discharge summary\"\n(document type) and `51848-0` \"Assessment note\" (examination report) were used without\nverification. Replacing a wrong code with another code cited from memory would be the same\ndefect. This is recorded as an open question.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "http://unstats.un.org/unsd/methods/m49/m49.htm",
+      "code" : "150",
+      "display" : "Europe"
+    }]
+  }],
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 2,
+  "concept" : [{
+    "code" : "aeromedical-document",
+    "display" : "Aeromedical document",
+    "definition" : "Aeromedical fitness document."
+  },
+  {
+    "code" : "aeromedical-exam-report",
+    "display" : "Aeromedical examination report",
+    "definition" : "Aero-medical examination report."
+  }]
+}

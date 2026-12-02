@@ -26,8 +26,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.141"],
     "uses" : {
     },
-    "StructureDefinition-aeromedical-observation.html" : "Aeromedical Observation",
-    "StructureDefinition-fitness-assessment.html" : "Fitness Assessment"
+    "StructureDefinition-fitness-assessment.html" : "Fitness Assessment",
+    "StructureDefinition-aeromedical-observation.html" : "Aeromedical Observation"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/clinical-findings",
@@ -98,8 +98,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.5"],
     "uses" : {
     },
-    "StructureDefinition-aeromedical-observation.html" : "Aeromedical Observation",
-    "StructureDefinition-fitness-assessment.html" : "Fitness Assessment"
+    "StructureDefinition-fitness-assessment.html" : "Fitness Assessment",
+    "StructureDefinition-aeromedical-observation.html" : "Aeromedical Observation"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/diagnostic-report-status",
@@ -223,8 +223,8 @@
     "systems" : ["urn:iso:std:iso:3166"],
     "uses" : {
     },
-    "StructureDefinition-examination-event.html" : "Examination Event",
-    "StructureDefinition-aircraft-crew-member.html" : "Aircraft Crew Member"
+    "StructureDefinition-aircraft-crew-member.html" : "Aircraft Crew Member",
+    "StructureDefinition-examination-event.html" : "Examination Event"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/item-type",
@@ -268,15 +268,15 @@
     "sources" : ["2.16.840.1.113883.4.642.3.20"],
     "uses" : {
     },
-    "StructureDefinition-aeromedical-observation.html" : "Aeromedical Observation",
     "StructureDefinition-aviation-authority.html" : "Competent or licensing authority",
-    "StructureDefinition-aeromedical-document.html" : "Aeromedical Document",
     "StructureDefinition-aircraft-crew-member.html" : "Aircraft Crew Member",
-    "StructureDefinition-easa-form-questionnaire.html" : "EASA Form Questionnaire",
-    "StructureDefinition-aeromedical-examiner.html" : "Aeromedical Examiner (AME) or medical assessor",
-    "StructureDefinition-fitness-assessment.html" : "Fitness Assessment",
+    "StructureDefinition-aeromedical-document.html" : "Aeromedical Document",
     "StructureDefinition-aeromedical-centre.html" : "Aeromedical Centre (AeMC)",
-    "StructureDefinition-aeromedical-exam-report.html" : "Aeromedical Examination Report"
+    "StructureDefinition-aeromedical-exam-report.html" : "Aeromedical Examination Report",
+    "StructureDefinition-aeromedical-examiner.html" : "Aeromedical Examiner (AME) or medical assessor",
+    "StructureDefinition-easa-form-questionnaire.html" : "EASA Form Questionnaire",
+    "StructureDefinition-fitness-assessment.html" : "Fitness Assessment",
+    "StructureDefinition-aeromedical-observation.html" : "Aeromedical Observation"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/link-type",
@@ -376,8 +376,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.403"],
     "uses" : {
     },
-    "StructureDefinition-aeromedical-observation.html" : "Aeromedical Observation",
-    "StructureDefinition-fitness-assessment.html" : "Fitness Assessment"
+    "StructureDefinition-fitness-assessment.html" : "Fitness Assessment",
+    "StructureDefinition-aeromedical-observation.html" : "Aeromedical Observation"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/observation-codes",
@@ -391,8 +391,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.396"],
     "uses" : {
     },
-    "StructureDefinition-aeromedical-observation.html" : "Aeromedical Observation",
-    "StructureDefinition-fitness-assessment.html" : "Fitness Assessment"
+    "StructureDefinition-fitness-assessment.html" : "Fitness Assessment",
+    "StructureDefinition-aeromedical-observation.html" : "Aeromedical Observation"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/observation-interpretation",
@@ -406,8 +406,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.399"],
     "uses" : {
     },
-    "StructureDefinition-aeromedical-observation.html" : "Aeromedical Observation",
-    "StructureDefinition-fitness-assessment.html" : "Fitness Assessment"
+    "StructureDefinition-fitness-assessment.html" : "Fitness Assessment",
+    "StructureDefinition-aeromedical-observation.html" : "Aeromedical Observation"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/observation-methods",
@@ -421,8 +421,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.395"],
     "uses" : {
     },
-    "StructureDefinition-aeromedical-observation.html" : "Aeromedical Observation",
-    "StructureDefinition-fitness-assessment.html" : "Fitness Assessment"
+    "StructureDefinition-fitness-assessment.html" : "Fitness Assessment",
+    "StructureDefinition-aeromedical-observation.html" : "Aeromedical Observation"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/observation-status",
@@ -436,8 +436,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.400"],
     "uses" : {
     },
-    "StructureDefinition-aeromedical-observation.html" : "Aeromedical Observation",
-    "StructureDefinition-fitness-assessment.html" : "Fitness Assessment"
+    "StructureDefinition-fitness-assessment.html" : "Fitness Assessment",
+    "StructureDefinition-aeromedical-observation.html" : "Aeromedical Observation"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/organization-type",
@@ -565,8 +565,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.407"],
     "uses" : {
     },
-    "StructureDefinition-aeromedical-observation.html" : "Aeromedical Observation",
-    "StructureDefinition-fitness-assessment.html" : "Fitness Assessment"
+    "StructureDefinition-fitness-assessment.html" : "Fitness Assessment",
+    "StructureDefinition-aeromedical-observation.html" : "Aeromedical Observation"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/referencerange-meaning",
@@ -580,8 +580,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.397"],
     "uses" : {
     },
-    "StructureDefinition-aeromedical-observation.html" : "Aeromedical Observation",
-    "StructureDefinition-fitness-assessment.html" : "Fitness Assessment"
+    "StructureDefinition-fitness-assessment.html" : "Fitness Assessment",
+    "StructureDefinition-aeromedical-observation.html" : "Aeromedical Observation"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/report-codes",
@@ -651,7 +651,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/aeromedical-class-vs",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "AeromedicalClassVS",
     "title" : "Aeromedical Class (value set)",
@@ -666,7 +666,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/aeromedical-document-status-vs",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "DocumentStatusVS",
     "title" : "Aeromedical Document Status (value set)",
@@ -680,7 +680,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/aeromedical-document-type-vs",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "AeromedicalDocumentTypeVS",
     "title" : "Aeromedical Document Type (value set)",
@@ -694,7 +694,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/aeromedical-examination-type-vs",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "ExaminationTypeVS",
     "title" : "Aeromedical Examination Type (value set)",
@@ -708,7 +708,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/disclosure-level-vs",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "DisclosureLevelVS",
     "title" : "Disclosure Level (value set)",
@@ -722,7 +722,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/fitness-outcome-vs",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "FitnessOutcomeVS",
     "title" : "Fitness Outcome (value set)",
@@ -736,7 +736,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/item-coding-status-vs",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "ItemCodingStatusVS",
     "title" : "Questionnaire Item Coding Status (value set)",
@@ -750,7 +750,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/licence-type-vs",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "LicenceTypeVS",
     "title" : "Licence or Attestation Type (value set)",
@@ -764,7 +764,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/limitation-any-vs",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "LimitationAnyVS",
     "title" : "Limitation Codes — any regulation",
@@ -781,7 +781,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/limitation-cabin-crew-vs",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "LimitationCabinCrewVS",
     "title" : "Limitation Codes — cabin crew medical report",
@@ -795,7 +795,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/limitation-part-atco-med-vs",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "LimitationPartAtcoMedVS",
     "title" : "Limitation Codes — Part-ATCO.MED (class 3)",
@@ -806,7 +806,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/limitation-part-med-vs",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "LimitationPartMedVS",
     "title" : "Limitation Codes — Part-MED (pilots)",
@@ -817,7 +817,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/limitation-regulation-vs",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "LimitationRegulationVS",
     "title" : "Limitation Source Regulation (value set)",
@@ -831,7 +831,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/sic-due-event-vs",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "SicDueEventVS",
     "title" : "SIC Due Event (value set)",
@@ -845,7 +845,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/sic-examination-vs",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "SicExaminationVS",
     "title" : "SIC Examination (closed list)",
@@ -859,7 +859,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/sic-interval-unit-vs",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "SicIntervalUnitVS",
     "title" : "SIC Interval Unit (UCUM)",

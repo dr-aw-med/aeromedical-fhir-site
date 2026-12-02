@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="fitness-outcome"/>
+  <language value="en"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem fitness-outcome</b></p><a name="fitness-outcome"> </a><a name="hcfitness-outcome"> </a><p>This case-sensitive code system <code>https://aeromedical-fhir.org/ig/easa/CodeSystem/fitness-outcome</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">fit<a name="fitness-outcome-fit"> </a></td><td>Fit</td><td>Fit, without limitation — MED.A.040(a): &quot;the applicant has been assessed as fit&quot;.</td></tr><tr><td style="white-space:nowrap">fit-with-limitations<a name="fitness-outcome-fit-with-limitations"> </a></td><td>Fit with limitation(s)</td><td>Fit subject to one or more limitations borne by the document — MED.B.001; ATCO.MED.B.001. Not for a cabin crew report, whose outcome is &quot;fit&quot; or &quot;unfit&quot; (MED.C.030(b)): its limitations (MED.C.035) are read in the limitations section — invariant pnc-outcome-fit-or-unfit.</td></tr><tr><td style="white-space:nowrap">unfit<a name="fitness-outcome-unfit"> </a></td><td>Unfit</td><td>Unfit for the class applied for. The holder is informed of the right to a review — MED.A.025(b)(3).</td></tr><tr><td style="white-space:nowrap">referred<a name="fitness-outcome-referred"> </a></td><td>Referred</td><td>Referred to the assessor designated by the class — MED.A.050; ATCO.MED.A.050. The file is transferred.</td></tr></table></div>
+  </text>
+  <url value="https://aeromedical-fhir.org/ig/easa/CodeSystem/fitness-outcome"/>
+  <identifier>
+    <system value="urn:ietf:rfc:3986"/>
+    <value value="urn:oid:2.25.337946871179614059502958299119580988825.16.9"/>
+  </identifier>
+  <version value="0.4.0"/>
+  <name value="FitnessOutcomeCS"/>
+  <title value="Fitness Outcome (code system)"/>
+  <status value="draft"/>
+  <experimental value="false"/>
+  <date value="2026-12-02T03:29:09+00:00"/>
+  <publisher value="Medcore SAS"/>
+  <contact>
+    <name value="Medcore SAS"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://aeromedical-fhir.org"/>
+    </telecom>
+    <telecom>
+      <system value="email"/>
+      <value value="contact@aeromedical-fhir.org"/>
+    </telecom>
+  </contact>
+  <description value="Outcome of the fitness assessment. Three outcomes, and referral is one of them."/>
+  <jurisdiction>
+    <coding>
+      <system value="http://unstats.un.org/unsd/methods/m49/m49.htm"/>
+      <code value="150"/>
+      <display value="Europe"/>
+    </coding>
+  </jurisdiction>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="4"/>
+  <concept>
+    <code value="fit"/>
+    <display value="Fit"/>
+    <definition value="Fit, without limitation — MED.A.040(a): &quot;the applicant has been assessed as fit&quot;."/>
+  </concept>
+  <concept>
+    <code value="fit-with-limitations"/>
+    <display value="Fit with limitation(s)"/>
+    <definition value="Fit subject to one or more limitations borne by the document — MED.B.001; ATCO.MED.B.001. Not for a cabin crew report, whose outcome is &quot;fit&quot; or &quot;unfit&quot; (MED.C.030(b)): its limitations (MED.C.035) are read in the limitations section — invariant pnc-outcome-fit-or-unfit."/>
+  </concept>
+  <concept>
+    <code value="unfit"/>
+    <display value="Unfit"/>
+    <definition value="Unfit for the class applied for. The holder is informed of the right to a review — MED.A.025(b)(3)."/>
+  </concept>
+  <concept>
+    <code value="referred"/>
+    <display value="Referred"/>
+    <definition value="Referred to the assessor designated by the class — MED.A.050; ATCO.MED.A.050. The file is transferred."/>
+  </concept>
+</CodeSystem>

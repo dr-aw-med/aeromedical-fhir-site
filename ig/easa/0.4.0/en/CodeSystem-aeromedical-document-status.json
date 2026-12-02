@@ -1,0 +1,63 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "aeromedical-document-status",
+  "language" : "en",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem aeromedical-document-status</b></p><a name=\"aeromedical-document-status\"> </a><a name=\"hcaeromedical-document-status\"> </a><p>This case-sensitive code system <code>https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-status</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">new<a name=\"aeromedical-document-status-new\"> </a></td><td>New</td><td>Created, not yet released — &quot;new&quot;, ARA.MED.160(b)(2).</td></tr><tr><td style=\"white-space:nowrap\">released<a name=\"aeromedical-document-status-released\"> </a></td><td>Released</td><td>Released to the holder — &quot;released&quot;, ARA.MED.160(b)(2).</td></tr><tr><td style=\"white-space:nowrap\">suspended<a name=\"aeromedical-document-status-suspended\"> </a></td><td>Suspended</td><td>Suspended by the licensing authority — MED.A.046(a) and (b); ARA.MED.126; ATCO.MED.A.046.</td></tr><tr><td style=\"white-space:nowrap\">revoked<a name=\"aeromedical-document-status-revoked\"> </a></td><td>Revoked</td><td>Revoked by the licensing authority — MED.A.046(a) and (c); ARA.MED.126; ATCO.MED.A.046.</td></tr></table></div>"
+  },
+  "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-status",
+  "identifier" : [{
+    "system" : "urn:ietf:rfc:3986",
+    "value" : "urn:oid:2.25.337946871179614059502958299119580988825.16.3"
+  }],
+  "version" : "0.4.0",
+  "name" : "DocumentStatusCS",
+  "title" : "Aeromedical Document Status (code system)",
+  "status" : "draft",
+  "experimental" : false,
+  "date" : "2026-12-02T03:29:09+00:00",
+  "publisher" : "Medcore SAS",
+  "contact" : [{
+    "name" : "Medcore SAS",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://aeromedical-fhir.org"
+    },
+    {
+      "system" : "email",
+      "value" : "contact@aeromedical-fhir.org"
+    }]
+  }],
+  "description" : "Status of the fitness document. Values taken from ARA.MED.160(b)(2).",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "http://unstats.un.org/unsd/methods/m49/m49.htm",
+      "code" : "150",
+      "display" : "Europe"
+    }]
+  }],
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 4,
+  "concept" : [{
+    "code" : "new",
+    "display" : "New",
+    "definition" : "Created, not yet released — \"new\", ARA.MED.160(b)(2)."
+  },
+  {
+    "code" : "released",
+    "display" : "Released",
+    "definition" : "Released to the holder — \"released\", ARA.MED.160(b)(2)."
+  },
+  {
+    "code" : "suspended",
+    "display" : "Suspended",
+    "definition" : "Suspended by the licensing authority — MED.A.046(a) and (b); ARA.MED.126; ATCO.MED.A.046."
+  },
+  {
+    "code" : "revoked",
+    "display" : "Revoked",
+    "definition" : "Revoked by the licensing authority — MED.A.046(a) and (c); ARA.MED.126; ATCO.MED.A.046."
+  }]
+}

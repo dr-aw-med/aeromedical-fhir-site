@@ -1,10 +1,11 @@
-# Aeromedical Centre (AeMC) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
+# Aeromedical Centre (AeMC) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.4.0
 
 ## Resource Profile: Aeromedical Centre (AeMC) 
 
 **Usages:**
 
 * Refer to this Profile: [Aeromedical Document](StructureDefinition-aeromedical-document.md) and [Aeromedical Examination Report](StructureDefinition-aeromedical-exam-report.md)
+* Examples for this Profile: [Aero-medical centre (fictitious example)](Organization-ExampleAeMC.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/org.aeromedical-fhir.easa|current/StructureDefinition/StructureDefinition-aeromedical-centre.json)
 
@@ -29,13 +30,31 @@ Other representations of profile: [CSV](../StructureDefinition-aeromedical-centr
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:2.25.337946871179614059502958299119580988825.42.2"
   }],
-  "version" : "0.3.0",
+  "version" : "0.4.0",
   "name" : "AeromedicalCentre",
   "title" : "Aeromedical Centre (AeMC)",
   "status" : "draft",
-  "date" : "2026-12-01T22:33:49+00:00",
+  "date" : "2026-12-02T03:30:22+00:00",
   "publisher" : "Medcore SAS",
+  "contact" : [{
+    "name" : "Medcore SAS",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://aeromedical-fhir.org"
+    },
+    {
+      "system" : "email",
+      "value" : "contact@aeromedical-fhir.org"
+    }]
+  }],
   "description" : "Aero-medical centre.\n\n⚠️ **Its regulatory basis is not in Part-MED.** The previous version cited\n`MED.D.005`, which is the *application for an AME certificate*. Verified by enumeration:\nSubpart D of Part-MED has no AeMC section. The approval of AeMCs falls under\n**Part-ORA (Annex VII)** on the aircrew side, and under **ATCO.AR.F.015** on the air\ntraffic control side.\n🩺 Part-ORA has not yet been acquired: no article reference is therefore cited here.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "http://unstats.un.org/unsd/methods/m49/m49.htm",
+      "code" : "150",
+      "display" : "Europe"
+    }]
+  }],
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "v2",

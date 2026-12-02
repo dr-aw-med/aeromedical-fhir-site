@@ -1,0 +1,367 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+
+
+
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>Terminology - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.4.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
+    <link href="assets/css/project.css" rel="stylesheet"/>
+  	<!-- Placeholder for child template CSS declarations -->
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="assets/js/direction-management.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="fhir-logo" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="fhir-logo" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="fhir-logo" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body onload="document.body.style.opacity='1'">
+<div id="draft-banner" role="note" style="position:sticky;top:0;z-index:2147483647;background:#8a1c1c;color:#fff;text-align:center;padding:6px 12px;font:600 14px/1.4 system-ui,sans-serif">Draft — not official, not endorsed by any authority</div>
+
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"5"}
+    h3,h4,h5,h6{--heading-prefix:"5"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <!-- Placeholder for child template header declarations -->
+
+
+        <div id="ig-status" data-fhir="generated">
+          <p><span style="font-size:12pt;font-weight:bold">Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED)</span>
+            <br/>
+            <span style="display:inline-block;">0.4.0 - draft
+
+
+
+  <span title="">150</span>
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml  -->
+
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">Home</a>
+  </li>
+  <li>
+    <a href="scope.html">Scope</a>
+  </li>
+  <li>
+    <a href="levels.html">Levels</a>
+  </li>
+  <li>
+    <a href="profiles.html">Profiles</a>
+  </li>
+  <li>
+    <a href="terminology.html">Terminology</a>
+  </li>
+  <li>
+    <a href="mapping.html">Mapping</a>
+  </li>
+  <li>
+    <a href="epl.html">EPL</a>
+  </li>
+  <li>
+    <a href="related-work.html">Related work</a>
+  </li>
+  <li>
+    <a href="sources.html">Sources</a>
+  </li>
+  <li>
+    <a href="version-history.html">Version history</a>
+  </li>
+  <li>
+    <a href="artifacts.html">Artifacts</a>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+
+              
+
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Terminology</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<style type="text/css">
+h2:before{color:silver;counter-increment:section;content:var(--heading-prefix) " ";}
+h3:before{color:silver;counter-increment:sub-section;content:var(--heading-prefix) "." counter(sub-section) " ";}
+h4:before{color:silver;counter-increment:composite;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) " ";}
+h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) " ";}
+h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
+</style>
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">This page is part of the Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) (v0.4.0: Release 1 Draft) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version in its permanent home (it will always be available at this URL).  For a full list of available versions, see the <a data-no-external="true" href="https://aeromedical-fhir.org/ig/easa/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
+  <h2>Terminology</h2>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <p><!-- white space is critical inside of capture --></p>
+<div>
+<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
+</div>
+<h3 id="terminology">Terminology</h3>
+
+<blockquote>
+  <p>The tables on this page are <strong>generated</strong> from the resources produced by SUSHI (<code class="language-plaintext highlighter-rouge">scripts/generer_pages.py</code>), at lot 2.</p>
+</blockquote>
+
+<p><strong>External codes: seven LOINC codes and two SNOMED CT codes, carried by the questionnaires.</strong> The three blood pressure codes also appear in the examination example. No ICD code is used.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>terminology</th>
+      <th>code</th>
+      <th>label</th>
+      <th>read in</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>LOINC</td>
+      <td><code class="language-plaintext highlighter-rouge">8302-2</code></td>
+      <td>Body height</td>
+      <td>code: FHIR R4 (4.0.1), value set <code class="language-plaintext highlighter-rouge">observation-vitalsignresult</code>; label: SDC 4.0.0</td>
+    </tr>
+    <tr>
+      <td>LOINC</td>
+      <td><code class="language-plaintext highlighter-rouge">29463-7</code></td>
+      <td>Body weight</td>
+      <td>FHIR R4 (4.0.1), value set <code class="language-plaintext highlighter-rouge">observation-vitalsignresult</code></td>
+    </tr>
+    <tr>
+      <td>LOINC</td>
+      <td><code class="language-plaintext highlighter-rouge">85354-9</code></td>
+      <td>Blood pressure panel with all children optional</td>
+      <td>FHIR R4 (4.0.1), blood pressure profile</td>
+    </tr>
+    <tr>
+      <td>LOINC</td>
+      <td><code class="language-plaintext highlighter-rouge">8480-6</code></td>
+      <td>Systolic blood pressure</td>
+      <td>FHIR R4 (4.0.1), blood pressure profile</td>
+    </tr>
+    <tr>
+      <td>LOINC</td>
+      <td><code class="language-plaintext highlighter-rouge">8462-4</code></td>
+      <td>Diastolic blood pressure</td>
+      <td>FHIR R4 (4.0.1), blood pressure profile</td>
+    </tr>
+    <tr>
+      <td>LOINC</td>
+      <td><code class="language-plaintext highlighter-rouge">8867-4</code></td>
+      <td>Heart rate</td>
+      <td>FHIR R4 (4.0.1), value set <code class="language-plaintext highlighter-rouge">observation-vitalsignresult</code></td>
+    </tr>
+    <tr>
+      <td>LOINC</td>
+      <td><code class="language-plaintext highlighter-rouge">72166-2</code></td>
+      <td>Tobacco smoking status</td>
+      <td>IPS 2.0.1, <code class="language-plaintext highlighter-rouge">Observation-tobaccouse</code></td>
+    </tr>
+    <tr>
+      <td>SNOMED CT</td>
+      <td><code class="language-plaintext highlighter-rouge">27171005</code></td>
+      <td>Urinalysis</td>
+      <td>terminology server of the French Agence du Numérique en Santé, International Edition 20261101, 17 November 2026</td>
+    </tr>
+    <tr>
+      <td>SNOMED CT</td>
+      <td><code class="language-plaintext highlighter-rouge">29303009</code></td>
+      <td>Electrocardiographic procedure</td>
+      <td>idem</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>A code from an external terminology is written only once <strong>read</strong> at a source, never from memory; a question for which no code was read is marked as not coded. All the other codes of this guide, listed below, are <strong>local</strong>, and each carries its regulatory basis in its definition.</p>
+
+<h4 id="code-systems">Code systems</h4>
+
+<!-- GÉNÉRÉ:codesystems — ne pas éditer à la main : python3 scripts/generer_pages.py --ecrire -->
+<p>| code system | codes | description |
+|—|—|—|
+| <a href="CodeSystem-aeromedical-class.html">AeromedicalClassCS</a> | <code class="language-plaintext highlighter-rouge">class-1</code>, <code class="language-plaintext highlighter-rouge">class-2</code>, <code class="language-plaintext highlighter-rouge">class-3</code>, <code class="language-plaintext highlighter-rouge">lapl</code>, <code class="language-plaintext highlighter-rouge">cabin-crew</code> | Aeromedical fitness class. Classes 1, 2 and 3: ICAO classes. LAPL: specific to the Union, with no ICAO equivalent. <code class="language-plaintext highlighter-rouge">cabin-crew</code> is not a class of certificate — see <code class="language-plaintext highlighter-rouge">AeromedicalDocumentTypeCS</code>. |
+| <a href="CodeSystem-aeromedical-document-kind.html">AeromedicalDocumentKindCS</a> | <code class="language-plaintext highlighter-rouge">aeromedical-document</code>, <code class="language-plaintext highlighter-rouge">aeromedical-exam-report</code> | LOCAL codes for the type of the document resources. |
+| <a href="CodeSystem-aeromedical-document-status.html">DocumentStatusCS</a> | <code class="language-plaintext highlighter-rouge">new</code>, <code class="language-plaintext highlighter-rouge">released</code>, <code class="language-plaintext highlighter-rouge">suspended</code>, <code class="language-plaintext highlighter-rouge">revoked</code> | Status of the fitness document. Values taken from ARA.MED.160(b)(2). |
+| <a href="CodeSystem-aeromedical-document-type.html">AeromedicalDocumentTypeCS</a> | <code class="language-plaintext highlighter-rouge">medical-certificate</code>, <code class="language-plaintext highlighter-rouge">cabin-crew-medical-report</code> | Nature of the fitness document issued. Determined by the class, not chosen. |
+| <a href="CodeSystem-aeromedical-examination-type.html">ExaminationTypeCS</a> | <code class="language-plaintext highlighter-rouge">initial</code>, <code class="language-plaintext highlighter-rouge">revalidation</code>, <code class="language-plaintext highlighter-rouge">renewal</code>, <code class="language-plaintext highlighter-rouge">special-referral</code> | Nature of the visit that produces the document. An axis distinct from the status. |
+| <a href="CodeSystem-aeromedical-role.html">AeromedicalRoleCS</a> | <code class="language-plaintext highlighter-rouge">ame</code>, <code class="language-plaintext highlighter-rouge">aemc-physician</code>, <code class="language-plaintext highlighter-rouge">gmp</code>, <code class="language-plaintext highlighter-rouge">ohmp</code>, <code class="language-plaintext highlighter-rouge">medical-assessor</code> | Authorised role, for the slice of <code class="language-plaintext highlighter-rouge">Practitioner.qualification</code>. |
+| <a href="CodeSystem-aeromedical-section.html">AeromedicalSectionCS</a> | <code class="language-plaintext highlighter-rouge">fitness</code>, <code class="language-plaintext highlighter-rouge">limitations</code>, <code class="language-plaintext highlighter-rouge">exam-results</code> | Codes of the sections of the fitness document. The previous version used <code class="language-plaintext highlighter-rouge">#demographics</code> and <code class="language-plaintext highlighter-rouge">#fitness-decision</code> WITHOUT a system, which identifies nothing. |
+| <a href="CodeSystem-disclosure-level.html">DisclosureLevelCS</a> | <code class="language-plaintext highlighter-rouge">eamr-notification</code>, <code class="language-plaintext highlighter-rouge">certificate</code>, <code class="language-plaintext highlighter-rouge">referral-file</code> | Disclosure level. Each level has ONE recipient and a content that follows from it. It is the axis that makes the model usable without betraying medical confidentiality: the further the recipient is … |
+| <a href="CodeSystem-fitness-outcome.html">FitnessOutcomeCS</a> | <code class="language-plaintext highlighter-rouge">fit</code>, <code class="language-plaintext highlighter-rouge">fit-with-limitations</code>, <code class="language-plaintext highlighter-rouge">unfit</code>, <code class="language-plaintext highlighter-rouge">referred</code> | Outcome of the fitness assessment. Three outcomes, and referral is one of them. |
+| <a href="CodeSystem-item-coding-status-cs.html">ItemCodingStatusCS</a> | <code class="language-plaintext highlighter-rouge">uncoded</code> | Closed vocabulary of <code class="language-plaintext highlighter-rouge">ItemCodingStatus</code>. |
+| <a href="CodeSystem-licence-type.html">LicenceTypeCS</a> | <code class="language-plaintext highlighter-rouge">ATPL</code>, <code class="language-plaintext highlighter-rouge">CPL</code>, <code class="language-plaintext highlighter-rouge">MPL</code>, <code class="language-plaintext highlighter-rouge">PPL</code>, <code class="language-plaintext highlighter-rouge">GPL</code>, <code class="language-plaintext highlighter-rouge">LAPL</code>, <code class="language-plaintext highlighter-rouge">SPL</code>, <code class="language-plaintext highlighter-rouge">BPL</code>, <code class="language-plaintext highlighter-rouge">ATCO</code>, <code class="language-plaintext highlighter-rouge">student-ATCO</code>, <code class="language-plaintext highlighter-rouge">CCA</code> | Licence or attestation held by the applicant or certificate holder. Determines the class required — MED.A.030(c). |
+| <a href="CodeSystem-limitation-cabin-crew.html">LimitationCabinCrewCS</a> | <code class="language-plaintext highlighter-rouge">MCL</code>, <code class="language-plaintext highlighter-rouge">OAL</code>, <code class="language-plaintext highlighter-rouge">OOL</code>, <code class="language-plaintext highlighter-rouge">TML</code>, <code class="language-plaintext highlighter-rouge">SIC</code>, <code class="language-plaintext highlighter-rouge">CVL</code>, <code class="language-plaintext highlighter-rouge">CCL</code>, <code class="language-plaintext highlighter-rouge">HAL</code>, <code class="language-plaintext highlighter-rouge">SSL</code> | Limitation codes for the cabin crew medical report. Source: AMC1 MED.C.035. <code class="language-plaintext highlighter-rouge">MCL</code> and <code class="language-plaintext highlighter-rouge">OOL</code> are specific to it; <code class="language-plaintext highlighter-rouge">CVL</code> too. |
+| <a href="CodeSystem-limitation-part-atco-med.html">LimitationPartAtcoMedCS</a> | <code class="language-plaintext highlighter-rouge">TML</code>, <code class="language-plaintext highlighter-rouge">VDL</code>, <code class="language-plaintext highlighter-rouge">VXL</code>, <code class="language-plaintext highlighter-rouge">VML</code>, <code class="language-plaintext highlighter-rouge">VNL</code>, <code class="language-plaintext highlighter-rouge">VXN</code>, <code class="language-plaintext highlighter-rouge">RXO</code>, <code class="language-plaintext highlighter-rouge">CCL</code>, <code class="language-plaintext highlighter-rouge">HAL</code>, <code class="language-plaintext highlighter-rouge">SIC</code>, <code class="language-plaintext highlighter-rouge">SSL</code> | Limitation codes for class 3 medical certificates — air traffic controllers. Source: AMC2 ATCO.MED.B.001(a), Regulation (EU) 2015/340. A list DISTINCT from that of pilots: <code class="language-plaintext highlighter-rouge">VXL</code> and <code class="language-plaintext highlighter-rouge">VXN</code> are … |
+| <a href="CodeSystem-limitation-part-med.html">LimitationPartMedCS</a> | <code class="language-plaintext highlighter-rouge">TML</code>, <code class="language-plaintext highlighter-rouge">VDL</code>, <code class="language-plaintext highlighter-rouge">VML</code>, <code class="language-plaintext highlighter-rouge">VNL</code>, <code class="language-plaintext highlighter-rouge">CCL</code>, <code class="language-plaintext highlighter-rouge">VCL</code>, <code class="language-plaintext highlighter-rouge">RXO</code>, <code class="language-plaintext highlighter-rouge">SIC</code>, <code class="language-plaintext highlighter-rouge">HAL</code>, <code class="language-plaintext highlighter-rouge">APL</code>, <code class="language-plaintext highlighter-rouge">AHL</code>, <code class="language-plaintext highlighter-rouge">OML</code>, <code class="language-plaintext highlighter-rouge">OCL</code>, <code class="language-plaintext highlighter-rouge">OSL</code>, <code class="language-plaintext highlighter-rouge">OPL</code>, <code class="language-plaintext highlighter-rouge">ORL</code>, <code class="language-plaintext highlighter-rouge">OAL</code>, <code class="language-plaintext highlighter-rouge">SSL</code> | Limitation codes for pilot medical certificates — classes 1, 2 and LAPL. Source: AMC2 MED.B.001(a). The labels are those of the official table, without rewording: "The following abbreviations for … |
+| <a href="CodeSystem-limitation-regulation.html">LimitationRegulationCS</a> | <code class="language-plaintext highlighter-rouge">part-med</code>, <code class="language-plaintext highlighter-rouge">part-atco-med</code>, <code class="language-plaintext highlighter-rouge">med-c</code> | The regulation whose list of limitations is used. Necessary because the same code has different official labels depending on the regulation. |
+| <a href="CodeSystem-sic-due-event.html">SicDueEventCS</a> | <code class="language-plaintext highlighter-rouge">at-next-revalidation</code> | Event-based timing of a SIC instruction. Editor's decision (Medcore SAS), 13 November 2026: a date, an interval, or "at the next revalidation" — these three only. |
+| <a href="CodeSystem-sic-examination.html">SicExaminationCS</a> |  | Examinations or tests of a SIC instruction that are absent from the examination form. |
+<!-- /GÉNÉRÉ:codesystems --></p>
+
+<h4 id="value-sets">Value sets</h4>
+
+<!-- GÉNÉRÉ:valuesets — ne pas éditer à la main : python3 scripts/generer_pages.py --ecrire -->
+<p>| value set | description |
+|—|—|
+| <a href="ValueSet-aeromedical-class-vs.html">AeromedicalClassVS</a> | Classes 1, 2, 3 (ICAO), LAPL (specific to the EU) and cabin crew (which is not a class of certificate). |
+| <a href="ValueSet-aeromedical-document-status-vs.html">DocumentStatusVS</a> | new, released, suspended, revoked — ARA.MED.160(b)(2). |
+| <a href="ValueSet-aeromedical-document-type-vs.html">AeromedicalDocumentTypeVS</a> | Medical certificate, or cabin crew medical report. |
+| <a href="ValueSet-aeromedical-examination-type-vs.html">ExaminationTypeVS</a> | Initial, revalidation, renewal. |
+| <a href="ValueSet-disclosure-level-vs.html">DisclosureLevelVS</a> | EAMR notification, certificate or report, referral file. |
+| <a href="ValueSet-fitness-outcome-vs.html">FitnessOutcomeVS</a> | Fit, fit with limitations, unfit, referred. |
+| <a href="ValueSet-item-coding-status-vs.html">ItemCodingStatusVS</a> | A single status: the question has no verified official code. |
+| <a href="ValueSet-licence-type-vs.html">LicenceTypeVS</a> | Licence or attestation held by the applicant or certificate holder. |
+| <a href="ValueSet-limitation-any-vs.html">LimitationAnyVS</a> | Union of the three official lists, for a consumer that accepts all classes. |
+| <a href="ValueSet-limitation-cabin-crew-vs.html">LimitationCabinCrewVS</a> | The limitations of AMC1 MED.C.035. Cabin crew. Contains MCL, OOL and CVL, specific to cabin crew. |
+| <a href="ValueSet-limitation-part-atco-med-vs.html">LimitationPartAtcoMedVS</a> | The 11 codes of AMC2 ATCO.MED.B.001(a). Class 3. Contains VXL and VXN, specific to this class. |
+| <a href="ValueSet-limitation-part-med-vs.html">LimitationPartMedVS</a> | The 18 codes of AMC2 MED.B.001(a). Classes 1, 2 and LAPL. |
+| <a href="ValueSet-limitation-regulation-vs.html">LimitationRegulationVS</a> | From which official list a limitation code is taken. |
+| <a href="ValueSet-sic-due-event-vs.html">SicDueEventVS</a> | Event-based timing of a SIC instruction. A single code. |
+| <a href="ValueSet-sic-examination-vs.html">SicExaminationVS</a> | Examinations or tests requested by a SIC instruction and <strong>absent from the examination form</strong>. |
+| <a href="ValueSet-sic-interval-unit-vs.html">SicIntervalUnitVS</a> | Units of a timing interval: day, week, month, year — in UCUM. |
+<!-- /GÉNÉRÉ:valuesets --></p>
+
+
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+  <script type="text/javascript" src="assets/js/flags.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container" data-fhir="generated">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+
+
+
+          IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://aeromedical-fhir.org">Medcore SAS</a>.  
+          Package org.aeromedical-fhir.easa#0.4.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Generated 
+  <span title="2026-12-02 03:29:00 +0000">
+    2026-12-02
+  </span>
+
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

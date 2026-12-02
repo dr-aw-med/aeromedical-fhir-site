@@ -1,0 +1,97 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "licence-type",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem licence-type</b></p><a name=\"licence-type\"> </a><a name=\"hclicence-type\"> </a><p>This case-sensitive code system <code>https://aeromedical-fhir.org/ig/easa/CodeSystem/licence-type</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">ATPL<a name=\"licence-type-ATPL\"> </a></td><td>ATPL</td><td>Airline Transport Pilot Licence — Part-FCL. Requires class 1, MED.A.030(c)(5).</td></tr><tr><td style=\"white-space:nowrap\">CPL<a name=\"licence-type-CPL\"> </a></td><td>CPL</td><td>Commercial Pilot Licence — Part-FCL. Requires class 1, MED.A.030(c)(5).</td></tr><tr><td style=\"white-space:nowrap\">MPL<a name=\"licence-type-MPL\"> </a></td><td>MPL</td><td>Multi-crew Pilot Licence — Part-FCL, FCL.405.A (privileges). Requires class 1, MED.A.030(c)(5).</td></tr><tr><td style=\"white-space:nowrap\">PPL<a name=\"licence-type-PPL\"> </a></td><td>PPL</td><td>Private Pilot Licence — Part-FCL, Subpart C. Requires at least class 2, MED.A.030(c)(2).</td></tr><tr><td style=\"white-space:nowrap\">GPL<a name=\"licence-type-GPL\"> </a></td><td>GPL</td><td>Gyroplane Pilot Licence — Part-FCL, Subpart C. Requires at least class 2, MED.A.030(c)(2), applicable since 18 February 2026.</td></tr><tr><td style=\"white-space:nowrap\">LAPL<a name=\"licence-type-LAPL\"> </a></td><td>LAPL</td><td>Light Aircraft Pilot Licence — Part-FCL, Subpart B. Requires at least the LAPL certificate, MED.A.030(c)(1).</td></tr><tr><td style=\"white-space:nowrap\">SPL<a name=\"licence-type-SPL\"> </a></td><td>SPL</td><td>Sailplane Pilot Licence — Part-SFCL, Regulation (EU) 2018/1976, OUTSIDE Part-FCL. Class 2 if commercial operations, MED.A.030(c)(4).</td></tr><tr><td style=\"white-space:nowrap\">BPL<a name=\"licence-type-BPL\"> </a></td><td>BPL</td><td>Balloon Pilot Licence — Part-BFCL, Regulation (EU) 2018/395, OUTSIDE Part-FCL. Class 2 depending on the operation, MED.A.030(c)(3).</td></tr><tr><td style=\"white-space:nowrap\">ATCO<a name=\"licence-type-ATCO\"> </a></td><td>ATCO licence</td><td>Air traffic controller licence — Regulation (EU) 2015/340. Requires class 3, ATCO.MED.A.030(a).</td></tr><tr><td style=\"white-space:nowrap\">student-ATCO<a name=\"licence-type-student-ATCO\"> </a></td><td>Student ATCO licence</td><td>Student air traffic controller licence — Regulation (EU) 2015/340. Requires class 3, ATCO.MED.A.030(a).</td></tr><tr><td style=\"white-space:nowrap\">CCA<a name=\"licence-type-CCA\"> </a></td><td>Cabin crew attestation</td><td>Cabin crew attestation — CC.CCA.100. Requires compliance with Part-MED, CC.GEN.025(b)(2).</td></tr></table></div>"
+  },
+  "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/licence-type",
+  "identifier" : [{
+    "system" : "urn:ietf:rfc:3986",
+    "value" : "urn:oid:2.25.337946871179614059502958299119580988825.16.11"
+  }],
+  "version" : "0.4.0",
+  "name" : "LicenceTypeCS",
+  "title" : "Licence or Attestation Type (code system)",
+  "status" : "draft",
+  "experimental" : false,
+  "date" : "2026-12-02T03:29:09+00:00",
+  "publisher" : "Medcore SAS",
+  "contact" : [{
+    "name" : "Medcore SAS",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://aeromedical-fhir.org"
+    },
+    {
+      "system" : "email",
+      "value" : "contact@aeromedical-fhir.org"
+    }]
+  }],
+  "description" : "Licence or attestation held by the applicant or certificate holder. Determines the class required — MED.A.030(c).",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "http://unstats.un.org/unsd/methods/m49/m49.htm",
+      "code" : "150",
+      "display" : "Europe"
+    }]
+  }],
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 11,
+  "concept" : [{
+    "code" : "ATPL",
+    "display" : "ATPL",
+    "definition" : "Airline Transport Pilot Licence — Part-FCL. Requires class 1, MED.A.030(c)(5)."
+  },
+  {
+    "code" : "CPL",
+    "display" : "CPL",
+    "definition" : "Commercial Pilot Licence — Part-FCL. Requires class 1, MED.A.030(c)(5)."
+  },
+  {
+    "code" : "MPL",
+    "display" : "MPL",
+    "definition" : "Multi-crew Pilot Licence — Part-FCL, FCL.405.A (privileges). Requires class 1, MED.A.030(c)(5)."
+  },
+  {
+    "code" : "PPL",
+    "display" : "PPL",
+    "definition" : "Private Pilot Licence — Part-FCL, Subpart C. Requires at least class 2, MED.A.030(c)(2)."
+  },
+  {
+    "code" : "GPL",
+    "display" : "GPL",
+    "definition" : "Gyroplane Pilot Licence — Part-FCL, Subpart C. Requires at least class 2, MED.A.030(c)(2), applicable since 18 February 2026."
+  },
+  {
+    "code" : "LAPL",
+    "display" : "LAPL",
+    "definition" : "Light Aircraft Pilot Licence — Part-FCL, Subpart B. Requires at least the LAPL certificate, MED.A.030(c)(1)."
+  },
+  {
+    "code" : "SPL",
+    "display" : "SPL",
+    "definition" : "Sailplane Pilot Licence — Part-SFCL, Regulation (EU) 2018/1976, OUTSIDE Part-FCL. Class 2 if commercial operations, MED.A.030(c)(4)."
+  },
+  {
+    "code" : "BPL",
+    "display" : "BPL",
+    "definition" : "Balloon Pilot Licence — Part-BFCL, Regulation (EU) 2018/395, OUTSIDE Part-FCL. Class 2 depending on the operation, MED.A.030(c)(3)."
+  },
+  {
+    "code" : "ATCO",
+    "display" : "ATCO licence",
+    "definition" : "Air traffic controller licence — Regulation (EU) 2015/340. Requires class 3, ATCO.MED.A.030(a)."
+  },
+  {
+    "code" : "student-ATCO",
+    "display" : "Student ATCO licence",
+    "definition" : "Student air traffic controller licence — Regulation (EU) 2015/340. Requires class 3, ATCO.MED.A.030(a)."
+  },
+  {
+    "code" : "CCA",
+    "display" : "Cabin crew attestation",
+    "definition" : "Cabin crew attestation — CC.CCA.100. Requires compliance with Part-MED, CC.GEN.025(b)(2)."
+  }]
+}

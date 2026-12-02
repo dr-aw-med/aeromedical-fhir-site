@@ -1,0 +1,58 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "limitation-regulation",
+  "language" : "en",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem limitation-regulation</b></p><a name=\"limitation-regulation\"> </a><a name=\"hclimitation-regulation\"> </a><p>This case-sensitive code system <code>https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-regulation</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">part-med<a name=\"limitation-regulation-part-med\"> </a></td><td>Part-MED</td><td>AMC2 MED.B.001(a) — classes 1, 2 and LAPL.</td></tr><tr><td style=\"white-space:nowrap\">part-atco-med<a name=\"limitation-regulation-part-atco-med\"> </a></td><td>Part-ATCO.MED</td><td>AMC2 ATCO.MED.B.001(a) — class 3.</td></tr><tr><td style=\"white-space:nowrap\">med-c<a name=\"limitation-regulation-med-c\"> </a></td><td>Part-MED Subpart C</td><td>AMC1 MED.C.035 — cabin crew.</td></tr></table></div>"
+  },
+  "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-regulation",
+  "identifier" : [{
+    "system" : "urn:ietf:rfc:3986",
+    "value" : "urn:oid:2.25.337946871179614059502958299119580988825.16.15"
+  }],
+  "version" : "0.4.0",
+  "name" : "LimitationRegulationCS",
+  "title" : "Limitation Source Regulation (code system)",
+  "status" : "draft",
+  "experimental" : false,
+  "date" : "2026-12-02T03:29:09+00:00",
+  "publisher" : "Medcore SAS",
+  "contact" : [{
+    "name" : "Medcore SAS",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://aeromedical-fhir.org"
+    },
+    {
+      "system" : "email",
+      "value" : "contact@aeromedical-fhir.org"
+    }]
+  }],
+  "description" : "The regulation whose list of limitations is used. Necessary because the same code has different official labels depending on the regulation.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "http://unstats.un.org/unsd/methods/m49/m49.htm",
+      "code" : "150",
+      "display" : "Europe"
+    }]
+  }],
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 3,
+  "concept" : [{
+    "code" : "part-med",
+    "display" : "Part-MED",
+    "definition" : "AMC2 MED.B.001(a) — classes 1, 2 and LAPL."
+  },
+  {
+    "code" : "part-atco-med",
+    "display" : "Part-ATCO.MED",
+    "definition" : "AMC2 ATCO.MED.B.001(a) — class 3."
+  },
+  {
+    "code" : "med-c",
+    "display" : "Part-MED Subpart C",
+    "definition" : "AMC1 MED.C.035 — cabin crew."
+  }]
+}

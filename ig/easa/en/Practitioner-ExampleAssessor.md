@@ -1,4 +1,4 @@
-# Example — medical assessor of the licensing authority (fictitious) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
+# Example — medical assessor of the licensing authority (fictitious) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.4.0
 
 ## Example Practitioner: Example — medical assessor of the licensing authority (fictitious)
 

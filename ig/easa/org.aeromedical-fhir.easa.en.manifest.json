@@ -1,6 +1,7 @@
 {
-  "version" : "0.3.0",
+  "version" : "0.4.0",
   "fhirVersion" : ["4.0.1"],
-  "date" : "20261201223349",
-  "name" : "org.aeromedical-fhir.easa"
+  "date" : "20261202033022",
+  "name" : "org.aeromedical-fhir.easa",
+  "jurisdiction" : "http://unstats.un.org/unsd/methods/m49/m49.htm#150"
 }

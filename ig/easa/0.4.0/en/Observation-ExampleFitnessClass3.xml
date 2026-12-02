@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Observation xmlns="http://hl7.org/fhir">
+  <id value="ExampleFitnessClass3"/>
+  <meta>
+    <profile value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/fitness-assessment"/>
+  </meta>
+  <language value="en"/>
+  <text>
+    <status value="extensions"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: Observation ExampleFitnessClass3</b></p><a name="ExampleFitnessClass3"> </a><a name="hcExampleFitnessClass3"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-fitness-assessment.html">Fitness Assessment</a></p></div><p><b>Examination Type</b>: initial</p><p><b>Aeromedical Document Status</b>: released</p><p><b>Regulatory Basis</b>: ATCO.MED.A.045(a)(2)</p><p><b>status</b>: Final</p><p><b>code</b>: <span title="Codes:{https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section fitness}">Fitness assessment</span></p><p><b>subject</b>: <a href="Patient-ExampleControllerClass3.html">Sacha EXEMPLE-ATCO  (no stated gender), DoB: 1979-11-02 ( License number: XX.ATCO.00000)</a></p><p><b>effective</b>: 2026-05-12</p><p><b>performer</b>: <a href="Practitioner-ExampleAME.html">Camille EXEMPLE (urn:example:ame#AME-XX-00000)</a></p><p><b>value</b>: <span title="Codes:{https://aeromedical-fhir.org/ig/easa/CodeSystem/fitness-outcome fit-with-limitations}">Fit with limitation(s)</span></p></div>
+  </text>
+  <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-examination-type">
+    <valueCode value="initial"/>
+  </extension>
+  <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document-status-ext">
+    <valueCode value="released"/>
+  </extension>
+  <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/regulatory-basis">
+    <valueString value="ATCO.MED.A.045(a)(2)"/>
+  </extension>
+  <status value="final"/>
+  <code>
+    <coding>
+      <system value="https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section"/>
+      <code value="fitness"/>
+    </coding>
+  </code>
+  <subject>
+    <reference value="Patient/ExampleControllerClass3"/>
+  </subject>
+  <effectiveDateTime value="2026-05-12"/>
+  <performer>
+    <reference value="Practitioner/ExampleAME"/>
+  </performer>
+  <valueCodeableConcept>
+    <coding>
+      <system value="https://aeromedical-fhir.org/ig/easa/CodeSystem/fitness-outcome"/>
+      <code value="fit-with-limitations"/>
+    </coding>
+  </valueCodeableConcept>
+</Observation>

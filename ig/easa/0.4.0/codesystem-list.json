@@ -1,0 +1,155 @@
+{
+  "codeSystems" : [{
+    "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-class",
+    "version" : "0.4.0",
+    "status" : "draft",
+    "name" : "AeromedicalClassCS",
+    "title" : "Aeromedical Class (code system)",
+    "description" : "Aeromedical fitness class. Classes 1, 2 and 3: ICAO classes.\nLAPL: specific to the Union, with no ICAO equivalent. `cabin-crew` is not a class of\ncertificate — see `AeromedicalDocumentTypeCS`.",
+    "oids" : ["2.25.337946871179614059502958299119580988825.16.1"]
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind",
+    "version" : "0.4.0",
+    "status" : "draft",
+    "name" : "AeromedicalDocumentKindCS",
+    "title" : "Aeromedical Document Kind (local codes)",
+    "description" : "LOCAL codes for the type of the document resources.\n\n⚠️ **Set pending verification, not by preference.** LOINC `18842-5` \"Discharge summary\"\n(document type) and `51848-0` \"Assessment note\" (examination report) were used without\nverification. Replacing a wrong code with another code cited from memory would be the same\ndefect. This is recorded as an open question.",
+    "oids" : ["2.25.337946871179614059502958299119580988825.16.2"]
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-status",
+    "version" : "0.4.0",
+    "status" : "draft",
+    "name" : "DocumentStatusCS",
+    "title" : "Aeromedical Document Status (code system)",
+    "description" : "Status of the fitness document. Values taken from ARA.MED.160(b)(2).",
+    "oids" : ["2.25.337946871179614059502958299119580988825.16.3"]
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-type",
+    "version" : "0.4.0",
+    "status" : "draft",
+    "name" : "AeromedicalDocumentTypeCS",
+    "title" : "Aeromedical Document Type (code system)",
+    "description" : "Nature of the fitness document issued. Determined by the class, not chosen.",
+    "oids" : ["2.25.337946871179614059502958299119580988825.16.4"]
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-examination-type",
+    "version" : "0.4.0",
+    "status" : "draft",
+    "name" : "ExaminationTypeCS",
+    "title" : "Aeromedical Examination Type (code system)",
+    "description" : "Nature of the visit that produces the document. An axis distinct from the status.",
+    "oids" : ["2.25.337946871179614059502958299119580988825.16.5"]
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-role",
+    "version" : "0.4.0",
+    "status" : "draft",
+    "name" : "AeromedicalRoleCS",
+    "title" : "Aeromedical Role",
+    "description" : "Authorised role, for the slice of `Practitioner.qualification`.",
+    "oids" : ["2.25.337946871179614059502958299119580988825.16.6"]
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section",
+    "version" : "0.4.0",
+    "status" : "draft",
+    "name" : "AeromedicalSectionCS",
+    "title" : "Aeromedical Document Sections",
+    "description" : "Codes of the sections of the fitness document. The previous version used `#demographics` and `#fitness-decision` WITHOUT a system, which identifies nothing.",
+    "oids" : ["2.25.337946871179614059502958299119580988825.16.7"]
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/disclosure-level",
+    "version" : "0.4.0",
+    "status" : "draft",
+    "name" : "DisclosureLevelCS",
+    "title" : "Disclosure Level (code system)",
+    "description" : "Disclosure level. Each level has ONE recipient and a content that follows from it.\nIt is the axis that makes the model usable without betraying medical confidentiality: the\nfurther the recipient is from care, the less the document carries.",
+    "oids" : ["2.25.337946871179614059502958299119580988825.16.8"]
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/fitness-outcome",
+    "version" : "0.4.0",
+    "status" : "draft",
+    "name" : "FitnessOutcomeCS",
+    "title" : "Fitness Outcome (code system)",
+    "description" : "Outcome of the fitness assessment. Three outcomes, and referral is one of them.",
+    "oids" : ["2.25.337946871179614059502958299119580988825.16.9"]
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/item-coding-status-cs",
+    "version" : "0.4.0",
+    "status" : "draft",
+    "name" : "ItemCodingStatusCS",
+    "title" : "Questionnaire Item Coding Status (code system)",
+    "description" : "Closed vocabulary of `ItemCodingStatus`.",
+    "oids" : ["2.25.337946871179614059502958299119580988825.16.10"]
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/licence-type",
+    "version" : "0.4.0",
+    "status" : "draft",
+    "name" : "LicenceTypeCS",
+    "title" : "Licence or Attestation Type (code system)",
+    "description" : "Licence or attestation held by the applicant or certificate holder. Determines the class required — MED.A.030(c).",
+    "oids" : ["2.25.337946871179614059502958299119580988825.16.11"]
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-cabin-crew",
+    "version" : "0.4.0",
+    "status" : "draft",
+    "name" : "LimitationCabinCrewCS",
+    "title" : "Limitation Codes (cabin crew medical report)",
+    "description" : "Limitation codes for the cabin crew medical report.\nSource: AMC1 MED.C.035. `MCL` and `OOL` are specific to it; `CVL` too.",
+    "oids" : ["2.25.337946871179614059502958299119580988825.16.12"]
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-atco-med",
+    "version" : "0.4.0",
+    "status" : "draft",
+    "name" : "LimitationPartAtcoMedCS",
+    "title" : "Limitation Codes (Part-ATCO.MED, class 3)",
+    "description" : "Limitation codes for class 3 medical certificates — air traffic controllers.\nSource: AMC2 ATCO.MED.B.001(a), Regulation (EU) 2015/340. A list DISTINCT from that of\npilots: `VXL` and `VXN` are specific to it, the operational codes of pilots (OML,\nOCL, OSL, OPL, ORL, OAL, APL, AHL, VCL) are absent from it, and the labels of the shared\ncodes differ from those of Part-MED.",
+    "oids" : ["2.25.337946871179614059502958299119580988825.16.13"]
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med",
+    "version" : "0.4.0",
+    "status" : "draft",
+    "name" : "LimitationPartMedCS",
+    "title" : "Limitation Codes (Part-MED, pilots)",
+    "description" : "Limitation codes for pilot medical certificates — classes 1, 2 and LAPL.\nSource: AMC2 MED.B.001(a). The labels are those of the official table, without\nrewording: \"The following abbreviations for limitations codes should be used on\nthe medical certificates as applicable\".",
+    "oids" : ["2.25.337946871179614059502958299119580988825.16.14"]
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-regulation",
+    "version" : "0.4.0",
+    "status" : "draft",
+    "name" : "LimitationRegulationCS",
+    "title" : "Limitation Source Regulation (code system)",
+    "description" : "The regulation whose list of limitations is used. Necessary because the same code has different official labels depending on the regulation.",
+    "oids" : ["2.25.337946871179614059502958299119580988825.16.15"]
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/sic-due-event",
+    "version" : "0.4.0",
+    "status" : "draft",
+    "name" : "SicDueEventCS",
+    "title" : "SIC Due Event (code system)",
+    "description" : "Event-based timing of a SIC instruction. Editor's decision (Medcore SAS), 13 November 2026: a date, an interval, or \"at the next revalidation\" — these three only.",
+    "oids" : ["2.25.337946871179614059502958299119580988825.16.16"]
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/sic-examination",
+    "version" : "0.4.0",
+    "status" : "draft",
+    "name" : "SicExaminationCS",
+    "title" : "SIC Examination (local, closed list)",
+    "description" : "Examinations or tests of a SIC instruction that are absent from the examination form.\n\n⚠️ LABEL — **LIST TO BE COMPLETED** by the editor (editor's decision (Medcore SAS), 13 November 2026). No\nconcept until that is done.",
+    "oids" : ["2.25.337946871179614059502958299119580988825.16.17"]
+  }]
+}

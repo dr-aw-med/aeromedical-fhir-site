@@ -1,0 +1,87 @@
+{
+  "resourceType" : "Observation",
+  "id" : "ExampleFitnessClass1Sic",
+  "meta" : {
+    "profile" : ["https://aeromedical-fhir.org/ig/easa/StructureDefinition/fitness-assessment"]
+  },
+  "text" : {
+    "status" : "extensions",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Observation ExampleFitnessClass1Sic</b></p><a name=\"ExampleFitnessClass1Sic\"> </a><a name=\"hcExampleFitnessClass1Sic\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-fitness-assessment.html\">Fitness Assessment</a></p></div><p><b>Examination Type</b>: revalidation</p><p><b>Aeromedical Document Status</b>: released</p><p><b>Regulatory Basis</b>: MED.A.045(a)(1)</p><blockquote><p><b>SIC Instruction</b></p><ul><li>limitation: <a href=\"CodeSystem-limitation-part-med.html#limitation-part-med-SIC\">Limitation Codes (Part-MED, pilots): SIC</a> (Specific medical examination(s))</li><li>formItem: 206</li><li>dueInterval: 6 month<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemo = 'mo')</span></li></ul></blockquote><blockquote><p><b>SIC Instruction</b></p><ul><li>limitation: <a href=\"CodeSystem-limitation-part-med.html#limitation-part-med-SIC\">Limitation Codes (Part-MED, pilots): SIC</a> (Specific medical examination(s))</li><li>formItem: 236a</li><li>dueEvent: at-next-revalidation</li></ul></blockquote><p><b>status</b>: Final</p><p><b>code</b>: <span title=\"Codes:{https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section fitness}\">Fitness assessment</span></p><p><b>subject</b>: <a href=\"Patient-ExamplePilotClass1.html\">Alex EXEMPLE  (no stated gender), DoB: 1986-04-15 ( License number: XX.FCL.00000)</a></p><p><b>focus</b>: <a href=\"Condition-ExampleConditionFictive.html\">Condition Fictitious condition (example)</a></p><p><b>effective</b>: 2026-04-23</p><p><b>performer</b>: <a href=\"Practitioner-ExampleAME.html\">Camille EXEMPLE (urn:example:ame#AME-XX-00000)</a></p><p><b>value</b>: <span title=\"Codes:{https://aeromedical-fhir.org/ig/easa/CodeSystem/fitness-outcome fit-with-limitations}\">Fit with limitation(s)</span></p></div>"
+  },
+  "extension" : [{
+    "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-examination-type",
+    "valueCode" : "revalidation"
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document-status-ext",
+    "valueCode" : "released"
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/regulatory-basis",
+    "valueString" : "MED.A.045(a)(1)"
+  },
+  {
+    "extension" : [{
+      "url" : "limitation",
+      "valueCoding" : {
+        "system" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med",
+        "code" : "SIC"
+      }
+    },
+    {
+      "url" : "formItem",
+      "valueString" : "206"
+    },
+    {
+      "url" : "dueInterval",
+      "valueDuration" : {
+        "value" : 6,
+        "unit" : "month",
+        "system" : "http://unitsofmeasure.org",
+        "code" : "mo"
+      }
+    }],
+    "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/sic-instruction"
+  },
+  {
+    "extension" : [{
+      "url" : "limitation",
+      "valueCoding" : {
+        "system" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med",
+        "code" : "SIC"
+      }
+    },
+    {
+      "url" : "formItem",
+      "valueString" : "236a"
+    },
+    {
+      "url" : "dueEvent",
+      "valueCode" : "at-next-revalidation"
+    }],
+    "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/sic-instruction"
+  }],
+  "status" : "final",
+  "code" : {
+    "coding" : [{
+      "system" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section",
+      "code" : "fitness"
+    }]
+  },
+  "subject" : {
+    "reference" : "Patient/ExamplePilotClass1"
+  },
+  "focus" : [{
+    "reference" : "Condition/ExampleConditionFictive"
+  }],
+  "effectiveDateTime" : "2026-04-23",
+  "performer" : [{
+    "reference" : "Practitioner/ExampleAME"
+  }],
+  "valueCodeableConcept" : {
+    "coding" : [{
+      "system" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/fitness-outcome",
+      "code" : "fit-with-limitations"
+    }]
+  }
+}

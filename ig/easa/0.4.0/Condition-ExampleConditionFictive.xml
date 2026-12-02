@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Condition xmlns="http://hl7.org/fhir">
+  <id value="ExampleConditionFictive"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: Condition ExampleConditionFictive</b></p><a name="ExampleConditionFictive"> </a><a name="hcExampleConditionFictive"> </a><p><b>clinicalStatus</b>: <span title="Codes:{http://terminology.hl7.org/CodeSystem/condition-clinical active}">Active</span></p><p><b>code</b>: <span title="Codes:">Fictitious condition (example)</span></p><p><b>subject</b>: <a href="Patient-ExamplePilotClass1.html">Alex EXEMPLE  (no stated gender), DoB: 1986-04-15 ( License number: XX.FCL.00000)</a></p></div>
+  </text>
+  <clinicalStatus>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/condition-clinical"/>
+      <code value="active"/>
+    </coding>
+  </clinicalStatus>
+  <code>
+    <text value="Fictitious condition (example)"/>
+  </code>
+  <subject>
+    <reference value="Patient/ExamplePilotClass1"/>
+  </subject>
+</Condition>

@@ -1,6 +1,5 @@
 {
-  "version" : "0.3.0",
-  "date" : "20261201223349",
-  "notForPublication" : true,
+  "version" : "0.4.0",
+  "date" : "20261202033022",
   "name" : "org.aeromedical-fhir.easa.r4"
 }

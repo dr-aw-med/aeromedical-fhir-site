@@ -1,0 +1,83 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-examination-type> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "aeromedical-examination-type"] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem aeromedical-examination-type</b></p><a name=\"aeromedical-examination-type\"> </a><a name=\"hcaeromedical-examination-type\"> </a><p>This case-sensitive code system <code>https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-examination-type</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">initial<a name=\"aeromedical-examination-type-initial\"> </a></td><td>Initial</td><td>First issue for the class applied for — MED.A.040(b); ATCO.MED.A.040(b).</td></tr><tr><td style=\"white-space:nowrap\">revalidation<a name=\"aeromedical-examination-type-revalidation\"> </a></td><td>Revalidation</td><td>Revalidation, within the 45-day window before the expiry date — MED.A.045(b); ATCO.MED.A.045(b).</td></tr><tr><td style=\"white-space:nowrap\">renewal<a name=\"aeromedical-examination-type-renewal\"> </a></td><td>Renewal</td><td>Renewal, the expiry date having passed — MED.A.045(c); ATCO.MED.A.045(c).</td></tr><tr><td style=\"white-space:nowrap\">special-referral<a name=\"aeromedical-examination-type-special-referral\"> </a></td><td>Special referral</td><td>Box \"Special referral\" of item 201 of the examination form — AMC1 ARA.MED.135(b);(c), forms for classes 1-3 and LAPL; \"Referral\" in the ATCO form, AMC1 ATCO.AR.F.020. The text NAMES this box without defining it for the general examination; the only definition found is that of the ophthalmology form: \"NON-ROUTINE examination for assessment of an ophthalmological symptom or finding\" (GM1 ARA.MED.135(b);(c)).</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-examination-type"] ;
+  fhir:CodeSystem.identifier [
+     fhir:index -1 ;
+     fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
+     fhir:Identifier.value [ fhir:value "urn:oid:2.25.337946871179614059502958299119580988825.16.5" ]
+  ] ;
+  fhir:CodeSystem.version [ fhir:value "0.4.0"] ;
+  fhir:CodeSystem.name [ fhir:value "ExaminationTypeCS"] ;
+  fhir:CodeSystem.title [ fhir:value "Aeromedical Examination Type (code system)"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "false"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T03:29:09+00:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.publisher [ fhir:value "Medcore SAS"] ;
+  fhir:CodeSystem.contact [
+     fhir:index -1 ;
+     fhir:ContactDetail.name [ fhir:value "Medcore SAS" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index -1 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://aeromedical-fhir.org" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ContactPoint.system [ fhir:value "email" ] ;
+       fhir:ContactPoint.value [ fhir:value "contact@aeromedical-fhir.org" ]
+     ]
+  ] ;
+  fhir:CodeSystem.description [ fhir:value "Nature of the visit that produces the document. An axis distinct from the status."] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "http://unstats.un.org/unsd/methods/m49/m49.htm" ] ;
+       fhir:Coding.code [ fhir:value "150" ] ;
+       fhir:Coding.display [ fhir:value "Europe" ]
+     ]
+  ] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "4"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "initial" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Initial" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "First issue for the class applied for — MED.A.040(b); ATCO.MED.A.040(b)." ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "revalidation" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Revalidation" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Revalidation, within the 45-day window before the expiry date — MED.A.045(b); ATCO.MED.A.045(b)." ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "renewal" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Renewal" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Renewal, the expiry date having passed — MED.A.045(c); ATCO.MED.A.045(c)." ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "special-referral" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Special referral" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Box \"Special referral\" of item 201 of the examination form — AMC1 ARA.MED.135(b);(c), forms for classes 1-3 and LAPL; \"Referral\" in the ATCO form, AMC1 ATCO.AR.F.020. The text NAMES this box without defining it for the general examination; the only definition found is that of the ophthalmology form: \"NON-ROUTINE examination for assessment of an ophthalmological symptom or finding\" (GM1 ARA.MED.135(b);(c))." ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-examination-type.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

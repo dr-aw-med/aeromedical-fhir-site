@@ -1,4 +1,4 @@
-# Limitation Codes — Part-ATCO.MED (class 3) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
+# Limitation Codes — Part-ATCO.MED (class 3) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.4.0
 
 ## ValueSet: Limitation Codes — Part-ATCO.MED (class 3) 
 
@@ -29,13 +29,32 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:2.25.337946871179614059502958299119580988825.48.11"
   }],
-  "version" : "0.3.0",
+  "version" : "0.4.0",
   "name" : "LimitationPartAtcoMedVS",
   "title" : "Limitation Codes — Part-ATCO.MED (class 3)",
   "status" : "draft",
-  "date" : "2026-12-01T22:33:49+00:00",
+  "experimental" : false,
+  "date" : "2026-12-02T03:30:22+00:00",
   "publisher" : "Medcore SAS",
+  "contact" : [{
+    "name" : "Medcore SAS",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://aeromedical-fhir.org"
+    },
+    {
+      "system" : "email",
+      "value" : "contact@aeromedical-fhir.org"
+    }]
+  }],
   "description" : "The 11 codes of AMC2 ATCO.MED.B.001(a). Class 3. Contains VXL and VXN, specific to this class.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "http://unstats.un.org/unsd/methods/m49/m49.htm",
+      "code" : "150",
+      "display" : "Europe"
+    }]
+  }],
   "compose" : {
     "include" : [{
       "system" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-atco-med"

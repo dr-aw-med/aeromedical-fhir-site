@@ -17,13 +17,31 @@
     }
   }],
   "url" : "https://aeromedical-fhir.org/ig/easa/ImplementationGuide/org.aeromedical-fhir.easa",
-  "version" : "0.3.0",
+  "version" : "0.4.0",
   "name" : "AeromedicalEU",
   "title" : "Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED)",
   "status" : "draft",
-  "date" : "2026-12-01T22:33:49+00:00",
+  "date" : "2026-12-02T03:30:22+00:00",
   "publisher" : "Medcore SAS",
+  "contact" : [{
+    "name" : "Medcore SAS",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://aeromedical-fhir.org"
+    },
+    {
+      "system" : "email",
+      "value" : "contact@aeromedical-fhir.org"
+    }]
+  }],
   "description" : "FHIR profiles, extensions and terminologies for European aeromedical fitness data. Covers classes 1, 2 and 3, the LAPL and the cabin crew medical report. Describes the data that the software of the examining doctor (AME, GMP or OHMP) transmits to the licensing authority or, for the cabin crew medical report, to the competent authority — not the document that the authority then issues.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "http://unstats.un.org/unsd/methods/m49/m49.htm",
+      "code" : "150",
+      "display" : "Europe"
+    }]
+  }],
   "packageId" : "org.aeromedical-fhir.easa",
   "license" : "CC0-1.0",
   "fhirVersion" : ["4.0.1"],
@@ -38,16 +56,6 @@
     "version" : "7.5.0"
   },
   {
-    "id" : "hl7ext",
-    "extension" : [{
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment",
-      "valueMarkdown" : "Automatically added as a dependency - all IGs depend on the HL7 Extension Pack"
-    }],
-    "uri" : "http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions",
-    "packageId" : "hl7.fhir.uv.extensions.r4",
-    "version" : "5.4.1"
-  },
-  {
     "id" : "hl7_fhir_uv_ips",
     "uri" : "http://hl7.org/fhir/uv/ips/ImplementationGuide/hl7.fhir.uv.ips",
     "packageId" : "hl7.fhir.uv.ips",
@@ -57,7 +65,13 @@
     "id" : "hl7_fhir_uv_sdc",
     "uri" : "http://hl7.org/fhir/uv/sdc/ImplementationGuide/hl7.fhir.uv.sdc",
     "packageId" : "hl7.fhir.uv.sdc",
-    "version" : "3.0.0"
+    "version" : "4.0.0"
+  },
+  {
+    "id" : "hl7_fhir_uv_extensions_r4",
+    "uri" : "http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions",
+    "packageId" : "hl7.fhir.uv.extensions.r4",
+    "version" : "5.4.1"
   },
   {
     "id" : "hl7_fhir_uv_tools_r4",
@@ -84,7 +98,7 @@
       },
       {
         "url" : "value",
-        "valueString" : "ci-build"
+        "valueString" : "draft"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
     },
@@ -107,6 +121,17 @@
       {
         "url" : "value",
         "valueString" : "Bundle/BundleNegativeCabinCrewOutcome"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueCode" : "no-validate"
+      },
+      {
+        "url" : "value",
+        "valueString" : "Bundle/BundleNegativeCabinCrewTwoCodings"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
     },
@@ -173,6 +198,17 @@
       {
         "url" : "value",
         "valueString" : "Bundle/BundleNegativeEamrSubsectionCondition"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueCode" : "no-validate"
+      },
+      {
+        "url" : "value",
+        "valueString" : "Composition/NegativeCabinCrewReportTwoCodings"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
     },
@@ -1100,6 +1136,22 @@
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Organization"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Organization-ExampleAeMC.html"
+      }],
+      "reference" : {
+        "reference" : "Organization/ExampleAeMC"
+      },
+      "name" : "Example — aero-medical centre (fictitious)",
+      "description" : "Fictitious aero-medical centre (AeMC). FICTITIOUS DATA.",
+      "exampleCanonical" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-centre"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "Patient"
       },
       {
@@ -1832,6 +1884,22 @@
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Bundle-BundleNegativeCabinCrewTwoCodings.html"
+      }],
+      "reference" : {
+        "reference" : "Bundle/BundleNegativeCabinCrewTwoCodings"
+      },
+      "name" : "NEGATIVE — Bundle: cabin crew report, section code with two codings (must fail)",
+      "description" : "**INVALID ON PURPOSE.** `NegativeCabinCrewReportTwoCodings` with the resources it cites, in a `document` Bundle.\nMust fail on `pnc-outcome-fit-or-unfit`.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Bundle"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Bundle-BundleNegativeCertificateExamResults.html"
       }],
       "reference" : {
@@ -1935,6 +2003,22 @@
       },
       "name" : "NEGATIVE — cabin crew report whose outcome is \"fit-with-limitations\" (must fail)",
       "description" : "**INVALID ON PURPOSE.** Cabin crew report whose fitness assessment (`NegativeFitnessCabinCrewWithLimitations`)\ncarries `fit-with-limitations`. The text says \"fit or unfit\"; the limitations are a separate element.\nMust fail on `pnc-outcome-fit-or-unfit`.",
+      "exampleCanonical" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Composition"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Composition-NegativeCabinCrewReportTwoCodings.html"
+      }],
+      "reference" : {
+        "reference" : "Composition/NegativeCabinCrewReportTwoCodings"
+      },
+      "name" : "NEGATIVE — cabin crew report, outcome \"fit-with-limitations\", section code with two codings (must fail)",
+      "description" : "**INVALID ON PURPOSE.** Same defect as `NegativeCabinCrewReportWithLimitedFit`, but the code of the\nfitness section carries **two codings**: the code of this guide and a code of the sending system.\nAn invariant that compares `code.coding.code` to a single value does not see this section and\nlets the report pass. Must fail on `pnc-outcome-fit-or-unfit`.",
       "exampleCanonical" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"
     },
     {

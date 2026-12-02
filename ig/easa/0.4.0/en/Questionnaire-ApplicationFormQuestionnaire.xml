@@ -1,0 +1,1436 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Questionnaire xmlns="http://hl7.org/fhir">
+  <id value="ApplicationFormQuestionnaire"/>
+  <meta>
+    <profile value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/easa-form-questionnaire"/>
+  </meta>
+  <language value="en"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: Questionnaire ApplicationFormQuestionnaire</b></p><a name="ApplicationFormQuestionnaire"> </a><a name="hcApplicationFormQuestionnaire"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-easa-form-questionnaire.html">EASA Form Questionnaire</a></p></div><b>Structure</b><table border="1" cellpadding="0" cellspacing="0" class="xhtTableBorder1"><tr class="xhtRowBorder2"><th scope="col" style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/formats.html#table" title="The linkID for the item">LinkID</a></th><th scope="col" style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/formats.html#table" title="Text for the item">Text</a></th><th scope="col" style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/formats.html#table" title="Minimum and Maximum # of times the item can appear in the instance">Cardinality</a></th><th scope="col" style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/formats.html#table" title="The type of the item">Type</a></th><th scope="col" style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/formats.html#table" title="Additional information about the item">Description &amp; Constraints</a><span style="float: right"><a href="https://hl7.org/fhir/R4/formats.html#table" title="Legend for this format"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH3goXBCwdPqAP0wAAAldJREFUOMuNk0tIlFEYhp9z/vE2jHkhxXA0zJCMitrUQlq4lnSltEqCFhFG2MJFhIvIFpkEWaTQqjaWZRkp0g26URZkTpbaaOJkDqk10szoODP//7XIMUe0elcfnPd9zsfLOYplGrpRwZaqTtw3K7PtGem7Q6FoidbGgqHVy/HRb669R+56zx7eRV1L31JGxYbBtjKK93cxeqfyQHbehkZbUkK20goELEuIzEd+dHS+qz/Y8PTSif0FnGkbiwcAjHaU1+QWOptFiyCLp/LnKptpqIuXHx6rbR26kJcBX3yLgBfnd7CxwJmflpP2wUg0HIAoUUpZBmKzELGWcN8nAr6Gpu7tLU/CkwAaoKTWRSQyt89Q8w6J+oVQkKnBoblH7V0PPvUOvDYXfopE/SJmALsxnVm6LbkotrUtNowMeIrVrBcBpaMmdS0j9df7abpSuy7HWehwJdt1lhVwi/J58U5beXGAF6c3UXLycw1wdFklArBn87xdh0ZsZtArghBdAA3+OEDVubG4UEzP6x1FOWneHh2VDAHBAt80IbdXDcesNoCvs3E5AFyNSU5nbrDPZpcUEQQTFZiEVx+51fxMhhyJEAgvlriadIJZZksRuwBYMOPBbO3hePVVqgEJhFeUuFLhIPkRP6BQLIBrmMenujm/3g4zc398awIe90Zb5A1vREALqneMcYgP/xVQWlG+Ncu5vgwwlaUNx+3799rfe96u9K0JSDXcOzOTJg4B6IgmXfsygc7/Bvg9g9E58/cDVmGIBOP/zT8Bz1zqWqpbXIsd0O9hajXfL6u4BaOS6SeWAAAAAElFTkSuQmCC" alt="doco" style="background-color: inherit"/></a></span></th></tr><tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_q_root.gif" alt="" style="background-color: white; background-color: inherit" title="QuestionnaireRoot" class="hierarchy"/> ApplicationForm</td><td style="" class="hierarchy xhtCellBorder1">The application form for a medical certificate: items 1 to 31 and history 101 to 179. Each `linkId` is the box number of the official form; each label is copied from the English text of EASA.</td><td style="" class="hierarchy xhtCellBorder1"/><td style="" class="hierarchy xhtCellBorder1">Questionnaire</td><td style="" class="hierarchy xhtCellBorder1">https://aeromedical-fhir.org/ig/easa/Questionnaire/ApplicationFormQuestionnaire#0.4.0</td></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck10.png)" id="item.1" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / </span>1</td><td style="" class="hierarchy xhtCellBorder1">State of licence issue</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck10.png)" id="item.2" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: white; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / </span>2</td><td style="" class="hierarchy xhtCellBorder1">Medical certificate applied for</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-coding">coding</a></td><td style="" class="hierarchy xhtCellBorder1">Options: <a href="#opt-item.2">4 options</a></td></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck10.png)" id="item.3" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / </span>3</td><td style="" class="hierarchy xhtCellBorder1">Surname</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck10.png)" id="item.4" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / </span>4</td><td style="" class="hierarchy xhtCellBorder1">Previous surname(s)</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck10.png)" id="item.5" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / </span>5</td><td style="" class="hierarchy xhtCellBorder1">Forenames</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck10.png)" id="item.6" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="" style="background-color: white; background-color: inherit" title="date" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / </span>6</td><td style="" class="hierarchy xhtCellBorder1">Date of birth (dd/mm/yyyy)</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck10.png)" id="item.7" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / </span>7</td><td style="" class="hierarchy xhtCellBorder1">Sex</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-coding">coding</a></td><td style="" class="hierarchy xhtCellBorder1">Options: <a href="#opt-item.7">2 options</a></td></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck10.png)" id="item.8" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / </span>8</td><td style="" class="hierarchy xhtCellBorder1">Place and country of birth</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck10.png)" id="item.9" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / </span>9</td><td style="" class="hierarchy xhtCellBorder1">Nationality</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck11.png)" id="item.10" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / </span>10</td><td style="" class="hierarchy xhtCellBorder1">Permanent address</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck110.png)" id="item.10-country" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 10 / </span>10-country</td><td style="" class="hierarchy xhtCellBorder1">Country</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck110.png)" id="item.10-telephone" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 10 / </span>10-telephone</td><td style="" class="hierarchy xhtCellBorder1">Telephone No.</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck110.png)" id="item.10-mobile" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 10 / </span>10-mobile</td><td style="" class="hierarchy xhtCellBorder1">Mobile No.</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck100.png)" id="item.10-email" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 10 / </span>10-email</td><td style="" class="hierarchy xhtCellBorder1">e-mail</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck11.png)" id="item.11" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / </span>11</td><td style="" class="hierarchy xhtCellBorder1">Postal address (if different)</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck110.png)" id="item.11-country" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 11 / </span>11-country</td><td style="" class="hierarchy xhtCellBorder1">Country</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck100.png)" id="item.11-telephone" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 11 / </span>11-telephone</td><td style="" class="hierarchy xhtCellBorder1">Telephone No.</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck10.png)" id="item.12" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: white; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / </span>12</td><td style="" class="hierarchy xhtCellBorder1">Application</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-coding">coding</a></td><td style="" class="hierarchy xhtCellBorder1">Options: <a href="#opt-item.12">2 options</a></td></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck10.png)" id="item.13" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / </span>13</td><td style="" class="hierarchy xhtCellBorder1">Medical certificate/EAMR ID number</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck11.png)" id="item.14" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: white; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / </span>14</td><td style="" class="hierarchy xhtCellBorder1">Type of licence applied for</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-coding">coding</a></td><td style="" class="hierarchy xhtCellBorder1">Options: <a href="#opt-item.14">11 options</a></td></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck100.png)" id="item.14-wing" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 14 / </span>14-wing</td><td style="" class="hierarchy xhtCellBorder1">Please specify whether Fixed Wing / Rotary Wing / Both</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-coding">coding</a></td><td style="" class="hierarchy xhtCellBorder1">Options: <a href="#opt-item.14-wing">3 options</a></td></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck10.png)" id="item.15" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / </span>15</td><td style="" class="hierarchy xhtCellBorder1">Occupation (principal)</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck10.png)" id="item.16" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / </span>16</td><td style="" class="hierarchy xhtCellBorder1">Employer</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck11.png)" id="item.17" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: white; background-color: inherit" title="group" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / </span>17</td><td style="" class="hierarchy xhtCellBorder1">Last medical examination</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-group">group</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck110.png)" id="item.17-date" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="date" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 17 / </span>17-date</td><td style="" class="hierarchy xhtCellBorder1">Date</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck110.png)" id="item.17-place" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 17 / </span>17-place</td><td style="" class="hierarchy xhtCellBorder1">Place</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck100.png)" id="item.17-completed" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 17 / </span>17-completed</td><td style="" class="hierarchy xhtCellBorder1">Completed</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck11.png)" id="item.18" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / </span>18</td><td style="" class="hierarchy xhtCellBorder1">Aviation licence(s) held (type)</td><td style="" class="hierarchy xhtCellBorder1">0..*</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck110.png)" id="item.18-number" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 18 / </span>18-number</td><td style="" class="hierarchy xhtCellBorder1">Licence number</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck100.png)" id="item.18-state" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 18 / </span>18-state</td><td style="" class="hierarchy xhtCellBorder1">State of issue</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck11.png)" id="item.19" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / </span>19</td><td style="" class="hierarchy xhtCellBorder1">Any Limitations on Licence/ Medical Certificate</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck100.png)" id="item.19-details" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 19 / </span>19-details</td><td style="" class="hierarchy xhtCellBorder1">Details</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="" class="hierarchy xhtCellBorder1">Enable When: <span><a href="#item.19">19</a> = true</span></td></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck11.png)" id="item.20" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / </span>20</td><td style="" class="hierarchy xhtCellBorder1">Have you ever had an aviation medical certificate denied, suspended or revoked by any licensing authority?</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck110.png)" id="item.20-date" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="" style="background-color: white; background-color: inherit" title="date" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 20 / </span>20-date</td><td style="" class="hierarchy xhtCellBorder1">Date</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td><td style="" class="hierarchy xhtCellBorder1">Enable When: <span><a href="#item.20">20</a> = true</span></td></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck110.png)" id="item.20-country" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 20 / </span>20-country</td><td style="" class="hierarchy xhtCellBorder1">Country</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="" class="hierarchy xhtCellBorder1">Enable When: <span><a href="#item.20">20</a> = true</span></td></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck100.png)" id="item.20-details" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 20 / </span>20-details</td><td style="" class="hierarchy xhtCellBorder1">Details</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="" class="hierarchy xhtCellBorder1">Enable When: <span><a href="#item.20">20</a> = true</span></td></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck10.png)" id="item.21" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-decimal.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="decimal" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / </span>21</td><td style="" class="hierarchy xhtCellBorder1">Flight time hours total</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-decimal">decimal</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck10.png)" id="item.22" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-decimal.png" alt="" style="background-color: white; background-color: inherit" title="decimal" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / </span>22</td><td style="" class="hierarchy xhtCellBorder1">Flight time hours since last medical</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-decimal">decimal</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck10.png)" id="item.23" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / </span>23</td><td style="" class="hierarchy xhtCellBorder1">Aircraft class /type(s) presently flown</td><td style="" class="hierarchy xhtCellBorder1">0..*</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck11.png)" id="item.24" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / </span>24</td><td style="" class="hierarchy xhtCellBorder1">Any aviation accident medical event whilst exercising the privileges of the licence since the last medical examination?</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck110.png)" id="item.24-date" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="date" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 24 / </span>24-date</td><td style="" class="hierarchy xhtCellBorder1">Date</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td><td style="" class="hierarchy xhtCellBorder1">Enable When: <span><a href="#item.24">24</a> = true</span></td></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck110.png)" id="item.24-place" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 24 / </span>24-place</td><td style="" class="hierarchy xhtCellBorder1">Place</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="" class="hierarchy xhtCellBorder1">Enable When: <span><a href="#item.24">24</a> = true</span></td></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck100.png)" id="item.24-details" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 24 / </span>24-details</td><td style="" class="hierarchy xhtCellBorder1">Details</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="" class="hierarchy xhtCellBorder1">Enable When: <span><a href="#item.24">24</a> = true</span></td></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck11.png)" id="item.25" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: white; background-color: inherit" title="group" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / </span>25</td><td style="" class="hierarchy xhtCellBorder1">Current/intended pilot activity</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-group">group</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck110.png)" id="item.25-activity" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 25 / </span>25-activity</td><td style="" class="hierarchy xhtCellBorder1">null</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-coding">coding</a></td><td style="" class="hierarchy xhtCellBorder1">Options: <a href="#opt-item.25-activity">3 options</a></td></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck100.png)" id="item.25-crew" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: white; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 25 / </span>25-crew</td><td style="" class="hierarchy xhtCellBorder1">null</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-coding">coding</a></td><td style="" class="hierarchy xhtCellBorder1">Options: <a href="#opt-item.25-crew">2 options</a></td></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck10.png)" id="item.26" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / </span>26</td><td style="" class="hierarchy xhtCellBorder1">Current/intended ATC activity</td><td style="" class="hierarchy xhtCellBorder1">0..*</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-coding">coding</a></td><td style="" class="hierarchy xhtCellBorder1">Options: <a href="#opt-item.26">6 options</a></td></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck11.png)" id="item.27" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: white; background-color: inherit" title="group" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / </span>27</td><td style="" class="hierarchy xhtCellBorder1">null</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-group">group</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck111.png)" id="item.27-alcohol" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 27 / </span>27-alcohol</td><td style="" class="hierarchy xhtCellBorder1">Do you drink alcohol?</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck1100.png)" id="item.27-alcohol-amount" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 27 / 27-alcohol / </span>27-alcohol-amount</td><td style="" class="hierarchy xhtCellBorder1">state average weekly amount</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="" class="hierarchy xhtCellBorder1">Enable When: <span><a href="#item.27-alcohol">27-alcohol</a> = true</span></td></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck101.png)" id="item.27-drugs" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 27 / </span>27-drugs</td><td style="" class="hierarchy xhtCellBorder1">Do you use drugs?</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck1000.png)" id="item.27-drugs-type" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 27 / 27-drugs / </span>27-drugs-type</td><td style="" class="hierarchy xhtCellBorder1">state the type</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="" class="hierarchy xhtCellBorder1">Enable When: <span><a href="#item.27-drugs">27-drugs</a> = true</span></td></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck11.png)" id="item.28" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / </span>28</td><td style="" class="hierarchy xhtCellBorder1">Do you currently use any medication?</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck100.png)" id="item.28-details" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 28 / </span>28-details</td><td style="" class="hierarchy xhtCellBorder1">State drug, dose, date started and why</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="" class="hierarchy xhtCellBorder1">Enable When: <span><a href="#item.28">28</a> = true</span></td></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck11.png)" id="item.29" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / </span>29</td><td style="" class="hierarchy xhtCellBorder1">Do you smoke tobacco?</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-coding">coding</a></td><td style="" class="hierarchy xhtCellBorder1">Options: <a href="#opt-item.29">3 options</a><br/>Question Code: <a href="https://loinc.org/" title="http://loinc.org">LOINC</a>#72166-2 &quot;Tobacco smoking status&quot;</td></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck110.png)" id="item.29-stopped" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="" style="background-color: white; background-color: inherit" title="date" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 29 / </span>29-stopped</td><td style="" class="hierarchy xhtCellBorder1">date stopped</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck100.png)" id="item.29-type-amount" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 29 / </span>29-type-amount</td><td style="" class="hierarchy xhtCellBorder1">state type and amount</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck10.png)" id="item.30" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-text.png" alt="" style="background-color: white; background-color: inherit" title="text" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / </span>30</td><td style="" class="hierarchy xhtCellBorder1">Remarks</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-text">text</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck11.png)" id="item.101-179" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="group" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / </span>101-179</td><td style="" class="hierarchy xhtCellBorder1">General and medical history: Do you have, or have you ever had, any of the following? (Please tick a response for each question). If yes, give details in the remarks section (30).</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-group">group</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck110.png)" id="item.101" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / </span>101</td><td style="" class="hierarchy xhtCellBorder1">Eye trouble/eye operation</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck110.png)" id="item.102" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / </span>102</td><td style="" class="hierarchy xhtCellBorder1">Spectacles and/or contact lenses ever worn</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck110.png)" id="item.103" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / </span>103</td><td style="" class="hierarchy xhtCellBorder1">Spectacle/contact lens prescriptions change since last medical exam.</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck110.png)" id="item.104" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / </span>104</td><td style="" class="hierarchy xhtCellBorder1">Hay fever, other allergy</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck110.png)" id="item.105" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / </span>105</td><td style="" class="hierarchy xhtCellBorder1">Asthma, lung disease</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck110.png)" id="item.106" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / </span>106</td><td style="" class="hierarchy xhtCellBorder1">Heart or vascular trouble</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck110.png)" id="item.107" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / </span>107</td><td style="" class="hierarchy xhtCellBorder1">High or low blood pressure</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck110.png)" id="item.108" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / </span>108</td><td style="" class="hierarchy xhtCellBorder1">Kidney stone or blood in urine</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck110.png)" id="item.109" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / </span>109</td><td style="" class="hierarchy xhtCellBorder1">Diabetes, hormone disorder</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck110.png)" id="item.110" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / </span>110</td><td style="" class="hierarchy xhtCellBorder1">Stomach, liver or intestinal trouble</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck110.png)" id="item.111" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / </span>111</td><td style="" class="hierarchy xhtCellBorder1">Deafness, ear disorder</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck110.png)" id="item.112" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / </span>112</td><td style="" class="hierarchy xhtCellBorder1">Nose, throat or speech disorder</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck110.png)" id="item.113" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / </span>113</td><td style="" class="hierarchy xhtCellBorder1">Head injury or concussion</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck110.png)" id="item.114" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / </span>114</td><td style="" class="hierarchy xhtCellBorder1">Frequent or severe headaches</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck110.png)" id="item.115" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / </span>115</td><td style="" class="hierarchy xhtCellBorder1">Dizziness or fainting spells</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck110.png)" id="item.116" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / </span>116</td><td style="" class="hierarchy xhtCellBorder1">Unconsciousness for any reason</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck110.png)" id="item.117" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / </span>117</td><td style="" class="hierarchy xhtCellBorder1">Neurological disorders; stroke, epilepsy, seizure, paralysis, etc</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck110.png)" id="item.118" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / </span>118</td><td style="" class="hierarchy xhtCellBorder1">Psychological/ psychiatric trouble of any sort</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck110.png)" id="item.119" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / </span>119</td><td style="" class="hierarchy xhtCellBorder1">misuse of psychoactive substances</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck110.png)" id="item.120" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / </span>120</td><td style="" class="hierarchy xhtCellBorder1">Attempted suicide or self-harm</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck110.png)" id="item.121" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / </span>121</td><td style="" class="hierarchy xhtCellBorder1">Motion sickness requiring medication</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck110.png)" id="item.122" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / </span>122</td><td style="" class="hierarchy xhtCellBorder1">Anaemia / Sickle cell trait/other blood disorders</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck110.png)" id="item.123" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / </span>123</td><td style="" class="hierarchy xhtCellBorder1">Malaria or other tropical disease</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck110.png)" id="item.124" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / </span>124</td><td style="" class="hierarchy xhtCellBorder1">A positive HIV test</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck110.png)" id="item.125" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / </span>125</td><td style="" class="hierarchy xhtCellBorder1">Sexually transmitted disease</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck110.png)" id="item.126" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / </span>126</td><td style="" class="hierarchy xhtCellBorder1">Sleep disorder/ apnoea syndrome</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck110.png)" id="item.127" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / </span>127</td><td style="" class="hierarchy xhtCellBorder1">Musculoskeletal illness/impairment</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck110.png)" id="item.128" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / </span>128</td><td style="" class="hierarchy xhtCellBorder1">Any other illness or injury</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck110.png)" id="item.129" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / </span>129</td><td style="" class="hierarchy xhtCellBorder1">Admission to hospital</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck110.png)" id="item.130" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / </span>130</td><td style="" class="hierarchy xhtCellBorder1">Visit to medical practitioner or mental health specialist since last medical examination</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck110.png)" id="item.131" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / </span>131</td><td style="" class="hierarchy xhtCellBorder1">Refusal of life insurance</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck110.png)" id="item.132" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / </span>132</td><td style="" class="hierarchy xhtCellBorder1">Refusal of aviation licence</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck110.png)" id="item.133" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / </span>133</td><td style="" class="hierarchy xhtCellBorder1">Medical rejection from or for military service</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck110.png)" id="item.134" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / </span>134</td><td style="" class="hierarchy xhtCellBorder1">Award of pension or compensation for injury or illness</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck111.png)" id="item.150-151" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: white; background-color: inherit" title="group" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / </span>150-151</td><td style="" class="hierarchy xhtCellBorder1">Females only</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-group">group</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck1110.png)" id="item.150" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / 150-151 / </span>150</td><td style="" class="hierarchy xhtCellBorder1">Gynaecological, menstrual problems</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck1100.png)" id="item.151" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / 150-151 / </span>151</td><td style="" class="hierarchy xhtCellBorder1">Are you pregnant?</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck101.png)" id="item.170-179" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="group" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / </span>170-179</td><td style="" class="hierarchy xhtCellBorder1">Family history of</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-group">group</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck1010.png)" id="item.170" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / 170-179 / </span>170</td><td style="" class="hierarchy xhtCellBorder1">Heart or vascular disease</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck1010.png)" id="item.171" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / 170-179 / </span>171</td><td style="" class="hierarchy xhtCellBorder1">High blood pressure</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck1010.png)" id="item.172" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / 170-179 / </span>172</td><td style="" class="hierarchy xhtCellBorder1">High cholesterol level</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck1010.png)" id="item.173" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / 170-179 / </span>173</td><td style="" class="hierarchy xhtCellBorder1">Epilepsy</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck1010.png)" id="item.174" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / 170-179 / </span>174</td><td style="" class="hierarchy xhtCellBorder1">Mental illness or suicide</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck1010.png)" id="item.175" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / 170-179 / </span>175</td><td style="" class="hierarchy xhtCellBorder1">Diabetes</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck1010.png)" id="item.176" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / 170-179 / </span>176</td><td style="" class="hierarchy xhtCellBorder1">Tuberculosis</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck1010.png)" id="item.177" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / 170-179 / </span>177</td><td style="" class="hierarchy xhtCellBorder1">Allergy/ asthma/eczema</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck1010.png)" id="item.178" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / 170-179 / </span>178</td><td style="" class="hierarchy xhtCellBorder1">Inherited disorders</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck1000.png)" id="item.179" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 101-179 / 170-179 / </span>179</td><td style="" class="hierarchy xhtCellBorder1">Glaucoma</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck01.png)" id="item.31" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: white; background-color: inherit" title="group" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / </span>31</td><td style="" class="hierarchy xhtCellBorder1">Declaration</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-group">group</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck010.png)" id="item.31-declaration" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-display.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="display" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 31 / </span>31-declaration</td><td style="" class="hierarchy xhtCellBorder1">I hereby declare that I have carefully considered the statements made above and to the best of my belief they are complete and correct and that I have not withheld any relevant information or made any misleading statements. I understand that, if I have made any false or misleading statements in connection with this application, or fail to release the supporting medical information, the licensing authority may refuse to grant me a medical certificate or may withdraw any medical certificate granted, without prejudice to any other action applicable under national law.</td><td style="" class="hierarchy xhtCellBorder1"/><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-display">display</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck010.png)" id="item.31-release" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-display.png" alt="" style="background-color: white; background-color: inherit" title="display" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 31 / </span>31-release</td><td style="" class="hierarchy xhtCellBorder1">I hereby declare that I have been informed and I understand that all information provided to my AME contained in this report and its attachments and all information which is provided to my licensing authority and that relates to me, may be released to the medical assessor of my licensing authority, other health professionals and medical administration staff as part of the aero-medical assessment process and to the medical assessor of the competent authority of my AME, recognising that these documents or electronically stored data are to be used for the completion of an aero-medical assessment and for oversight purposes, providing that I or my physician may have access to them in accordance with national law. Medical confidentiality will be respected at all times.</td><td style="" class="hierarchy xhtCellBorder1"/><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-display">display</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck010.png)" id="item.31-disclosure" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-display.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="display" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 31 / </span>31-disclosure</td><td style="" class="hierarchy xhtCellBorder1">NOTIFICATION OF DISCLOSURE OF PERSONAL DATA: I hereby declare that I have been informed and I understand that the data contained in my medical certificate in accordance with point ARA.MED.130, or point ATCO.AR.F.005 of Regulation (EU) 2015/340 if applicable, may be electronically stored and made available to my AME in order to provide historical data required in point MED.A.035(b)(2)(ii)/(iii) or, if applicable, points ATCO.MED.A.035(b)(2)(ii) or ATCO.MED.A.035(b)(2)(iii), and to the medical assessors of the competent authorities of the Member States in order to facilitate the enforcement of point ARA.MED.150(c)(4).</td><td style="" class="hierarchy xhtCellBorder1"/><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-display">display</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck010.png)" id="item.31-date" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="" style="background-color: white; background-color: inherit" title="date" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 31 / </span>31-date</td><td style="" class="hierarchy xhtCellBorder1">Date</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowOdd"><td style="background-image: url(tbl_bck010.png)" id="item.31-applicant" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-attachment.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="attachment" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 31 / </span>31-applicant</td><td style="" class="hierarchy xhtCellBorder1">Signature of applicant</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-attachment">attachment</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr class="xhtRowBorder1 xhtRowEven"><td style="background-image: url(tbl_bck000.png)" id="item.31-ame" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-attachment.png" alt="" style="background-color: white; background-color: inherit" title="attachment" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ApplicationForm / 31 / </span>31-ame</td><td style="" class="hierarchy xhtCellBorder1">Signature of AME/(GMP)/ (medical assessor)</td><td style="" class="hierarchy xhtCellBorder1">0..1</td><td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-attachment">attachment</a></td><td style="" class="hierarchy xhtCellBorder1"/></tr>
+<tr><td colspan="5" class="hierarchy"><br/><a href="https://hl7.org/fhir/R4/formats.html#table" title="Legend for this format"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH3goXBCwdPqAP0wAAAldJREFUOMuNk0tIlFEYhp9z/vE2jHkhxXA0zJCMitrUQlq4lnSltEqCFhFG2MJFhIvIFpkEWaTQqjaWZRkp0g26URZkTpbaaOJkDqk10szoODP//7XIMUe0elcfnPd9zsfLOYplGrpRwZaqTtw3K7PtGem7Q6FoidbGgqHVy/HRb669R+56zx7eRV1L31JGxYbBtjKK93cxeqfyQHbehkZbUkK20goELEuIzEd+dHS+qz/Y8PTSif0FnGkbiwcAjHaU1+QWOptFiyCLp/LnKptpqIuXHx6rbR26kJcBX3yLgBfnd7CxwJmflpP2wUg0HIAoUUpZBmKzELGWcN8nAr6Gpu7tLU/CkwAaoKTWRSQyt89Q8w6J+oVQkKnBoblH7V0PPvUOvDYXfopE/SJmALsxnVm6LbkotrUtNowMeIrVrBcBpaMmdS0j9df7abpSuy7HWehwJdt1lhVwi/J58U5beXGAF6c3UXLycw1wdFklArBn87xdh0ZsZtArghBdAA3+OEDVubG4UEzP6x1FOWneHh2VDAHBAt80IbdXDcesNoCvs3E5AFyNSU5nbrDPZpcUEQQTFZiEVx+51fxMhhyJEAgvlriadIJZZksRuwBYMOPBbO3hePVVqgEJhFeUuFLhIPkRP6BQLIBrmMenujm/3g4zc398awIe90Zb5A1vREALqneMcYgP/xVQWlG+Ncu5vgwwlaUNx+3799rfe96u9K0JSDXcOzOTJg4B6IgmXfsygc7/Bvg9g9E58/cDVmGIBOP/zT8Bz1zqWqpbXIsd0O9hajXfL6u4BaOS6SeWAAAAAElFTkSuQmCC" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr></table><hr/><p><b>Options Sets</b></p><a name="opt-item.2"> </a><p><b>Answer options for 2 </b></p><ul><li style="font-size: 11px">class 1</li><li style="font-size: 11px">class 2</li><li style="font-size: 11px">LAPL</li><li style="font-size: 11px">class 3</li></ul><a name="opt-item.7"> </a><p><b>Answer options for 7 </b></p><ul><li style="font-size: 11px">Male</li><li style="font-size: 11px">Female</li></ul><a name="opt-item.12"> </a><p><b>Answer options for 12 </b></p><ul><li style="font-size: 11px">Initial</li><li style="font-size: 11px">Revalidation/Renewal</li></ul><a name="opt-item.14"> </a><p><b>Answer options for 14 </b></p><ul><li style="font-size: 11px">Airline Transport Pilot Licence</li><li style="font-size: 11px">Multi-Pilot Licence</li><li style="font-size: 11px">Commercial Pilot Licence/Instrument Rating</li><li style="font-size: 11px">Commercial Pilot Licence</li><li style="font-size: 11px">Private Pilot Licence/Instrument Rating</li><li style="font-size: 11px">Private Pilot Licence</li><li style="font-size: 11px">Sailplane Pilot Licence</li><li style="font-size: 11px">Balloon Pilot Licence</li><li style="font-size: 11px">Light Aircraft Pilot Licence</li><li style="font-size: 11px">Air Traffic Controller Licence</li><li style="font-size: 11px">Other – Please specify</li></ul><a name="opt-item.14-wing"> </a><p><b>Answer options for 14-wing </b></p><ul><li style="font-size: 11px">Fixed Wing</li><li style="font-size: 11px">Rotary Wing</li><li style="font-size: 11px">Both</li></ul><a name="opt-item.25-activity"> </a><p><b>Answer options for 25-activity </b></p><ul><li style="font-size: 11px">Commercial</li><li style="font-size: 11px">Non-commercial</li><li style="font-size: 11px">Other</li></ul><a name="opt-item.25-crew"> </a><p><b>Answer options for 25-crew </b></p><ul><li style="font-size: 11px">Single-pilot</li><li style="font-size: 11px">Multi-pilot</li></ul><a name="opt-item.26"> </a><p><b>Answer options for 26 </b></p><ul><li style="font-size: 11px">ADI</li><li style="font-size: 11px">APS</li><li style="font-size: 11px">ACS</li><li style="font-size: 11px">ADV</li><li style="font-size: 11px">APP</li><li style="font-size: 11px">ACP</li></ul><a name="opt-item.29"> </a><p><b>Answer options for 29 </b></p><ul><li style="font-size: 11px">No, never</li><li style="font-size: 11px">No, date stopped</li><li style="font-size: 11px">Yes, state type and amount</li></ul></div>
+  </text>
+  <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/regulatory-basis">
+    <valueString value="AMC1 ARA.MED.135(a)"/>
+  </extension>
+  <url value="https://aeromedical-fhir.org/ig/easa/Questionnaire/ApplicationFormQuestionnaire"/>
+  <identifier>
+    <system value="urn:ietf:rfc:3986"/>
+    <value value="urn:oid:2.25.337946871179614059502958299119580988825.35.1"/>
+  </identifier>
+  <version value="0.4.0"/>
+  <name value="ApplicationForm"/>
+  <title value="Application form for a medical certificate"/>
+  <status value="draft"/>
+  <experimental value="false"/>
+  <subjectType value="Patient"/>
+  <date value="2026-12-02T03:29:09+00:00"/>
+  <publisher value="Medcore SAS"/>
+  <contact>
+    <name value="Medcore SAS"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://aeromedical-fhir.org"/>
+    </telecom>
+    <telecom>
+      <system value="email"/>
+      <value value="contact@aeromedical-fhir.org"/>
+    </telecom>
+  </contact>
+  <description value="The application form for a medical certificate: items 1 to 31 and history 101 to 179. Each `linkId` is the box number of the official form; each label is copied from the English text of EASA."/>
+  <jurisdiction>
+    <coding>
+      <system value="http://unstats.un.org/unsd/methods/m49/m49.htm"/>
+      <code value="150"/>
+      <display value="Europe"/>
+    </coding>
+  </jurisdiction>
+  <copyright value="Form wording © European Union Aviation Safety Agency (EASA). Reproduction authorised, provided the source is acknowledged. Source: Easy Access Rules for Aircrew (Regulation (EU) No 1178/2011), AMC1 ARA.MED.135(a), November 2026."/>
+  <item>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+      <valueString value="1"/>
+    </extension>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+      <valueCode value="uncoded"/>
+    </extension>
+    <linkId value="1"/>
+    <text value="State of licence issue"/>
+    <type value="string"/>
+  </item>
+  <item>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+      <valueString value="2"/>
+    </extension>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+      <valueCode value="uncoded"/>
+    </extension>
+    <linkId value="2"/>
+    <text value="Medical certificate applied for"/>
+    <type value="choice"/>
+    <answerOption>
+      <valueString value="class 1"/>
+    </answerOption>
+    <answerOption>
+      <valueString value="class 2"/>
+    </answerOption>
+    <answerOption>
+      <valueString value="LAPL"/>
+    </answerOption>
+    <answerOption>
+      <valueString value="class 3"/>
+    </answerOption>
+  </item>
+  <item>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+      <valueString value="3"/>
+    </extension>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+      <valueCode value="uncoded"/>
+    </extension>
+    <linkId value="3"/>
+    <text value="Surname"/>
+    <type value="string"/>
+  </item>
+  <item>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+      <valueString value="4"/>
+    </extension>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+      <valueCode value="uncoded"/>
+    </extension>
+    <linkId value="4"/>
+    <text value="Previous surname(s)"/>
+    <type value="string"/>
+  </item>
+  <item>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+      <valueString value="5"/>
+    </extension>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+      <valueCode value="uncoded"/>
+    </extension>
+    <linkId value="5"/>
+    <text value="Forenames"/>
+    <type value="string"/>
+  </item>
+  <item>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+      <valueString value="6"/>
+    </extension>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+      <valueCode value="uncoded"/>
+    </extension>
+    <linkId value="6"/>
+    <text value="Date of birth (dd/mm/yyyy)"/>
+    <type value="date"/>
+  </item>
+  <item>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+      <valueString value="7"/>
+    </extension>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+      <valueCode value="uncoded"/>
+    </extension>
+    <linkId value="7"/>
+    <text value="Sex"/>
+    <type value="choice"/>
+    <answerOption>
+      <valueString value="Male"/>
+    </answerOption>
+    <answerOption>
+      <valueString value="Female"/>
+    </answerOption>
+  </item>
+  <item>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+      <valueString value="8"/>
+    </extension>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+      <valueCode value="uncoded"/>
+    </extension>
+    <linkId value="8"/>
+    <text value="Place and country of birth"/>
+    <type value="string"/>
+  </item>
+  <item>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+      <valueString value="9"/>
+    </extension>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+      <valueCode value="uncoded"/>
+    </extension>
+    <linkId value="9"/>
+    <text value="Nationality"/>
+    <type value="string"/>
+  </item>
+  <item>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+      <valueString value="10"/>
+    </extension>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+      <valueCode value="uncoded"/>
+    </extension>
+    <linkId value="10"/>
+    <text value="Permanent address"/>
+    <type value="string"/>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="10-country"/>
+      <text value="Country"/>
+      <type value="string"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="10-telephone"/>
+      <text value="Telephone No."/>
+      <type value="string"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="10-mobile"/>
+      <text value="Mobile No."/>
+      <type value="string"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="10-email"/>
+      <text value="e-mail"/>
+      <type value="string"/>
+    </item>
+  </item>
+  <item>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+      <valueString value="11"/>
+    </extension>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+      <valueCode value="uncoded"/>
+    </extension>
+    <linkId value="11"/>
+    <text value="Postal address (if different)"/>
+    <type value="string"/>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="11-country"/>
+      <text value="Country"/>
+      <type value="string"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="11-telephone"/>
+      <text value="Telephone No."/>
+      <type value="string"/>
+    </item>
+  </item>
+  <item>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+      <valueString value="12"/>
+    </extension>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+      <valueCode value="uncoded"/>
+    </extension>
+    <linkId value="12"/>
+    <text value="Application"/>
+    <type value="choice"/>
+    <answerOption>
+      <valueString value="Initial"/>
+    </answerOption>
+    <answerOption>
+      <valueString value="Revalidation/Renewal"/>
+    </answerOption>
+  </item>
+  <item>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+      <valueString value="13"/>
+    </extension>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+      <valueCode value="uncoded"/>
+    </extension>
+    <linkId value="13"/>
+    <text value="Medical certificate/EAMR ID number"/>
+    <type value="string"/>
+  </item>
+  <item>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+      <valueString value="14"/>
+    </extension>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+      <valueCode value="uncoded"/>
+    </extension>
+    <linkId value="14"/>
+    <text value="Type of licence applied for"/>
+    <type value="open-choice"/>
+    <answerOption>
+      <valueString value="Airline Transport Pilot Licence"/>
+    </answerOption>
+    <answerOption>
+      <valueString value="Multi-Pilot Licence"/>
+    </answerOption>
+    <answerOption>
+      <valueString value="Commercial Pilot Licence/Instrument Rating"/>
+    </answerOption>
+    <answerOption>
+      <valueString value="Commercial Pilot Licence"/>
+    </answerOption>
+    <answerOption>
+      <valueString value="Private Pilot Licence/Instrument Rating"/>
+    </answerOption>
+    <answerOption>
+      <valueString value="Private Pilot Licence"/>
+    </answerOption>
+    <answerOption>
+      <valueString value="Sailplane Pilot Licence"/>
+    </answerOption>
+    <answerOption>
+      <valueString value="Balloon Pilot Licence"/>
+    </answerOption>
+    <answerOption>
+      <valueString value="Light Aircraft Pilot Licence"/>
+    </answerOption>
+    <answerOption>
+      <valueString value="Air Traffic Controller Licence"/>
+    </answerOption>
+    <answerOption>
+      <valueString value="Other – Please specify"/>
+    </answerOption>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="14-wing"/>
+      <text value="Please specify whether Fixed Wing / Rotary Wing / Both"/>
+      <type value="choice"/>
+      <answerOption>
+        <valueString value="Fixed Wing"/>
+      </answerOption>
+      <answerOption>
+        <valueString value="Rotary Wing"/>
+      </answerOption>
+      <answerOption>
+        <valueString value="Both"/>
+      </answerOption>
+    </item>
+  </item>
+  <item>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+      <valueString value="15"/>
+    </extension>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+      <valueCode value="uncoded"/>
+    </extension>
+    <linkId value="15"/>
+    <text value="Occupation (principal)"/>
+    <type value="string"/>
+  </item>
+  <item>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+      <valueString value="16"/>
+    </extension>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+      <valueCode value="uncoded"/>
+    </extension>
+    <linkId value="16"/>
+    <text value="Employer"/>
+    <type value="string"/>
+  </item>
+  <item>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+      <valueString value="17"/>
+    </extension>
+    <linkId value="17"/>
+    <text value="Last medical examination"/>
+    <type value="group"/>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="17-date"/>
+      <text value="Date"/>
+      <type value="date"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="17-place"/>
+      <text value="Place"/>
+      <type value="string"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="17-completed"/>
+      <text value="Completed"/>
+      <type value="boolean"/>
+    </item>
+  </item>
+  <item>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+      <valueString value="18"/>
+    </extension>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+      <valueCode value="uncoded"/>
+    </extension>
+    <linkId value="18"/>
+    <text value="Aviation licence(s) held (type)"/>
+    <type value="string"/>
+    <repeats value="true"/>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="18-number"/>
+      <text value="Licence number"/>
+      <type value="string"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="18-state"/>
+      <text value="State of issue"/>
+      <type value="string"/>
+    </item>
+  </item>
+  <item>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+      <valueString value="19"/>
+    </extension>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+      <valueCode value="uncoded"/>
+    </extension>
+    <linkId value="19"/>
+    <text value="Any Limitations on Licence/ Medical Certificate"/>
+    <type value="boolean"/>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="19-details"/>
+      <text value="Details"/>
+      <type value="string"/>
+      <enableWhen>
+        <question value="19"/>
+        <operator value="="/>
+        <answerBoolean value="true"/>
+      </enableWhen>
+    </item>
+  </item>
+  <item>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+      <valueString value="20"/>
+    </extension>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+      <valueCode value="uncoded"/>
+    </extension>
+    <linkId value="20"/>
+    <text value="Have you ever had an aviation medical certificate denied, suspended or revoked by any licensing authority?"/>
+    <type value="boolean"/>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="20-date"/>
+      <text value="Date"/>
+      <type value="date"/>
+      <enableWhen>
+        <question value="20"/>
+        <operator value="="/>
+        <answerBoolean value="true"/>
+      </enableWhen>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="20-country"/>
+      <text value="Country"/>
+      <type value="string"/>
+      <enableWhen>
+        <question value="20"/>
+        <operator value="="/>
+        <answerBoolean value="true"/>
+      </enableWhen>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="20-details"/>
+      <text value="Details"/>
+      <type value="string"/>
+      <enableWhen>
+        <question value="20"/>
+        <operator value="="/>
+        <answerBoolean value="true"/>
+      </enableWhen>
+    </item>
+  </item>
+  <item>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+      <valueString value="21"/>
+    </extension>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+      <valueCode value="uncoded"/>
+    </extension>
+    <linkId value="21"/>
+    <text value="Flight time hours total"/>
+    <type value="decimal"/>
+  </item>
+  <item>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+      <valueString value="22"/>
+    </extension>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+      <valueCode value="uncoded"/>
+    </extension>
+    <linkId value="22"/>
+    <text value="Flight time hours since last medical"/>
+    <type value="decimal"/>
+  </item>
+  <item>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+      <valueString value="23"/>
+    </extension>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+      <valueCode value="uncoded"/>
+    </extension>
+    <linkId value="23"/>
+    <text value="Aircraft class /type(s) presently flown"/>
+    <type value="string"/>
+    <repeats value="true"/>
+  </item>
+  <item>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+      <valueString value="24"/>
+    </extension>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+      <valueCode value="uncoded"/>
+    </extension>
+    <linkId value="24"/>
+    <text value="Any aviation accident medical event whilst exercising the privileges of the licence since the last medical examination?"/>
+    <type value="boolean"/>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="24-date"/>
+      <text value="Date"/>
+      <type value="date"/>
+      <enableWhen>
+        <question value="24"/>
+        <operator value="="/>
+        <answerBoolean value="true"/>
+      </enableWhen>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="24-place"/>
+      <text value="Place"/>
+      <type value="string"/>
+      <enableWhen>
+        <question value="24"/>
+        <operator value="="/>
+        <answerBoolean value="true"/>
+      </enableWhen>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="24-details"/>
+      <text value="Details"/>
+      <type value="string"/>
+      <enableWhen>
+        <question value="24"/>
+        <operator value="="/>
+        <answerBoolean value="true"/>
+      </enableWhen>
+    </item>
+  </item>
+  <item>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+      <valueString value="25"/>
+    </extension>
+    <linkId value="25"/>
+    <text value="Current/intended pilot activity"/>
+    <type value="group"/>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="25-activity"/>
+      <type value="open-choice"/>
+      <answerOption>
+        <valueString value="Commercial"/>
+      </answerOption>
+      <answerOption>
+        <valueString value="Non-commercial"/>
+      </answerOption>
+      <answerOption>
+        <valueString value="Other"/>
+      </answerOption>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="25-crew"/>
+      <type value="choice"/>
+      <answerOption>
+        <valueString value="Single-pilot"/>
+      </answerOption>
+      <answerOption>
+        <valueString value="Multi-pilot"/>
+      </answerOption>
+    </item>
+  </item>
+  <item>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+      <valueString value="26"/>
+    </extension>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+      <valueCode value="uncoded"/>
+    </extension>
+    <linkId value="26"/>
+    <text value="Current/intended ATC activity"/>
+    <type value="choice"/>
+    <repeats value="true"/>
+    <answerOption>
+      <valueString value="ADI"/>
+    </answerOption>
+    <answerOption>
+      <valueString value="APS"/>
+    </answerOption>
+    <answerOption>
+      <valueString value="ACS"/>
+    </answerOption>
+    <answerOption>
+      <valueString value="ADV"/>
+    </answerOption>
+    <answerOption>
+      <valueString value="APP"/>
+    </answerOption>
+    <answerOption>
+      <valueString value="ACP"/>
+    </answerOption>
+  </item>
+  <item>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+      <valueString value="27"/>
+    </extension>
+    <linkId value="27"/>
+    <type value="group"/>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="27-alcohol"/>
+      <text value="Do you drink alcohol?"/>
+      <type value="boolean"/>
+      <item>
+        <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+          <valueCode value="uncoded"/>
+        </extension>
+        <linkId value="27-alcohol-amount"/>
+        <text value="state average weekly amount"/>
+        <type value="string"/>
+        <enableWhen>
+          <question value="27-alcohol"/>
+          <operator value="="/>
+          <answerBoolean value="true"/>
+        </enableWhen>
+      </item>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="27-drugs"/>
+      <text value="Do you use drugs?"/>
+      <type value="boolean"/>
+      <item>
+        <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+          <valueCode value="uncoded"/>
+        </extension>
+        <linkId value="27-drugs-type"/>
+        <text value="state the type"/>
+        <type value="string"/>
+        <enableWhen>
+          <question value="27-drugs"/>
+          <operator value="="/>
+          <answerBoolean value="true"/>
+        </enableWhen>
+      </item>
+    </item>
+  </item>
+  <item>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+      <valueString value="28"/>
+    </extension>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+      <valueCode value="uncoded"/>
+    </extension>
+    <linkId value="28"/>
+    <text value="Do you currently use any medication?"/>
+    <type value="boolean"/>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="28-details"/>
+      <text value="State drug, dose, date started and why"/>
+      <type value="string"/>
+      <enableWhen>
+        <question value="28"/>
+        <operator value="="/>
+        <answerBoolean value="true"/>
+      </enableWhen>
+    </item>
+  </item>
+  <item>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+      <valueString value="29"/>
+    </extension>
+    <linkId value="29"/>
+    <code>
+      <system value="http://loinc.org"/>
+      <code value="72166-2"/>
+      <display value="Tobacco smoking status"/>
+    </code>
+    <text value="Do you smoke tobacco?"/>
+    <type value="choice"/>
+    <answerOption>
+      <valueString value="No, never"/>
+    </answerOption>
+    <answerOption>
+      <valueString value="No, date stopped"/>
+    </answerOption>
+    <answerOption>
+      <valueString value="Yes, state type and amount"/>
+    </answerOption>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="29-stopped"/>
+      <text value="date stopped"/>
+      <type value="date"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="29-type-amount"/>
+      <text value="state type and amount"/>
+      <type value="string"/>
+    </item>
+  </item>
+  <item>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+      <valueString value="30"/>
+    </extension>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+      <valueCode value="uncoded"/>
+    </extension>
+    <linkId value="30"/>
+    <text value="Remarks"/>
+    <type value="text"/>
+  </item>
+  <item>
+    <linkId value="101-179"/>
+    <text value="General and medical history: Do you have, or have you ever had, any of the following? (Please tick a response for each question). If yes, give details in the remarks section (30)."/>
+    <type value="group"/>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+        <valueString value="101"/>
+      </extension>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="101"/>
+      <text value="Eye trouble/eye operation"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+        <valueString value="102"/>
+      </extension>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="102"/>
+      <text value="Spectacles and/or contact lenses ever worn"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+        <valueString value="103"/>
+      </extension>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="103"/>
+      <text value="Spectacle/contact lens prescriptions change since last medical exam."/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+        <valueString value="104"/>
+      </extension>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="104"/>
+      <text value="Hay fever, other allergy"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+        <valueString value="105"/>
+      </extension>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="105"/>
+      <text value="Asthma, lung disease"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+        <valueString value="106"/>
+      </extension>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="106"/>
+      <text value="Heart or vascular trouble"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+        <valueString value="107"/>
+      </extension>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="107"/>
+      <text value="High or low blood pressure"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+        <valueString value="108"/>
+      </extension>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="108"/>
+      <text value="Kidney stone or blood in urine"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+        <valueString value="109"/>
+      </extension>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="109"/>
+      <text value="Diabetes, hormone disorder"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+        <valueString value="110"/>
+      </extension>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="110"/>
+      <text value="Stomach, liver or intestinal trouble"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+        <valueString value="111"/>
+      </extension>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="111"/>
+      <text value="Deafness, ear disorder"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+        <valueString value="112"/>
+      </extension>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="112"/>
+      <text value="Nose, throat or speech disorder"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+        <valueString value="113"/>
+      </extension>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="113"/>
+      <text value="Head injury or concussion"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+        <valueString value="114"/>
+      </extension>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="114"/>
+      <text value="Frequent or severe headaches"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+        <valueString value="115"/>
+      </extension>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="115"/>
+      <text value="Dizziness or fainting spells"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+        <valueString value="116"/>
+      </extension>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="116"/>
+      <text value="Unconsciousness for any reason"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+        <valueString value="117"/>
+      </extension>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="117"/>
+      <text value="Neurological disorders; stroke, epilepsy, seizure, paralysis, etc"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+        <valueString value="118"/>
+      </extension>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="118"/>
+      <text value="Psychological/ psychiatric trouble of any sort"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+        <valueString value="119"/>
+      </extension>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="119"/>
+      <text value="misuse of psychoactive substances"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+        <valueString value="120"/>
+      </extension>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="120"/>
+      <text value="Attempted suicide or self-harm"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+        <valueString value="121"/>
+      </extension>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="121"/>
+      <text value="Motion sickness requiring medication"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+        <valueString value="122"/>
+      </extension>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="122"/>
+      <text value="Anaemia / Sickle cell trait/other blood disorders"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+        <valueString value="123"/>
+      </extension>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="123"/>
+      <text value="Malaria or other tropical disease"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+        <valueString value="124"/>
+      </extension>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="124"/>
+      <text value="A positive HIV test"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+        <valueString value="125"/>
+      </extension>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="125"/>
+      <text value="Sexually transmitted disease"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+        <valueString value="126"/>
+      </extension>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="126"/>
+      <text value="Sleep disorder/ apnoea syndrome"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+        <valueString value="127"/>
+      </extension>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="127"/>
+      <text value="Musculoskeletal illness/impairment"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+        <valueString value="128"/>
+      </extension>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="128"/>
+      <text value="Any other illness or injury"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+        <valueString value="129"/>
+      </extension>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="129"/>
+      <text value="Admission to hospital"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+        <valueString value="130"/>
+      </extension>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="130"/>
+      <text value="Visit to medical practitioner or mental health specialist since last medical examination"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+        <valueString value="131"/>
+      </extension>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="131"/>
+      <text value="Refusal of life insurance"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+        <valueString value="132"/>
+      </extension>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="132"/>
+      <text value="Refusal of aviation licence"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+        <valueString value="133"/>
+      </extension>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="133"/>
+      <text value="Medical rejection from or for military service"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+        <valueString value="134"/>
+      </extension>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="134"/>
+      <text value="Award of pension or compensation for injury or illness"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <linkId value="150-151"/>
+      <text value="Females only"/>
+      <type value="group"/>
+      <item>
+        <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+          <valueString value="150"/>
+        </extension>
+        <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+          <valueCode value="uncoded"/>
+        </extension>
+        <linkId value="150"/>
+        <text value="Gynaecological, menstrual problems"/>
+        <type value="boolean"/>
+      </item>
+      <item>
+        <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+          <valueString value="151"/>
+        </extension>
+        <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+          <valueCode value="uncoded"/>
+        </extension>
+        <linkId value="151"/>
+        <text value="Are you pregnant?"/>
+        <type value="boolean"/>
+      </item>
+    </item>
+    <item>
+      <linkId value="170-179"/>
+      <text value="Family history of"/>
+      <type value="group"/>
+      <item>
+        <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+          <valueString value="170"/>
+        </extension>
+        <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+          <valueCode value="uncoded"/>
+        </extension>
+        <linkId value="170"/>
+        <text value="Heart or vascular disease"/>
+        <type value="boolean"/>
+      </item>
+      <item>
+        <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+          <valueString value="171"/>
+        </extension>
+        <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+          <valueCode value="uncoded"/>
+        </extension>
+        <linkId value="171"/>
+        <text value="High blood pressure"/>
+        <type value="boolean"/>
+      </item>
+      <item>
+        <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+          <valueString value="172"/>
+        </extension>
+        <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+          <valueCode value="uncoded"/>
+        </extension>
+        <linkId value="172"/>
+        <text value="High cholesterol level"/>
+        <type value="boolean"/>
+      </item>
+      <item>
+        <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+          <valueString value="173"/>
+        </extension>
+        <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+          <valueCode value="uncoded"/>
+        </extension>
+        <linkId value="173"/>
+        <text value="Epilepsy"/>
+        <type value="boolean"/>
+      </item>
+      <item>
+        <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+          <valueString value="174"/>
+        </extension>
+        <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+          <valueCode value="uncoded"/>
+        </extension>
+        <linkId value="174"/>
+        <text value="Mental illness or suicide"/>
+        <type value="boolean"/>
+      </item>
+      <item>
+        <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+          <valueString value="175"/>
+        </extension>
+        <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+          <valueCode value="uncoded"/>
+        </extension>
+        <linkId value="175"/>
+        <text value="Diabetes"/>
+        <type value="boolean"/>
+      </item>
+      <item>
+        <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+          <valueString value="176"/>
+        </extension>
+        <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+          <valueCode value="uncoded"/>
+        </extension>
+        <linkId value="176"/>
+        <text value="Tuberculosis"/>
+        <type value="boolean"/>
+      </item>
+      <item>
+        <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+          <valueString value="177"/>
+        </extension>
+        <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+          <valueCode value="uncoded"/>
+        </extension>
+        <linkId value="177"/>
+        <text value="Allergy/ asthma/eczema"/>
+        <type value="boolean"/>
+      </item>
+      <item>
+        <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+          <valueString value="178"/>
+        </extension>
+        <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+          <valueCode value="uncoded"/>
+        </extension>
+        <linkId value="178"/>
+        <text value="Inherited disorders"/>
+        <type value="boolean"/>
+      </item>
+      <item>
+        <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+          <valueString value="179"/>
+        </extension>
+        <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+          <valueCode value="uncoded"/>
+        </extension>
+        <linkId value="179"/>
+        <text value="Glaucoma"/>
+        <type value="boolean"/>
+      </item>
+    </item>
+  </item>
+  <item>
+    <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item">
+      <valueString value="31"/>
+    </extension>
+    <linkId value="31"/>
+    <text value="Declaration"/>
+    <type value="group"/>
+    <item>
+      <linkId value="31-declaration"/>
+      <text value="I hereby declare that I have carefully considered the statements made above and to the best of my belief they are complete and correct and that I have not withheld any relevant information or made any misleading statements. I understand that, if I have made any false or misleading statements in connection with this application, or fail to release the supporting medical information, the licensing authority may refuse to grant me a medical certificate or may withdraw any medical certificate granted, without prejudice to any other action applicable under national law."/>
+      <type value="display"/>
+    </item>
+    <item>
+      <linkId value="31-release"/>
+      <text value="I hereby declare that I have been informed and I understand that all information provided to my AME contained in this report and its attachments and all information which is provided to my licensing authority and that relates to me, may be released to the medical assessor of my licensing authority, other health professionals and medical administration staff as part of the aero-medical assessment process and to the medical assessor of the competent authority of my AME, recognising that these documents or electronically stored data are to be used for the completion of an aero-medical assessment and for oversight purposes, providing that I or my physician may have access to them in accordance with national law. Medical confidentiality will be respected at all times."/>
+      <type value="display"/>
+    </item>
+    <item>
+      <linkId value="31-disclosure"/>
+      <text value="NOTIFICATION OF DISCLOSURE OF PERSONAL DATA: I hereby declare that I have been informed and I understand that the data contained in my medical certificate in accordance with point ARA.MED.130, or point ATCO.AR.F.005 of Regulation (EU) 2015/340 if applicable, may be electronically stored and made available to my AME in order to provide historical data required in point MED.A.035(b)(2)(ii)/(iii) or, if applicable, points ATCO.MED.A.035(b)(2)(ii) or ATCO.MED.A.035(b)(2)(iii), and to the medical assessors of the competent authorities of the Member States in order to facilitate the enforcement of point ARA.MED.150(c)(4)."/>
+      <type value="display"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="31-date"/>
+      <text value="Date"/>
+      <type value="date"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="31-applicant"/>
+      <text value="Signature of applicant"/>
+      <type value="attachment"/>
+    </item>
+    <item>
+      <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status">
+        <valueCode value="uncoded"/>
+      </extension>
+      <linkId value="31-ame"/>
+      <text value="Signature of AME/(GMP)/ (medical assessor)"/>
+      <type value="attachment"/>
+    </item>
+  </item>
+</Questionnaire>

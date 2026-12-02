@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="aeromedical-section"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem aeromedical-section</b></p><a name="aeromedical-section"> </a><a name="hcaeromedical-section"> </a><p>This case-sensitive code system <code>https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">fitness<a name="aeromedical-section-fitness"> </a></td><td>Fitness assessment</td><td>The outcome of the assessment, the visit, the status of the document.</td></tr><tr><td style="white-space:nowrap">limitations<a name="aeromedical-section-limitations"> </a></td><td>Limitations</td><td>The limitations borne by the document, or their mere presence.</td></tr><tr><td style="white-space:nowrap">exam-results<a name="aeromedical-section-exam-results"> </a></td><td>Examination results</td><td>The examination findings. `referral-file` level only.</td></tr></table></div>
+  </text>
+  <url value="https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section"/>
+  <identifier>
+    <system value="urn:ietf:rfc:3986"/>
+    <value value="urn:oid:2.25.337946871179614059502958299119580988825.16.7"/>
+  </identifier>
+  <version value="0.4.0"/>
+  <name value="AeromedicalSectionCS"/>
+  <title value="Aeromedical Document Sections"/>
+  <status value="draft"/>
+  <experimental value="false"/>
+  <date value="2026-12-02T03:29:09+00:00"/>
+  <publisher value="Medcore SAS"/>
+  <contact>
+    <name value="Medcore SAS"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://aeromedical-fhir.org"/>
+    </telecom>
+    <telecom>
+      <system value="email"/>
+      <value value="contact@aeromedical-fhir.org"/>
+    </telecom>
+  </contact>
+  <description value="Codes of the sections of the fitness document. The previous version used `#demographics` and `#fitness-decision` WITHOUT a system, which identifies nothing."/>
+  <jurisdiction>
+    <coding>
+      <system value="http://unstats.un.org/unsd/methods/m49/m49.htm"/>
+      <code value="150"/>
+      <display value="Europe"/>
+    </coding>
+  </jurisdiction>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="3"/>
+  <concept>
+    <code value="fitness"/>
+    <display value="Fitness assessment"/>
+    <definition value="The outcome of the assessment, the visit, the status of the document."/>
+  </concept>
+  <concept>
+    <code value="limitations"/>
+    <display value="Limitations"/>
+    <definition value="The limitations borne by the document, or their mere presence."/>
+  </concept>
+  <concept>
+    <code value="exam-results"/>
+    <display value="Examination results"/>
+    <definition value="The examination findings. `referral-file` level only."/>
+  </concept>
+</CodeSystem>

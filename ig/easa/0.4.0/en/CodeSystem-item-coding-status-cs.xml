@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="item-coding-status-cs"/>
+  <language value="en"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem item-coding-status-cs</b></p><a name="item-coding-status-cs"> </a><a name="hcitem-coding-status-cs"> </a><p>This case-sensitive code system <code>https://aeromedical-fhir.org/ig/easa/CodeSystem/item-coding-status-cs</code> defines the following code:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">uncoded<a name="item-coding-status-cs-uncoded"> </a></td><td>Not coded</td><td>No official LOINC or SNOMED CT code, verified at the source, designates exactly this question. Nothing was invented.</td></tr></table></div>
+  </text>
+  <url value="https://aeromedical-fhir.org/ig/easa/CodeSystem/item-coding-status-cs"/>
+  <identifier>
+    <system value="urn:ietf:rfc:3986"/>
+    <value value="urn:oid:2.25.337946871179614059502958299119580988825.16.10"/>
+  </identifier>
+  <version value="0.4.0"/>
+  <name value="ItemCodingStatusCS"/>
+  <title value="Questionnaire Item Coding Status (code system)"/>
+  <status value="draft"/>
+  <experimental value="false"/>
+  <date value="2026-12-02T03:29:09+00:00"/>
+  <publisher value="Medcore SAS"/>
+  <contact>
+    <name value="Medcore SAS"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://aeromedical-fhir.org"/>
+    </telecom>
+    <telecom>
+      <system value="email"/>
+      <value value="contact@aeromedical-fhir.org"/>
+    </telecom>
+  </contact>
+  <description value="Closed vocabulary of `ItemCodingStatus`."/>
+  <jurisdiction>
+    <coding>
+      <system value="http://unstats.un.org/unsd/methods/m49/m49.htm"/>
+      <code value="150"/>
+      <display value="Europe"/>
+    </coding>
+  </jurisdiction>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="1"/>
+  <concept>
+    <code value="uncoded"/>
+    <display value="Not coded"/>
+    <definition value="No official LOINC or SNOMED CT code, verified at the source, designates exactly this question. Nothing was invented."/>
+  </concept>
+</CodeSystem>

@@ -1,0 +1,137 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "limitation-part-med"] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem limitation-part-med</b></p><a name=\"limitation-part-med\"> </a><a name=\"hclimitation-part-med\"> </a><p>This case-sensitive code system <code>https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">TML<a name=\"limitation-part-med-TML\"> </a></td><td>Limited period of validity of the medical certificate</td><td/></tr><tr><td style=\"white-space:nowrap\">VDL<a name=\"limitation-part-med-VDL\"> </a></td><td>Valid only with correction for defective distant vision</td><td/></tr><tr><td style=\"white-space:nowrap\">VML<a name=\"limitation-part-med-VML\"> </a></td><td>Valid only with correction for defective distant, intermediate and near vision</td><td/></tr><tr><td style=\"white-space:nowrap\">VNL<a name=\"limitation-part-med-VNL\"> </a></td><td>Valid only with correction for defective near vision</td><td/></tr><tr><td style=\"white-space:nowrap\">CCL<a name=\"limitation-part-med-CCL\"> </a></td><td>Correction by means of contact lenses</td><td/></tr><tr><td style=\"white-space:nowrap\">VCL<a name=\"limitation-part-med-VCL\"> </a></td><td>Valid by day only</td><td/></tr><tr><td style=\"white-space:nowrap\">RXO<a name=\"limitation-part-med-RXO\"> </a></td><td>Specialist ophthalmological examination(s)</td><td/></tr><tr><td style=\"white-space:nowrap\">SIC<a name=\"limitation-part-med-SIC\"> </a></td><td>Specific medical examination(s)</td><td/></tr><tr><td style=\"white-space:nowrap\">HAL<a name=\"limitation-part-med-HAL\"> </a></td><td>Valid only when hearing aids are worn</td><td/></tr><tr><td style=\"white-space:nowrap\">APL<a name=\"limitation-part-med-APL\"> </a></td><td>Valid only with approved prosthesis</td><td/></tr><tr><td style=\"white-space:nowrap\">AHL<a name=\"limitation-part-med-AHL\"> </a></td><td>Valid only with approved hand controls</td><td/></tr><tr><td style=\"white-space:nowrap\">OML<a name=\"limitation-part-med-OML\"> </a></td><td>Valid only as, or with, a qualified co-pilot</td><td>SOURCED class restriction: AMC1 MED.B.001 heads its paragraph \"Operational multi-pilot limitation (OML – class 1 only)\".</td></tr><tr><td style=\"white-space:nowrap\">OCL<a name=\"limitation-part-med-OCL\"> </a></td><td>Valid only as a qualified co-pilot</td><td/></tr><tr><td style=\"white-space:nowrap\">OSL<a name=\"limitation-part-med-OSL\"> </a></td><td>Valid only with a safety pilot and in aircraft with dual controls</td><td>SOURCED class restriction: AMC1 MED.B.001 heads its paragraph \"Operational safety pilot limitation (OSL – class 2 and LAPL privileges)\".</td></tr><tr><td style=\"white-space:nowrap\">OPL<a name=\"limitation-part-med-OPL\"> </a></td><td>Valid only without passengers</td><td/></tr><tr><td style=\"white-space:nowrap\">ORL<a name=\"limitation-part-med-ORL\"> </a></td><td>Valid only with a safety pilot if passengers are carried</td><td/></tr><tr><td style=\"white-space:nowrap\">OAL<a name=\"limitation-part-med-OAL\"> </a></td><td>Restricted to demonstrated aircraft type</td><td/></tr><tr><td style=\"white-space:nowrap\">SSL<a name=\"limitation-part-med-SSL\"> </a></td><td>Special restriction(s) as specified</td><td/></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med"] ;
+  fhir:CodeSystem.identifier [
+     fhir:index -1 ;
+     fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
+     fhir:Identifier.value [ fhir:value "urn:oid:2.25.337946871179614059502958299119580988825.16.14" ]
+  ] ;
+  fhir:CodeSystem.version [ fhir:value "0.4.0"] ;
+  fhir:CodeSystem.name [ fhir:value "LimitationPartMedCS"] ;
+  fhir:CodeSystem.title [ fhir:value "Limitation Codes (Part-MED, pilots)"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "false"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T03:29:09+00:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.publisher [ fhir:value "Medcore SAS"] ;
+  fhir:CodeSystem.contact [
+     fhir:index -1 ;
+     fhir:ContactDetail.name [ fhir:value "Medcore SAS" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index -1 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://aeromedical-fhir.org" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ContactPoint.system [ fhir:value "email" ] ;
+       fhir:ContactPoint.value [ fhir:value "contact@aeromedical-fhir.org" ]
+     ]
+  ] ;
+  fhir:CodeSystem.description [ fhir:value "Limitation codes for pilot medical certificates — classes 1, 2 and LAPL.\nSource: AMC2 MED.B.001(a). The labels are those of the official table, without\nrewording: \"The following abbreviations for limitations codes should be used on\nthe medical certificates as applicable\"."] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "http://unstats.un.org/unsd/methods/m49/m49.htm" ] ;
+       fhir:Coding.code [ fhir:value "150" ] ;
+       fhir:Coding.display [ fhir:value "Europe" ]
+     ]
+  ] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "18"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "TML" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Limited period of validity of the medical certificate" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "VDL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Valid only with correction for defective distant vision" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "VML" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Valid only with correction for defective distant, intermediate and near vision" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "VNL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Valid only with correction for defective near vision" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CCL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Correction by means of contact lenses" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "VCL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Valid by day only" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RXO" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Specialist ophthalmological examination(s)" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SIC" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Specific medical examination(s)" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HAL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Valid only when hearing aids are worn" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "APL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Valid only with approved prosthesis" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "AHL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Valid only with approved hand controls" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OML" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Valid only as, or with, a qualified co-pilot" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "SOURCED class restriction: AMC1 MED.B.001 heads its paragraph \"Operational multi-pilot limitation (OML – class 1 only)\"." ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OCL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Valid only as a qualified co-pilot" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OSL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Valid only with a safety pilot and in aircraft with dual controls" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "SOURCED class restriction: AMC1 MED.B.001 heads its paragraph \"Operational safety pilot limitation (OSL – class 2 and LAPL privileges)\"." ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OPL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Valid only without passengers" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ORL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Valid only with a safety pilot if passengers are carried" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OAL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Restricted to demonstrated aircraft type" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SSL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Special restriction(s) as specified" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

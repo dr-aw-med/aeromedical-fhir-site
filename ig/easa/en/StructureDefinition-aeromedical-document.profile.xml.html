@@ -12,7 +12,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Aeromedical Document - XML Representation - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0</title>
+    <title>Aeromedical Document - XML Representation - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.4.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -64,7 +64,11 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED)</span>
             <br/>
-            <span style="display:inline-block;">0.3.0 - ci-build
+            <span style="display:inline-block;">0.4.0 - draft
+
+
+
+  <span title="">150</span>
 
 
             </span>
@@ -153,7 +157,7 @@
           <div class="inner-wrapper">
 
 <div style="counter-reset: section 7" class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) - Local Development build (v0.3.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://aeromedical-fhir.org/ig/easa/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">This page is part of the Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) (v0.4.0: Release 1 Draft) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://aeromedical-fhir.org/ig/easa/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
   
 
 
@@ -245,7 +249,7 @@ XML Profile
           
 
             as of 
-2026-12-01
+2026-12-02
 
           
         
@@ -335,12 +339,23 @@ XML Profile
     &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;urn:ietf:rfc:3986&quot;/&gt;
     &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.value">value</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;urn:oid:2.25.337946871179614059502958299119580988825.42.6&quot;/&gt;
   &lt;/<a href="http://hl7.org/fhir/R4/structuredefinition.html#StructureDefinition.identifier">identifier</a>&gt;
-  &lt;<a href="http://hl7.org/fhir/R4/structuredefinition.html#StructureDefinition.version">version</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;0.3.0&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R4/structuredefinition.html#StructureDefinition.version">version</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;0.4.0&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/structuredefinition.html#StructureDefinition.name">name</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;AeromedicalDocument&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/structuredefinition.html#StructureDefinition.title">title</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Aeromedical Document&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/structuredefinition.html#StructureDefinition.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;draft&quot;/&gt;
-  &lt;<a href="http://hl7.org/fhir/R4/structuredefinition.html#StructureDefinition.date">date</a> <a href="http://hl7.org/fhir/R4/datatypes.html#dateTime">value</a>=&quot;2026-12-01T22:33:49+00:00&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R4/structuredefinition.html#StructureDefinition.date">date</a> <a href="http://hl7.org/fhir/R4/datatypes.html#dateTime">value</a>=&quot;2026-12-02T03:30:22+00:00&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/structuredefinition.html#StructureDefinition.publisher">publisher</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Medcore SAS&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R4/structuredefinition.html#StructureDefinition.contact">contact</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R4/metadatatypes.html#ContactDetail#ContactDetail.name">name</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Medcore SAS&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R4/metadatatypes.html#ContactDetail#ContactDetail.telecom">telecom</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ContactPoint#ContactPoint.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;url&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ContactPoint#ContactPoint.value">value</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;https://aeromedical-fhir.org&quot;/&gt;
+    &lt;/<a href="http://hl7.org/fhir/R4/metadatatypes.html#ContactDetail#ContactDetail.telecom">telecom</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R4/metadatatypes.html#ContactDetail#ContactDetail.telecom">telecom</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ContactPoint#ContactPoint.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;email&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ContactPoint#ContactPoint.value">value</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;contact@aeromedical-fhir.org&quot;/&gt;
+    &lt;/<a href="http://hl7.org/fhir/R4/metadatatypes.html#ContactDetail#ContactDetail.telecom">telecom</a>&gt;
+  &lt;/<a href="http://hl7.org/fhir/R4/structuredefinition.html#StructureDefinition.contact">contact</a>&gt;
   &lt;<a href="http://hl7.org/fhir/R4/structuredefinition.html#StructureDefinition.description">description</a>
                <a href="http://hl7.org/fhir/R4/datatypes.html#markdown">value</a>=&quot;**A single fitness document profile**, whatever the class and whatever the
 disclosure level. What varies is carried by three mandatory extensions: the
@@ -356,6 +371,13 @@ exactly those the authority needs.
 ⚠️ **`status` is NOT fixed to `#final`.** The previous version imposed it, making
 a corrected document (`amended`) or one issued in error
 (`entered-in-error`) inexpressible — although both states exist in the life of a certificate.&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R4/structuredefinition.html#StructureDefinition.jurisdiction">jurisdiction</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://unstats.un.org/unsd/methods/m49/m49.htm&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;150&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Europe&quot;/&gt;
+    &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>&gt;
+  &lt;/<a href="http://hl7.org/fhir/R4/structuredefinition.html#StructureDefinition.jurisdiction">jurisdiction</a>&gt;
   &lt;<a href="http://hl7.org/fhir/R4/structuredefinition.html#StructureDefinition.fhirVersion">fhirVersion</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;4.0.1&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/structuredefinition.html#StructureDefinition.mapping">mapping</a>&gt;
     &lt;<a href="http://hl7.org/fhir/R4/structuredefinition.html#StructureDefinition.mapping.identity">identity</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;workflow&quot;/&gt;
@@ -477,7 +499,7 @@ a corrected document (`amended`) or one issued in error
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.human">human</a>
                <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Cabin crew receive a cabin crew medical report, never a certificate — MED.C.030. And conversely.&quot;/&gt;
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.expression">expression</a>
-                    <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;(extension.where(url.endsWith('/aeromedical-class')).value contains 'cabin-crew') implies extension.where(url.endsWith('/aeromedical-document-type')).value = 'cabin-crew-medical-report'&quot;/&gt;
+                    <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;(extension.where(url.endsWith('/aeromedical-class')).value contains 'cabin-crew') implies extension.where(url.endsWith('/aeromedical-document-type') and value = 'cabin-crew-medical-report').exists()&quot;/&gt;
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.source">source</a>
                 <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">value</a>=&quot;https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document&quot;/&gt;
       &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint">constraint</a>&gt;
@@ -487,7 +509,7 @@ a corrected document (`amended`) or one issued in error
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.human">human</a>
                <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;The outcome of a cabin crew report is &amp;quot;fit&amp;quot; or &amp;quot;unfit&amp;quot; — MED.C.030(b), AMC1 MED.C.030(b)(6). The limitations are read in the limitations section.&quot;/&gt;
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.expression">expression</a>
-                    <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;(extension.where(url.endsWith('/aeromedical-class')).value contains 'cabin-crew') implies section.where(code.coding.code = 'fitness').entry.resolve().all(value.coding.code = 'fit' or value.coding.code = 'unfit')&quot;/&gt;
+                    <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;(extension.where(url.endsWith('/aeromedical-class')).value contains 'cabin-crew') implies section.where(code.coding.where(code = 'fitness').exists()).entry.resolve().all(value.coding.where(code = 'fit' or code = 'unfit').exists() and value.coding.where(code = 'fit-with-limitations' or code = 'referred').empty())&quot;/&gt;
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.source">source</a>
                 <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">value</a>=&quot;https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document&quot;/&gt;
       &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint">constraint</a>&gt;
@@ -497,7 +519,7 @@ a corrected document (`amended`) or one issued in error
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.human">human</a>
                <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Classes 1, 2, 3 and LAPL receive a medical certificate — MED.A.040, ATCO.MED.A.040.&quot;/&gt;
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.expression">expression</a>
-                    <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;extension.where(url.endsWith('/aeromedical-document-type')).value = 'medical-certificate' implies extension.where(url.endsWith('/aeromedical-class')).value.where($this != 'cabin-crew').exists()&quot;/&gt;
+                    <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;extension.where(url.endsWith('/aeromedical-document-type') and value = 'medical-certificate').exists() implies extension.where(url.endsWith('/aeromedical-class')).value.where($this != 'cabin-crew').exists()&quot;/&gt;
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.source">source</a>
                 <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">value</a>=&quot;https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document&quot;/&gt;
       &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint">constraint</a>&gt;
@@ -507,7 +529,7 @@ a corrected document (`amended`) or one issued in error
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.human">human</a>
                <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;The EAMR notification concerns class 1 only — ARA.MED.160(b).&quot;/&gt;
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.expression">expression</a>
-                    <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;extension.where(url.endsWith('/disclosure-level')).value = 'eamr-notification' implies (extension.where(url.endsWith('/aeromedical-class')).value.exists() and extension.where(url.endsWith('/aeromedical-class')).value.all($this = 'class-1'))&quot;/&gt;
+                    <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;extension.where(url.endsWith('/disclosure-level') and value = 'eamr-notification').exists() implies (extension.where(url.endsWith('/aeromedical-class')).value.exists() and extension.where(url.endsWith('/aeromedical-class')).value.all($this = 'class-1'))&quot;/&gt;
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.source">source</a>
                 <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">value</a>=&quot;https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document&quot;/&gt;
       &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint">constraint</a>&gt;
@@ -517,7 +539,7 @@ a corrected document (`amended`) or one issued in error
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.human">human</a>
                <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;The EAMR notification carries neither an examination result nor a limitation code — ARA.MED.160(b), EDPS notification 2016-0271.&quot;/&gt;
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.expression">expression</a>
-                    <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;extension.where(url.endsWith('/disclosure-level')).value = 'eamr-notification' implies ((section | section.repeat(section)).where(code.coding.code = 'exam-results').empty() and (section | section.repeat(section)).where(code.coding.code = 'limitations').extension.where(url.endsWith('/aeromedical-limitation')).empty())&quot;/&gt;
+                    <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;extension.where(url.endsWith('/disclosure-level') and value = 'eamr-notification').exists() implies ((section | section.repeat(section)).where(code.coding.where(code = 'exam-results').exists()).empty() and (section | section.repeat(section)).where(code.coding.where(code = 'limitations').exists()).extension.where(url.endsWith('/aeromedical-limitation')).empty())&quot;/&gt;
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.source">source</a>
                 <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">value</a>=&quot;https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document&quot;/&gt;
       &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint">constraint</a>&gt;
@@ -527,7 +549,7 @@ a corrected document (`amended`) or one issued in error
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.human">human</a>
                <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;The certificate or the cabin crew report carries no Condition resource, neither the assessed condition (focus) nor the instruction of a SIC limitation, in ANY section or subsection — ARA.MED.130(a), certificate template: the limitations (8), not the condition.&quot;/&gt;
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.expression">expression</a>
-                    <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;extension.where(url.endsWith('/disclosure-level')).value = 'certificate' implies ((section | section.repeat(section)).entry.resolve().ofType(Condition).empty() and (section | section.repeat(section)).entry.resolve().ofType(Observation).where(focus.exists() or extension.where(url.endsWith('/sic-instruction')).exists()).empty())&quot;/&gt;
+                    <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;extension.where(url.endsWith('/disclosure-level') and value = 'certificate').exists() implies ((section | section.repeat(section)).entry.resolve().ofType(Condition).empty() and (section | section.repeat(section)).entry.resolve().ofType(Observation).where(focus.exists() or extension.where(url.endsWith('/sic-instruction')).exists()).empty())&quot;/&gt;
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.source">source</a>
                 <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">value</a>=&quot;https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document&quot;/&gt;
       &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint">constraint</a>&gt;
@@ -537,7 +559,7 @@ a corrected document (`amended`) or one issued in error
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.human">human</a>
                <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;The EAMR notification carries no Condition resource, neither the assessed condition (focus) nor the instruction of a SIC limitation, in ANY section or subsection — ARA.MED.160(b), EDPS notification 2016-0271.&quot;/&gt;
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.expression">expression</a>
-                    <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;extension.where(url.endsWith('/disclosure-level')).value = 'eamr-notification' implies ((section | section.repeat(section)).entry.resolve().ofType(Condition).empty() and (section | section.repeat(section)).entry.resolve().ofType(Observation).where(focus.exists() or extension.where(url.endsWith('/sic-instruction')).exists()).empty())&quot;/&gt;
+                    <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;extension.where(url.endsWith('/disclosure-level') and value = 'eamr-notification').exists() implies ((section | section.repeat(section)).entry.resolve().ofType(Condition).empty() and (section | section.repeat(section)).entry.resolve().ofType(Observation).where(focus.exists() or extension.where(url.endsWith('/sic-instruction')).exists()).empty())&quot;/&gt;
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.source">source</a>
                 <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">value</a>=&quot;https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document&quot;/&gt;
       &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint">constraint</a>&gt;
@@ -547,7 +569,7 @@ a corrected document (`amended`) or one issued in error
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.human">human</a>
                <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;The certificate does not carry the exam-results section, at any nesting level — it is reserved for the referral-file level; ARA.MED.130(a), certificate template: no examination results.&quot;/&gt;
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.expression">expression</a>
-                    <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;extension.where(url.endsWith('/disclosure-level')).value = 'certificate' implies (section | section.repeat(section)).where(code.coding.code = 'exam-results').empty()&quot;/&gt;
+                    <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;extension.where(url.endsWith('/disclosure-level') and value = 'certificate').exists() implies (section | section.repeat(section)).where(code.coding.where(code = 'exam-results').exists()).empty()&quot;/&gt;
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.source">source</a>
                 <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">value</a>=&quot;https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document&quot;/&gt;
       &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint">constraint</a>&gt;
@@ -5249,7 +5271,7 @@ If the section has content (instead of sub-sections), the section.code does not 
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.human">human</a>
                <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Cabin crew receive a cabin crew medical report, never a certificate — MED.C.030. And conversely.&quot;/&gt;
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.expression">expression</a>
-                    <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;(extension.where(url.endsWith('/aeromedical-class')).value contains 'cabin-crew') implies extension.where(url.endsWith('/aeromedical-document-type')).value = 'cabin-crew-medical-report'&quot;/&gt;
+                    <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;(extension.where(url.endsWith('/aeromedical-class')).value contains 'cabin-crew') implies extension.where(url.endsWith('/aeromedical-document-type') and value = 'cabin-crew-medical-report').exists()&quot;/&gt;
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.source">source</a>
                 <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">value</a>=&quot;https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document&quot;/&gt;
       &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint">constraint</a>&gt;
@@ -5259,7 +5281,7 @@ If the section has content (instead of sub-sections), the section.code does not 
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.human">human</a>
                <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;The outcome of a cabin crew report is &amp;quot;fit&amp;quot; or &amp;quot;unfit&amp;quot; — MED.C.030(b), AMC1 MED.C.030(b)(6). The limitations are read in the limitations section.&quot;/&gt;
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.expression">expression</a>
-                    <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;(extension.where(url.endsWith('/aeromedical-class')).value contains 'cabin-crew') implies section.where(code.coding.code = 'fitness').entry.resolve().all(value.coding.code = 'fit' or value.coding.code = 'unfit')&quot;/&gt;
+                    <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;(extension.where(url.endsWith('/aeromedical-class')).value contains 'cabin-crew') implies section.where(code.coding.where(code = 'fitness').exists()).entry.resolve().all(value.coding.where(code = 'fit' or code = 'unfit').exists() and value.coding.where(code = 'fit-with-limitations' or code = 'referred').empty())&quot;/&gt;
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.source">source</a>
                 <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">value</a>=&quot;https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document&quot;/&gt;
       &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint">constraint</a>&gt;
@@ -5269,7 +5291,7 @@ If the section has content (instead of sub-sections), the section.code does not 
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.human">human</a>
                <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;Classes 1, 2, 3 and LAPL receive a medical certificate — MED.A.040, ATCO.MED.A.040.&quot;/&gt;
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.expression">expression</a>
-                    <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;extension.where(url.endsWith('/aeromedical-document-type')).value = 'medical-certificate' implies extension.where(url.endsWith('/aeromedical-class')).value.where($this != 'cabin-crew').exists()&quot;/&gt;
+                    <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;extension.where(url.endsWith('/aeromedical-document-type') and value = 'medical-certificate').exists() implies extension.where(url.endsWith('/aeromedical-class')).value.where($this != 'cabin-crew').exists()&quot;/&gt;
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.source">source</a>
                 <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">value</a>=&quot;https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document&quot;/&gt;
       &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint">constraint</a>&gt;
@@ -5279,7 +5301,7 @@ If the section has content (instead of sub-sections), the section.code does not 
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.human">human</a>
                <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;The EAMR notification concerns class 1 only — ARA.MED.160(b).&quot;/&gt;
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.expression">expression</a>
-                    <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;extension.where(url.endsWith('/disclosure-level')).value = 'eamr-notification' implies (extension.where(url.endsWith('/aeromedical-class')).value.exists() and extension.where(url.endsWith('/aeromedical-class')).value.all($this = 'class-1'))&quot;/&gt;
+                    <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;extension.where(url.endsWith('/disclosure-level') and value = 'eamr-notification').exists() implies (extension.where(url.endsWith('/aeromedical-class')).value.exists() and extension.where(url.endsWith('/aeromedical-class')).value.all($this = 'class-1'))&quot;/&gt;
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.source">source</a>
                 <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">value</a>=&quot;https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document&quot;/&gt;
       &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint">constraint</a>&gt;
@@ -5289,7 +5311,7 @@ If the section has content (instead of sub-sections), the section.code does not 
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.human">human</a>
                <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;The EAMR notification carries neither an examination result nor a limitation code — ARA.MED.160(b), EDPS notification 2016-0271.&quot;/&gt;
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.expression">expression</a>
-                    <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;extension.where(url.endsWith('/disclosure-level')).value = 'eamr-notification' implies ((section | section.repeat(section)).where(code.coding.code = 'exam-results').empty() and (section | section.repeat(section)).where(code.coding.code = 'limitations').extension.where(url.endsWith('/aeromedical-limitation')).empty())&quot;/&gt;
+                    <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;extension.where(url.endsWith('/disclosure-level') and value = 'eamr-notification').exists() implies ((section | section.repeat(section)).where(code.coding.where(code = 'exam-results').exists()).empty() and (section | section.repeat(section)).where(code.coding.where(code = 'limitations').exists()).extension.where(url.endsWith('/aeromedical-limitation')).empty())&quot;/&gt;
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.source">source</a>
                 <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">value</a>=&quot;https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document&quot;/&gt;
       &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint">constraint</a>&gt;
@@ -5299,7 +5321,7 @@ If the section has content (instead of sub-sections), the section.code does not 
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.human">human</a>
                <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;The certificate or the cabin crew report carries no Condition resource, neither the assessed condition (focus) nor the instruction of a SIC limitation, in ANY section or subsection — ARA.MED.130(a), certificate template: the limitations (8), not the condition.&quot;/&gt;
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.expression">expression</a>
-                    <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;extension.where(url.endsWith('/disclosure-level')).value = 'certificate' implies ((section | section.repeat(section)).entry.resolve().ofType(Condition).empty() and (section | section.repeat(section)).entry.resolve().ofType(Observation).where(focus.exists() or extension.where(url.endsWith('/sic-instruction')).exists()).empty())&quot;/&gt;
+                    <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;extension.where(url.endsWith('/disclosure-level') and value = 'certificate').exists() implies ((section | section.repeat(section)).entry.resolve().ofType(Condition).empty() and (section | section.repeat(section)).entry.resolve().ofType(Observation).where(focus.exists() or extension.where(url.endsWith('/sic-instruction')).exists()).empty())&quot;/&gt;
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.source">source</a>
                 <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">value</a>=&quot;https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document&quot;/&gt;
       &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint">constraint</a>&gt;
@@ -5309,7 +5331,7 @@ If the section has content (instead of sub-sections), the section.code does not 
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.human">human</a>
                <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;The EAMR notification carries no Condition resource, neither the assessed condition (focus) nor the instruction of a SIC limitation, in ANY section or subsection — ARA.MED.160(b), EDPS notification 2016-0271.&quot;/&gt;
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.expression">expression</a>
-                    <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;extension.where(url.endsWith('/disclosure-level')).value = 'eamr-notification' implies ((section | section.repeat(section)).entry.resolve().ofType(Condition).empty() and (section | section.repeat(section)).entry.resolve().ofType(Observation).where(focus.exists() or extension.where(url.endsWith('/sic-instruction')).exists()).empty())&quot;/&gt;
+                    <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;extension.where(url.endsWith('/disclosure-level') and value = 'eamr-notification').exists() implies ((section | section.repeat(section)).entry.resolve().ofType(Condition).empty() and (section | section.repeat(section)).entry.resolve().ofType(Observation).where(focus.exists() or extension.where(url.endsWith('/sic-instruction')).exists()).empty())&quot;/&gt;
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.source">source</a>
                 <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">value</a>=&quot;https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document&quot;/&gt;
       &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint">constraint</a>&gt;
@@ -5319,7 +5341,7 @@ If the section has content (instead of sub-sections), the section.code does not 
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.human">human</a>
                <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;The certificate does not carry the exam-results section, at any nesting level — it is reserved for the referral-file level; ARA.MED.130(a), certificate template: no examination results.&quot;/&gt;
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.expression">expression</a>
-                    <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;extension.where(url.endsWith('/disclosure-level')).value = 'certificate' implies (section | section.repeat(section)).where(code.coding.code = 'exam-results').empty()&quot;/&gt;
+                    <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;extension.where(url.endsWith('/disclosure-level') and value = 'certificate').exists() implies (section | section.repeat(section)).where(code.coding.where(code = 'exam-results').exists()).empty()&quot;/&gt;
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint.source">source</a>
                 <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">value</a>=&quot;https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document&quot;/&gt;
       &lt;/<a href="http://hl7.org/fhir/R4/datatypes.html#ElementDefinition#ElementDefinition.constraint">constraint</a>&gt;
@@ -5611,11 +5633,11 @@ If the section has content (instead of sub-sections), the section.code does not 
 
 
 
-          IG © 2026+ Medcore SAS.  
-          Package org.aeromedical-fhir.easa#0.3.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://aeromedical-fhir.org">Medcore SAS</a>.  
+          Package org.aeromedical-fhir.easa#0.4.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-01 22:33:00 +0000">
-    2026-12-01
+  <span title="2026-12-02 03:30:00 +0000">
+    2026-12-02
   </span>
 
           <br/>

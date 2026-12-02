@@ -1,0 +1,510 @@
+[{
+  "id" : "aeromedical-class",
+  "type" : "CodeSystem",
+  "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-class",
+  "version" : "0.4.0",
+  "name" : "AeromedicalClassCS",
+  "oids" : ["2.25.337946871179614059502958299119580988825.16.1"]
+},
+{
+  "id" : "aeromedical-document-kind",
+  "type" : "CodeSystem",
+  "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind",
+  "version" : "0.4.0",
+  "name" : "AeromedicalDocumentKindCS",
+  "oids" : ["2.25.337946871179614059502958299119580988825.16.2"]
+},
+{
+  "id" : "aeromedical-document-status",
+  "type" : "CodeSystem",
+  "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-status",
+  "version" : "0.4.0",
+  "name" : "DocumentStatusCS",
+  "oids" : ["2.25.337946871179614059502958299119580988825.16.3"]
+},
+{
+  "id" : "aeromedical-document-type",
+  "type" : "CodeSystem",
+  "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-type",
+  "version" : "0.4.0",
+  "name" : "AeromedicalDocumentTypeCS",
+  "oids" : ["2.25.337946871179614059502958299119580988825.16.4"]
+},
+{
+  "id" : "aeromedical-examination-type",
+  "type" : "CodeSystem",
+  "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-examination-type",
+  "version" : "0.4.0",
+  "name" : "ExaminationTypeCS",
+  "oids" : ["2.25.337946871179614059502958299119580988825.16.5"]
+},
+{
+  "id" : "aeromedical-role",
+  "type" : "CodeSystem",
+  "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-role",
+  "version" : "0.4.0",
+  "name" : "AeromedicalRoleCS",
+  "oids" : ["2.25.337946871179614059502958299119580988825.16.6"]
+},
+{
+  "id" : "aeromedical-section",
+  "type" : "CodeSystem",
+  "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section",
+  "version" : "0.4.0",
+  "name" : "AeromedicalSectionCS",
+  "oids" : ["2.25.337946871179614059502958299119580988825.16.7"]
+},
+{
+  "id" : "disclosure-level",
+  "type" : "CodeSystem",
+  "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/disclosure-level",
+  "version" : "0.4.0",
+  "name" : "DisclosureLevelCS",
+  "oids" : ["2.25.337946871179614059502958299119580988825.16.8"]
+},
+{
+  "id" : "fitness-outcome",
+  "type" : "CodeSystem",
+  "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/fitness-outcome",
+  "version" : "0.4.0",
+  "name" : "FitnessOutcomeCS",
+  "oids" : ["2.25.337946871179614059502958299119580988825.16.9"]
+},
+{
+  "id" : "item-coding-status-cs",
+  "type" : "CodeSystem",
+  "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/item-coding-status-cs",
+  "version" : "0.4.0",
+  "name" : "ItemCodingStatusCS",
+  "oids" : ["2.25.337946871179614059502958299119580988825.16.10"]
+},
+{
+  "id" : "licence-type",
+  "type" : "CodeSystem",
+  "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/licence-type",
+  "version" : "0.4.0",
+  "name" : "LicenceTypeCS",
+  "oids" : ["2.25.337946871179614059502958299119580988825.16.11"]
+},
+{
+  "id" : "limitation-cabin-crew",
+  "type" : "CodeSystem",
+  "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-cabin-crew",
+  "version" : "0.4.0",
+  "name" : "LimitationCabinCrewCS",
+  "oids" : ["2.25.337946871179614059502958299119580988825.16.12"]
+},
+{
+  "id" : "limitation-part-atco-med",
+  "type" : "CodeSystem",
+  "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-atco-med",
+  "version" : "0.4.0",
+  "name" : "LimitationPartAtcoMedCS",
+  "oids" : ["2.25.337946871179614059502958299119580988825.16.13"]
+},
+{
+  "id" : "limitation-part-med",
+  "type" : "CodeSystem",
+  "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med",
+  "version" : "0.4.0",
+  "name" : "LimitationPartMedCS",
+  "oids" : ["2.25.337946871179614059502958299119580988825.16.14"]
+},
+{
+  "id" : "limitation-regulation",
+  "type" : "CodeSystem",
+  "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-regulation",
+  "version" : "0.4.0",
+  "name" : "LimitationRegulationCS",
+  "oids" : ["2.25.337946871179614059502958299119580988825.16.15"]
+},
+{
+  "id" : "sic-due-event",
+  "type" : "CodeSystem",
+  "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/sic-due-event",
+  "version" : "0.4.0",
+  "name" : "SicDueEventCS",
+  "oids" : ["2.25.337946871179614059502958299119580988825.16.16"]
+},
+{
+  "id" : "sic-examination",
+  "type" : "CodeSystem",
+  "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/sic-examination",
+  "version" : "0.4.0",
+  "name" : "SicExaminationCS",
+  "oids" : ["2.25.337946871179614059502958299119580988825.16.17"]
+},
+{
+  "id" : "org.aeromedical-fhir.easa",
+  "type" : "ImplementationGuide",
+  "url" : "https://aeromedical-fhir.org/ig/easa/ImplementationGuide/org.aeromedical-fhir.easa",
+  "version" : "0.4.0",
+  "name" : "AeromedicalEU",
+  "oids" : ["2.25.337946871179614059502958299119580988825"]
+},
+{
+  "id" : "ApplicationFormQuestionnaire",
+  "type" : "Questionnaire",
+  "url" : "https://aeromedical-fhir.org/ig/easa/Questionnaire/ApplicationFormQuestionnaire",
+  "version" : "0.4.0",
+  "name" : "ApplicationForm",
+  "oids" : ["2.25.337946871179614059502958299119580988825.35.1"]
+},
+{
+  "id" : "CabinCrewMedicalReportQuestionnaire",
+  "type" : "Questionnaire",
+  "url" : "https://aeromedical-fhir.org/ig/easa/Questionnaire/CabinCrewMedicalReportQuestionnaire",
+  "version" : "0.4.0",
+  "name" : "CabinCrewMedicalReport",
+  "oids" : ["2.25.337946871179614059502958299119580988825.35.2"]
+},
+{
+  "id" : "ExaminationReportClass123Questionnaire",
+  "type" : "Questionnaire",
+  "url" : "https://aeromedical-fhir.org/ig/easa/Questionnaire/ExaminationReportClass123Questionnaire",
+  "version" : "0.4.0",
+  "name" : "ExaminationReportClass123",
+  "oids" : ["2.25.337946871179614059502958299119580988825.35.3"]
+},
+{
+  "id" : "ExaminationReportLaplQuestionnaire",
+  "type" : "Questionnaire",
+  "url" : "https://aeromedical-fhir.org/ig/easa/Questionnaire/ExaminationReportLaplQuestionnaire",
+  "version" : "0.4.0",
+  "name" : "ExaminationReportLapl",
+  "oids" : ["2.25.337946871179614059502958299119580988825.35.4"]
+},
+{
+  "id" : "NegativeQuestionnaireCodeAndMark",
+  "type" : "Questionnaire",
+  "url" : "https://aeromedical-fhir.org/ig/easa/Questionnaire/NegativeQuestionnaireCodeAndMark",
+  "version" : "0.4.0",
+  "oids" : ["2.25.337946871179614059502958299119580988825.35.5"]
+},
+{
+  "id" : "NegativeQuestionnaireNeitherCodeNorMark",
+  "type" : "Questionnaire",
+  "url" : "https://aeromedical-fhir.org/ig/easa/Questionnaire/NegativeQuestionnaireNeitherCodeNorMark",
+  "version" : "0.4.0",
+  "oids" : ["2.25.337946871179614059502958299119580988825.35.6"]
+},
+{
+  "id" : "adverse-decision-presence",
+  "type" : "StructureDefinition",
+  "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/adverse-decision-presence",
+  "version" : "0.4.0",
+  "name" : "AdverseDecisionPresence",
+  "oids" : ["2.25.337946871179614059502958299119580988825.42.1"]
+},
+{
+  "id" : "aeromedical-centre",
+  "type" : "StructureDefinition",
+  "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-centre",
+  "version" : "0.4.0",
+  "name" : "AeromedicalCentre",
+  "oids" : ["2.25.337946871179614059502958299119580988825.42.2"]
+},
+{
+  "id" : "aeromedical-class",
+  "type" : "StructureDefinition",
+  "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-class",
+  "version" : "0.4.0",
+  "name" : "AeromedicalClass",
+  "oids" : ["2.25.337946871179614059502958299119580988825.42.3"]
+},
+{
+  "id" : "aeromedical-document",
+  "type" : "StructureDefinition",
+  "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document",
+  "version" : "0.4.0",
+  "name" : "AeromedicalDocument",
+  "oids" : ["2.25.337946871179614059502958299119580988825.42.6"]
+},
+{
+  "id" : "aeromedical-document-status-ext",
+  "type" : "StructureDefinition",
+  "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document-status-ext",
+  "version" : "0.4.0",
+  "name" : "DocumentStatusExt",
+  "oids" : ["2.25.337946871179614059502958299119580988825.42.4"]
+},
+{
+  "id" : "aeromedical-document-type",
+  "type" : "StructureDefinition",
+  "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document-type",
+  "version" : "0.4.0",
+  "name" : "AeromedicalDocumentType",
+  "oids" : ["2.25.337946871179614059502958299119580988825.42.5"]
+},
+{
+  "id" : "aeromedical-exam-report",
+  "type" : "StructureDefinition",
+  "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-exam-report",
+  "version" : "0.4.0",
+  "name" : "AeromedicalExamReport",
+  "oids" : ["2.25.337946871179614059502958299119580988825.42.7"]
+},
+{
+  "id" : "aeromedical-examination-type",
+  "type" : "StructureDefinition",
+  "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-examination-type",
+  "version" : "0.4.0",
+  "name" : "ExaminationType",
+  "oids" : ["2.25.337946871179614059502958299119580988825.42.8"]
+},
+{
+  "id" : "aeromedical-examiner",
+  "type" : "StructureDefinition",
+  "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-examiner",
+  "version" : "0.4.0",
+  "name" : "AeromedicalExaminer",
+  "oids" : ["2.25.337946871179614059502958299119580988825.42.9"]
+},
+{
+  "id" : "aeromedical-limitation",
+  "type" : "StructureDefinition",
+  "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-limitation",
+  "version" : "0.4.0",
+  "name" : "AeromedicalLimitation",
+  "oids" : ["2.25.337946871179614059502958299119580988825.42.10"]
+},
+{
+  "id" : "aeromedical-observation",
+  "type" : "StructureDefinition",
+  "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-observation",
+  "version" : "0.4.0",
+  "name" : "AeromedicalObservation",
+  "oids" : ["2.25.337946871179614059502958299119580988825.42.11"]
+},
+{
+  "id" : "aeromedical-validity",
+  "type" : "StructureDefinition",
+  "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-validity",
+  "version" : "0.4.0",
+  "name" : "AeromedicalValidity",
+  "oids" : ["2.25.337946871179614059502958299119580988825.42.12"]
+},
+{
+  "id" : "aircraft-crew-member",
+  "type" : "StructureDefinition",
+  "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aircraft-crew-member",
+  "version" : "0.4.0",
+  "name" : "AircraftCrewMember",
+  "oids" : ["2.25.337946871179614059502958299119580988825.42.13"]
+},
+{
+  "id" : "aviation-authority",
+  "type" : "StructureDefinition",
+  "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aviation-authority",
+  "version" : "0.4.0",
+  "name" : "AviationAuthority",
+  "oids" : ["2.25.337946871179614059502958299119580988825.42.14"]
+},
+{
+  "id" : "disclosure-level",
+  "type" : "StructureDefinition",
+  "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/disclosure-level",
+  "version" : "0.4.0",
+  "name" : "DisclosureLevel",
+  "oids" : ["2.25.337946871179614059502958299119580988825.42.15"]
+},
+{
+  "id" : "easa-form-questionnaire",
+  "type" : "StructureDefinition",
+  "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/easa-form-questionnaire",
+  "version" : "0.4.0",
+  "name" : "EasaFormQuestionnaire",
+  "oids" : ["2.25.337946871179614059502958299119580988825.42.16"]
+},
+{
+  "id" : "examination-event",
+  "type" : "StructureDefinition",
+  "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/examination-event",
+  "version" : "0.4.0",
+  "name" : "ExaminationEvent",
+  "oids" : ["2.25.337946871179614059502958299119580988825.42.17"]
+},
+{
+  "id" : "fitness-assessment",
+  "type" : "StructureDefinition",
+  "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/fitness-assessment",
+  "version" : "0.4.0",
+  "name" : "FitnessAssessment",
+  "oids" : ["2.25.337946871179614059502958299119580988825.42.18"]
+},
+{
+  "id" : "form-item",
+  "type" : "StructureDefinition",
+  "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item",
+  "version" : "0.4.0",
+  "name" : "FormItem",
+  "oids" : ["2.25.337946871179614059502958299119580988825.42.19"]
+},
+{
+  "id" : "item-coding-status",
+  "type" : "StructureDefinition",
+  "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/item-coding-status",
+  "version" : "0.4.0",
+  "name" : "ItemCodingStatus",
+  "oids" : ["2.25.337946871179614059502958299119580988825.42.20"]
+},
+{
+  "id" : "licence-type-ext",
+  "type" : "StructureDefinition",
+  "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/licence-type-ext",
+  "version" : "0.4.0",
+  "name" : "LicenceType",
+  "oids" : ["2.25.337946871179614059502958299119580988825.42.21"]
+},
+{
+  "id" : "limitation-presence",
+  "type" : "StructureDefinition",
+  "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/limitation-presence",
+  "version" : "0.4.0",
+  "name" : "LimitationPresence",
+  "oids" : ["2.25.337946871179614059502958299119580988825.42.22"]
+},
+{
+  "id" : "regulatory-basis",
+  "type" : "StructureDefinition",
+  "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/regulatory-basis",
+  "version" : "0.4.0",
+  "name" : "RegulatoryBasis",
+  "oids" : ["2.25.337946871179614059502958299119580988825.42.23"]
+},
+{
+  "id" : "sic-instruction",
+  "type" : "StructureDefinition",
+  "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/sic-instruction",
+  "version" : "0.4.0",
+  "name" : "SicInstruction",
+  "oids" : ["2.25.337946871179614059502958299119580988825.42.24"]
+},
+{
+  "id" : "aeromedical-class-vs",
+  "type" : "ValueSet",
+  "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/aeromedical-class-vs",
+  "version" : "0.4.0",
+  "name" : "AeromedicalClassVS",
+  "oids" : ["2.25.337946871179614059502958299119580988825.48.1"]
+},
+{
+  "id" : "aeromedical-document-status-vs",
+  "type" : "ValueSet",
+  "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/aeromedical-document-status-vs",
+  "version" : "0.4.0",
+  "name" : "DocumentStatusVS",
+  "oids" : ["2.25.337946871179614059502958299119580988825.48.2"]
+},
+{
+  "id" : "aeromedical-document-type-vs",
+  "type" : "ValueSet",
+  "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/aeromedical-document-type-vs",
+  "version" : "0.4.0",
+  "name" : "AeromedicalDocumentTypeVS",
+  "oids" : ["2.25.337946871179614059502958299119580988825.48.3"]
+},
+{
+  "id" : "aeromedical-examination-type-vs",
+  "type" : "ValueSet",
+  "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/aeromedical-examination-type-vs",
+  "version" : "0.4.0",
+  "name" : "ExaminationTypeVS",
+  "oids" : ["2.25.337946871179614059502958299119580988825.48.4"]
+},
+{
+  "id" : "disclosure-level-vs",
+  "type" : "ValueSet",
+  "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/disclosure-level-vs",
+  "version" : "0.4.0",
+  "name" : "DisclosureLevelVS",
+  "oids" : ["2.25.337946871179614059502958299119580988825.48.5"]
+},
+{
+  "id" : "fitness-outcome-vs",
+  "type" : "ValueSet",
+  "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/fitness-outcome-vs",
+  "version" : "0.4.0",
+  "name" : "FitnessOutcomeVS",
+  "oids" : ["2.25.337946871179614059502958299119580988825.48.6"]
+},
+{
+  "id" : "item-coding-status-vs",
+  "type" : "ValueSet",
+  "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/item-coding-status-vs",
+  "version" : "0.4.0",
+  "name" : "ItemCodingStatusVS",
+  "oids" : ["2.25.337946871179614059502958299119580988825.48.7"]
+},
+{
+  "id" : "licence-type-vs",
+  "type" : "ValueSet",
+  "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/licence-type-vs",
+  "version" : "0.4.0",
+  "name" : "LicenceTypeVS",
+  "oids" : ["2.25.337946871179614059502958299119580988825.48.8"]
+},
+{
+  "id" : "limitation-any-vs",
+  "type" : "ValueSet",
+  "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/limitation-any-vs",
+  "version" : "0.4.0",
+  "name" : "LimitationAnyVS",
+  "oids" : ["2.25.337946871179614059502958299119580988825.48.9"]
+},
+{
+  "id" : "limitation-cabin-crew-vs",
+  "type" : "ValueSet",
+  "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/limitation-cabin-crew-vs",
+  "version" : "0.4.0",
+  "name" : "LimitationCabinCrewVS",
+  "oids" : ["2.25.337946871179614059502958299119580988825.48.10"]
+},
+{
+  "id" : "limitation-part-atco-med-vs",
+  "type" : "ValueSet",
+  "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/limitation-part-atco-med-vs",
+  "version" : "0.4.0",
+  "name" : "LimitationPartAtcoMedVS",
+  "oids" : ["2.25.337946871179614059502958299119580988825.48.11"]
+},
+{
+  "id" : "limitation-part-med-vs",
+  "type" : "ValueSet",
+  "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/limitation-part-med-vs",
+  "version" : "0.4.0",
+  "name" : "LimitationPartMedVS",
+  "oids" : ["2.25.337946871179614059502958299119580988825.48.12"]
+},
+{
+  "id" : "limitation-regulation-vs",
+  "type" : "ValueSet",
+  "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/limitation-regulation-vs",
+  "version" : "0.4.0",
+  "name" : "LimitationRegulationVS",
+  "oids" : ["2.25.337946871179614059502958299119580988825.48.13"]
+},
+{
+  "id" : "sic-due-event-vs",
+  "type" : "ValueSet",
+  "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/sic-due-event-vs",
+  "version" : "0.4.0",
+  "name" : "SicDueEventVS",
+  "oids" : ["2.25.337946871179614059502958299119580988825.48.14"]
+},
+{
+  "id" : "sic-examination-vs",
+  "type" : "ValueSet",
+  "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/sic-examination-vs",
+  "version" : "0.4.0",
+  "name" : "SicExaminationVS",
+  "oids" : ["2.25.337946871179614059502958299119580988825.48.15"]
+},
+{
+  "id" : "sic-interval-unit-vs",
+  "type" : "ValueSet",
+  "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/sic-interval-unit-vs",
+  "version" : "0.4.0",
+  "name" : "SicIntervalUnitVS",
+  "oids" : ["2.25.337946871179614059502958299119580988825.48.16"]
+}]

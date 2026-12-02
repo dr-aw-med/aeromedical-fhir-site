@@ -1,0 +1,83 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://aeromedical-fhir.org/ig/easa/CodeSystem/fitness-outcome> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "fitness-outcome"] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem fitness-outcome</b></p><a name=\"fitness-outcome\"> </a><a name=\"hcfitness-outcome\"> </a><p>This case-sensitive code system <code>https://aeromedical-fhir.org/ig/easa/CodeSystem/fitness-outcome</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">fit<a name=\"fitness-outcome-fit\"> </a></td><td>Fit</td><td>Fit, without limitation — MED.A.040(a): \"the applicant has been assessed as fit\".</td></tr><tr><td style=\"white-space:nowrap\">fit-with-limitations<a name=\"fitness-outcome-fit-with-limitations\"> </a></td><td>Fit with limitation(s)</td><td>Fit subject to one or more limitations borne by the document — MED.B.001; ATCO.MED.B.001. Not for a cabin crew report, whose outcome is \"fit\" or \"unfit\" (MED.C.030(b)): its limitations (MED.C.035) are read in the limitations section — invariant pnc-outcome-fit-or-unfit.</td></tr><tr><td style=\"white-space:nowrap\">unfit<a name=\"fitness-outcome-unfit\"> </a></td><td>Unfit</td><td>Unfit for the class applied for. The holder is informed of the right to a review — MED.A.025(b)(3).</td></tr><tr><td style=\"white-space:nowrap\">referred<a name=\"fitness-outcome-referred\"> </a></td><td>Referred</td><td>Referred to the assessor designated by the class — MED.A.050; ATCO.MED.A.050. The file is transferred.</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/CodeSystem/fitness-outcome"] ;
+  fhir:CodeSystem.identifier [
+     fhir:index -1 ;
+     fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
+     fhir:Identifier.value [ fhir:value "urn:oid:2.25.337946871179614059502958299119580988825.16.9" ]
+  ] ;
+  fhir:CodeSystem.version [ fhir:value "0.4.0"] ;
+  fhir:CodeSystem.name [ fhir:value "FitnessOutcomeCS"] ;
+  fhir:CodeSystem.title [ fhir:value "Fitness Outcome (code system)"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "false"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T03:29:09+00:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.publisher [ fhir:value "Medcore SAS"] ;
+  fhir:CodeSystem.contact [
+     fhir:index -1 ;
+     fhir:ContactDetail.name [ fhir:value "Medcore SAS" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index -1 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://aeromedical-fhir.org" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ContactPoint.system [ fhir:value "email" ] ;
+       fhir:ContactPoint.value [ fhir:value "contact@aeromedical-fhir.org" ]
+     ]
+  ] ;
+  fhir:CodeSystem.description [ fhir:value "Outcome of the fitness assessment. Three outcomes, and referral is one of them."] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "http://unstats.un.org/unsd/methods/m49/m49.htm" ] ;
+       fhir:Coding.code [ fhir:value "150" ] ;
+       fhir:Coding.display [ fhir:value "Europe" ]
+     ]
+  ] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "4"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "fit" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Fit" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Fit, without limitation — MED.A.040(a): \"the applicant has been assessed as fit\"." ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "fit-with-limitations" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Fit with limitation(s)" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Fit subject to one or more limitations borne by the document — MED.B.001; ATCO.MED.B.001. Not for a cabin crew report, whose outcome is \"fit\" or \"unfit\" (MED.C.030(b)): its limitations (MED.C.035) are read in the limitations section — invariant pnc-outcome-fit-or-unfit." ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "unfit" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Unfit" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Unfit for the class applied for. The holder is informed of the right to a review — MED.A.025(b)(3)." ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "referred" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Referred" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Referred to the assessor designated by the class — MED.A.050; ATCO.MED.A.050. The file is transferred." ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://aeromedical-fhir.org/ig/easa/CodeSystem/fitness-outcome.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

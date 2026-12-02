@@ -1,4 +1,4 @@
-# Example — complete cabin crew report, outcome "fit" (document Bundle) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
+# Example — complete cabin crew report, outcome "fit" (document Bundle) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.4.0
 
 ## Example Bundle: Example — complete cabin crew report, outcome "fit" (document Bundle)
 

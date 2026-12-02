@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="aeromedical-document-kind"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem aeromedical-document-kind</b></p><a name="aeromedical-document-kind"> </a><a name="hcaeromedical-document-kind"> </a><p>This case-sensitive code system <code>https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">aeromedical-document<a name="aeromedical-document-kind-aeromedical-document"> </a></td><td>Aeromedical document</td><td>Aeromedical fitness document.</td></tr><tr><td style="white-space:nowrap">aeromedical-exam-report<a name="aeromedical-document-kind-aeromedical-exam-report"> </a></td><td>Aeromedical examination report</td><td>Aero-medical examination report.</td></tr></table></div>
+  </text>
+  <url value="https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind"/>
+  <identifier>
+    <system value="urn:ietf:rfc:3986"/>
+    <value value="urn:oid:2.25.337946871179614059502958299119580988825.16.2"/>
+  </identifier>
+  <version value="0.4.0"/>
+  <name value="AeromedicalDocumentKindCS"/>
+  <title value="Aeromedical Document Kind (local codes)"/>
+  <status value="draft"/>
+  <experimental value="false"/>
+  <date value="2026-12-02T03:29:09+00:00"/>
+  <publisher value="Medcore SAS"/>
+  <contact>
+    <name value="Medcore SAS"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://aeromedical-fhir.org"/>
+    </telecom>
+    <telecom>
+      <system value="email"/>
+      <value value="contact@aeromedical-fhir.org"/>
+    </telecom>
+  </contact>
+  <description value="LOCAL codes for the type of the document resources.&#xA;&#xA;⚠️ **Set pending verification, not by preference.** LOINC `18842-5` &quot;Discharge summary&quot;&#xA;(document type) and `51848-0` &quot;Assessment note&quot; (examination report) were used without&#xA;verification. Replacing a wrong code with another code cited from memory would be the same&#xA;defect. This is recorded as an open question."/>
+  <jurisdiction>
+    <coding>
+      <system value="http://unstats.un.org/unsd/methods/m49/m49.htm"/>
+      <code value="150"/>
+      <display value="Europe"/>
+    </coding>
+  </jurisdiction>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="2"/>
+  <concept>
+    <code value="aeromedical-document"/>
+    <display value="Aeromedical document"/>
+    <definition value="Aeromedical fitness document."/>
+  </concept>
+  <concept>
+    <code value="aeromedical-exam-report"/>
+    <display value="Aeromedical examination report"/>
+    <definition value="Aero-medical examination report."/>
+  </concept>
+</CodeSystem>

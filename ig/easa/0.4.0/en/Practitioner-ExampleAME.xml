@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Practitioner xmlns="http://hl7.org/fhir">
+  <id value="ExampleAME"/>
+  <meta>
+    <profile value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-examiner"/>
+  </meta>
+  <language value="en"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: Practitioner ExampleAME</b></p><a name="ExampleAME"> </a><a name="hcExampleAME"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-aeromedical-examiner.html">Aeromedical Examiner (AME) or medical assessor</a></p></div><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Camille EXEMPLE (urn:example:ame#AME-XX-00000)</p><hr/><table class="grid"><tr><td style="background-color: #f3f5da" title="Certification, licensure, or training pertaining to the provision of care">Qualification:</td><td colspan="3"><span title="Codes:{https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-role ame}">Aero-medical examiner (AME)</span><ul><li>Identifier: <code>urn:example:ame</code>/AME-XX-00000</li><li>Valid Period: 2024-01-01 --&gt; 2026-12-31</li><li>Issued By: <a href="Organization-ExampleAuthority.html">Civil aviation authority (fictitious example) (Licensing authority)</a></li></ul></td></tr></table></div>
+  </text>
+  <identifier>
+    <system value="urn:example:ame"/>
+    <value value="AME-XX-00000"/>
+  </identifier>
+  <name>
+    <family value="EXEMPLE"/>
+    <given value="Camille"/>
+    <prefix value="Dr"/>
+  </name>
+  <qualification>
+    <identifier>
+      <system value="urn:example:ame"/>
+      <value value="AME-XX-00000"/>
+    </identifier>
+    <code>
+      <coding>
+        <system value="https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-role"/>
+        <code value="ame"/>
+      </coding>
+    </code>
+    <period>
+      <start value="2024-01-01"/>
+      <end value="2026-12-31"/>
+    </period>
+    <issuer>
+      <reference value="Organization/ExampleAuthority"/>
+    </issuer>
+  </qualification>
+</Practitioner>

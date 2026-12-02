@@ -1,0 +1,116 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://aeromedical-fhir.org/ig/easa/Observation/ExampleFitnessClass1Sic> a fhir:Observation ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "ExampleFitnessClass1Sic"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/fitness-assessment" ;
+       fhir:index -1 ;
+       fhir:link <https://aeromedical-fhir.org/ig/easa/StructureDefinition/fitness-assessment>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "extensions" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Observation ExampleFitnessClass1Sic</b></p><a name=\"ExampleFitnessClass1Sic\"> </a><a name=\"hcExampleFitnessClass1Sic\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-fitness-assessment.html\">Fitness Assessment</a></p></div><p><b>Examination Type</b>: revalidation</p><p><b>Aeromedical Document Status</b>: released</p><p><b>Regulatory Basis</b>: MED.A.045(a)(1)</p><blockquote><p><b>SIC Instruction</b></p><ul><li>limitation: <a href=\"CodeSystem-limitation-part-med.html#limitation-part-med-SIC\">Limitation Codes (Part-MED, pilots): SIC</a> (Specific medical examination(s))</li><li>formItem: 206</li><li>dueInterval: 6 month<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemo = 'mo')</span></li></ul></blockquote><blockquote><p><b>SIC Instruction</b></p><ul><li>limitation: <a href=\"CodeSystem-limitation-part-med.html#limitation-part-med-SIC\">Limitation Codes (Part-MED, pilots): SIC</a> (Specific medical examination(s))</li><li>formItem: 236a</li><li>dueEvent: at-next-revalidation</li></ul></blockquote><p><b>status</b>: Final</p><p><b>code</b>: <span title=\"Codes:{https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section fitness}\">Fitness assessment</span></p><p><b>subject</b>: <a href=\"Patient-ExamplePilotClass1.html\">Alex EXEMPLE  (no stated gender), DoB: 1986-04-15 ( License number: XX.FCL.00000)</a></p><p><b>focus</b>: <a href=\"Condition-ExampleConditionFictive.html\">Condition Fictitious condition (example)</a></p><p><b>effective</b>: 2026-04-23</p><p><b>performer</b>: <a href=\"Practitioner-ExampleAME.html\">Camille EXEMPLE (urn:example:ame#AME-XX-00000)</a></p><p><b>value</b>: <span title=\"Codes:{https://aeromedical-fhir.org/ig/easa/CodeSystem/fitness-outcome fit-with-limitations}\">Fit with limitation(s)</span></p></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index -1 ;
+     fhir:Extension.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-examination-type" ] ;
+     fhir:Extension.valueCode [ fhir:value "revalidation" ]
+  ], [
+     fhir:index -1 ;
+     fhir:Extension.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document-status-ext" ] ;
+     fhir:Extension.valueCode [ fhir:value "released" ]
+  ], [
+     fhir:index -1 ;
+     fhir:Extension.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/regulatory-basis" ] ;
+     fhir:Extension.valueString [ fhir:value "MED.A.045(a)(1)" ]
+  ], [
+     fhir:index -1 ;
+     fhir:Element.extension [
+       fhir:index -1 ;
+       fhir:Extension.url [ fhir:value "limitation" ] ;
+       fhir:Extension.valueCoding [
+         fhir:Coding.system [ fhir:value "https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med" ] ;
+         fhir:Coding.code [ fhir:value "SIC" ]
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:Extension.url [ fhir:value "formItem" ] ;
+       fhir:Extension.valueString [ fhir:value "206" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Extension.url [ fhir:value "dueInterval" ] ;
+       fhir:Extension.valueDuration [
+         fhir:Quantity.value [ fhir:value "6"^^xsd:decimal ] ;
+         fhir:Quantity.unit [ fhir:value "month" ] ;
+         fhir:Quantity.system [ fhir:value "http://unitsofmeasure.org" ] ;
+         fhir:Quantity.code [ fhir:value "mo" ]
+       ]
+     ] ;
+     fhir:Extension.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/sic-instruction" ]
+  ], [
+     fhir:index -1 ;
+     fhir:Element.extension [
+       fhir:index -1 ;
+       fhir:Extension.url [ fhir:value "limitation" ] ;
+       fhir:Extension.valueCoding [
+         fhir:Coding.system [ fhir:value "https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med" ] ;
+         fhir:Coding.code [ fhir:value "SIC" ]
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:Extension.url [ fhir:value "formItem" ] ;
+       fhir:Extension.valueString [ fhir:value "236a" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Extension.url [ fhir:value "dueEvent" ] ;
+       fhir:Extension.valueCode [ fhir:value "at-next-revalidation" ]
+     ] ;
+     fhir:Extension.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/sic-instruction" ]
+  ] ;
+  fhir:Observation.status [ fhir:value "final"] ;
+  fhir:Observation.code [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section" ] ;
+       fhir:Coding.code [ fhir:value "fitness" ]
+     ]
+  ] ;
+  fhir:Observation.subject [
+     fhir:link <https://aeromedical-fhir.org/ig/easa/Patient/ExamplePilotClass1> ;
+     fhir:Reference.reference [ fhir:value "Patient/ExamplePilotClass1" ]
+  ] ;
+  fhir:Observation.focus [
+     fhir:index -1 ;
+     fhir:link <https://aeromedical-fhir.org/ig/easa/Condition/ExampleConditionFictive> ;
+     fhir:Reference.reference [ fhir:value "Condition/ExampleConditionFictive" ]
+  ] ;
+  fhir:Observation.effectiveDateTime [ fhir:value "2026-04-23"^^xsd:date] ;
+  fhir:Observation.performer [
+     fhir:index -1 ;
+     fhir:link <https://aeromedical-fhir.org/ig/easa/Practitioner/ExampleAME> ;
+     fhir:Reference.reference [ fhir:value "Practitioner/ExampleAME" ]
+  ] ;
+  fhir:Observation.valueCodeableConcept [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "https://aeromedical-fhir.org/ig/easa/CodeSystem/fitness-outcome" ] ;
+       fhir:Coding.code [ fhir:value "fit-with-limitations" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://aeromedical-fhir.org/ig/easa/Observation/ExampleFitnessClass1Sic.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

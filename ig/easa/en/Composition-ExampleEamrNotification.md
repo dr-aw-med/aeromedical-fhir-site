@@ -1,4 +1,4 @@
-# Example — EAMR notification ("eamr-notification" level) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
+# Example — EAMR notification ("eamr-notification" level) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.4.0
 
 ## Example Composition: Example — EAMR notification ("eamr-notification" level)
 

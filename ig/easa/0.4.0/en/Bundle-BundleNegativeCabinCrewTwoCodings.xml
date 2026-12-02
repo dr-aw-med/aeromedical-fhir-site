@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Bundle xmlns="http://hl7.org/fhir">
+  <id value="BundleNegativeCabinCrewTwoCodings"/>
+  <language value="en"/>
+  <identifier>
+    <system value="urn:example:bundle"/>
+    <value value="bundle-negative-cabin-crew-two-codings"/>
+  </identifier>
+  <type value="document"/>
+  <timestamp value="2026-06-01T10:00:00Z"/>
+  <entry>
+    <fullUrl value="http://example.org/fhir/Composition/NegativeCabinCrewReportTwoCodings"/>
+    <resource>
+      <Composition>
+        <id value="NegativeCabinCrewReportTwoCodings"/>
+        <meta>
+          <profile value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"/>
+        </meta>
+        <language value="en"/>
+        <text>
+          <status value="extensions"/><div xmlns="http://www.w3.org/1999/xhtml"><a name="Composition_NegativeCabinCrewReportTwoCodings"> </a><p class="res-header-id"><b>Generated Narrative: Composition NegativeCabinCrewReportTwoCodings</b></p><a name="NegativeCabinCrewReportTwoCodings"> </a><a name="hcNegativeCabinCrewReportTwoCodings"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-aeromedical-document.html">Aeromedical Document</a></p></div><p><b>Aeromedical Document Type</b>: cabin-crew-medical-report</p><p><b>Disclosure Level</b>: certificate</p><p><b>Aeromedical Class</b>: cabin-crew</p><blockquote><p><b>Aeromedical Validity</b></p><ul><li>class: cabin-crew</li><li>expiryDate: 2031-06-01</li></ul></blockquote><p><b>status</b>: Final</p><p><b>type</b>: <span title="Codes:{https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind aeromedical-document}">Aeromedical document</span></p><p><b>date</b>: 2026-06-01</p><p><b>author</b>: <a href="Practitioner-ExampleAME.html">Camille EXEMPLE (urn:example:ame#AME-XX-00000)</a></p><p><b>title</b>: NEGATIVE — cabin crew medical report, two codings on the section code (must fail)</p></div>
+        </text>
+        <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document-type">
+          <valueCode value="cabin-crew-medical-report"/>
+        </extension>
+        <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/disclosure-level">
+          <valueCode value="certificate"/>
+        </extension>
+        <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-class">
+          <valueCode value="cabin-crew"/>
+        </extension>
+        <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-validity">
+          <extension url="class">
+            <valueCode value="cabin-crew"/>
+          </extension>
+          <extension url="expiryDate">
+            <valueDate value="2031-06-01"/>
+          </extension>
+        </extension>
+        <status value="final"/>
+        <type>
+          <coding>
+            <system value="https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind"/>
+            <code value="aeromedical-document"/>
+          </coding>
+        </type>
+        <subject>
+          <reference value="Patient/ExampleCabinCrew"/>
+        </subject>
+        <date value="2026-06-01"/>
+        <author>
+          <reference value="Practitioner/ExampleAME"/>
+        </author>
+        <title value="NEGATIVE — cabin crew medical report, two codings on the section code (must fail)"/>
+        <section>
+          <code>
+            <coding>
+              <system value="https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section"/>
+              <code value="fitness"/>
+            </coding>
+            <coding>
+              <system value="urn:example:section"/>
+              <code value="decision"/>
+            </coding>
+          </code>
+          <entry>
+            <reference value="Observation/NegativeFitnessCabinCrewWithLimitations"/>
+          </entry>
+        </section>
+      </Composition>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="http://example.org/fhir/Patient/ExampleCabinCrew"/>
+    <resource>
+      <Patient>
+        <id value="ExampleCabinCrew"/>
+        <meta>
+          <profile value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aircraft-crew-member"/>
+        </meta>
+        <language value="en"/>
+        <text>
+          <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><a name="Patient_ExampleCabinCrew"> </a><p class="res-header-id"><b>Generated Narrative: Patient ExampleCabinCrew</b></p><a name="ExampleCabinCrew"> </a><a name="hcExampleCabinCrew"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-aircraft-crew-member.html">Aircraft Crew Member</a></p></div><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Lou EXEMPLE-PNC  (no stated gender), DoB: 1995-07-20</p><hr/><table class="grid"><tr><td style="background-color: #f3f5da" title="The nationality of the patient.">Patient Nationality:</td><td colspan="3"><ul><li>code: <span title="Codes:{urn:iso:std:iso:3166 FR}">France</span></li></ul></td></tr><tr><td style="background-color: #f3f5da" title="Licence or attestation held by the applicant or certificate holder. Determines the class required — MED.A.030(c), ATCO.MED.A.030(a), CC.GEN.025(b)(2)."><a href="StructureDefinition-licence-type-ext.html">Licence or Attestation Type</a></td><td colspan="3">CCA</td></tr></table></div>
+        </text>
+        <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/licence-type-ext">
+          <valueCode value="CCA"/>
+        </extension>
+        <extension url="http://hl7.org/fhir/StructureDefinition/patient-nationality">
+          <extension url="code">
+            <valueCodeableConcept>
+              <coding>
+                <system value="urn:iso:std:iso:3166"/>
+                <code value="FR"/>
+                <display value="France"/>
+              </coding>
+            </valueCodeableConcept>
+          </extension>
+        </extension>
+        <name>
+          <family value="EXEMPLE-PNC"/>
+          <given value="Lou"/>
+        </name>
+        <birthDate value="1995-07-20"/>
+      </Patient>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="http://example.org/fhir/Practitioner/ExampleAME"/>
+    <resource>
+      <Practitioner>
+        <id value="ExampleAME"/>
+        <meta>
+          <profile value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-examiner"/>
+        </meta>
+        <language value="en"/>
+        <text>
+          <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><a name="Practitioner_ExampleAME"> </a><p class="res-header-id"><b>Generated Narrative: Practitioner ExampleAME</b></p><a name="ExampleAME"> </a><a name="hcExampleAME"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-aeromedical-examiner.html">Aeromedical Examiner (AME) or medical assessor</a></p></div><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Camille EXEMPLE (urn:example:ame#AME-XX-00000)</p><hr/><table class="grid"><tr><td style="background-color: #f3f5da" title="Certification, licensure, or training pertaining to the provision of care">Qualification:</td><td colspan="3"><span title="Codes:{https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-role ame}">Aero-medical examiner (AME)</span><ul><li>Identifier: <code>urn:example:ame</code>/AME-XX-00000</li><li>Valid Period: 2024-01-01 --&gt; 2026-12-31</li><li>Issued By: <a href="Organization-ExampleAuthority.html">Civil aviation authority (fictitious example) (Licensing authority)</a></li></ul></td></tr></table></div>
+        </text>
+        <identifier>
+          <system value="urn:example:ame"/>
+          <value value="AME-XX-00000"/>
+        </identifier>
+        <name>
+          <family value="EXEMPLE"/>
+          <given value="Camille"/>
+          <prefix value="Dr"/>
+        </name>
+        <qualification>
+          <identifier>
+            <system value="urn:example:ame"/>
+            <value value="AME-XX-00000"/>
+          </identifier>
+          <code>
+            <coding>
+              <system value="https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-role"/>
+              <code value="ame"/>
+            </coding>
+          </code>
+          <period>
+            <start value="2024-01-01"/>
+            <end value="2026-12-31"/>
+          </period>
+          <issuer>
+            <reference value="Organization/ExampleAuthority"/>
+          </issuer>
+        </qualification>
+      </Practitioner>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="http://example.org/fhir/Observation/NegativeFitnessCabinCrewWithLimitations"/>
+    <resource>
+      <Observation>
+        <id value="NegativeFitnessCabinCrewWithLimitations"/>
+        <meta>
+          <profile value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/fitness-assessment"/>
+        </meta>
+        <language value="en"/>
+        <text>
+          <status value="extensions"/><div xmlns="http://www.w3.org/1999/xhtml"><a name="Observation_NegativeFitnessCabinCrewWithLimitations"> </a><p class="res-header-id"><b>Generated Narrative: Observation NegativeFitnessCabinCrewWithLimitations</b></p><a name="NegativeFitnessCabinCrewWithLimitations"> </a><a name="hcNegativeFitnessCabinCrewWithLimitations"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-fitness-assessment.html">Fitness Assessment</a></p></div><p><b>Examination Type</b>: initial</p><p><b>status</b>: Final</p><p><b>code</b>: <span title="Codes:{https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section fitness}">Fitness assessment</span></p><p><b>subject</b>: <a href="Patient-ExampleCabinCrew.html">Lou EXEMPLE-PNC  (no stated gender), DoB: 1995-07-20</a></p><p><b>effective</b>: 2026-06-01</p><p><b>performer</b>: <a href="Practitioner-ExampleAME.html">Camille EXEMPLE (urn:example:ame#AME-XX-00000)</a></p><p><b>value</b>: <span title="Codes:{https://aeromedical-fhir.org/ig/easa/CodeSystem/fitness-outcome fit-with-limitations}">Fit with limitation(s)</span></p></div>
+        </text>
+        <extension url="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-examination-type">
+          <valueCode value="initial"/>
+        </extension>
+        <status value="final"/>
+        <code>
+          <coding>
+            <system value="https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section"/>
+            <code value="fitness"/>
+          </coding>
+        </code>
+        <subject>
+          <reference value="Patient/ExampleCabinCrew"/>
+        </subject>
+        <effectiveDateTime value="2026-06-01"/>
+        <performer>
+          <reference value="Practitioner/ExampleAME"/>
+        </performer>
+        <valueCodeableConcept>
+          <coding>
+            <system value="https://aeromedical-fhir.org/ig/easa/CodeSystem/fitness-outcome"/>
+            <code value="fit-with-limitations"/>
+          </coding>
+        </valueCodeableConcept>
+      </Observation>
+    </resource>
+  </entry>
+</Bundle>

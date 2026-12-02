@@ -19,14 +19,36 @@
      fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
      fhir:Identifier.value [ fhir:value "urn:oid:2.25.337946871179614059502958299119580988825.16.3" ]
   ] ;
-  fhir:CodeSystem.version [ fhir:value "0.3.0"] ;
+  fhir:CodeSystem.version [ fhir:value "0.4.0"] ;
   fhir:CodeSystem.name [ fhir:value "DocumentStatusCS"] ;
   fhir:CodeSystem.title [ fhir:value "Aeromedical Document Status (code system)"] ;
   fhir:CodeSystem.status [ fhir:value "draft"] ;
   fhir:CodeSystem.experimental [ fhir:value "false"^^xsd:boolean] ;
-  fhir:CodeSystem.date [ fhir:value "2026-12-01T22:33:49+00:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T03:30:22+00:00"^^xsd:dateTime] ;
   fhir:CodeSystem.publisher [ fhir:value "Medcore SAS"] ;
+  fhir:CodeSystem.contact [
+     fhir:index -1 ;
+     fhir:ContactDetail.name [ fhir:value "Medcore SAS" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index -1 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://aeromedical-fhir.org" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ContactPoint.system [ fhir:value "email" ] ;
+       fhir:ContactPoint.value [ fhir:value "contact@aeromedical-fhir.org" ]
+     ]
+  ] ;
   fhir:CodeSystem.description [ fhir:value "Status of the fitness document. Values taken from ARA.MED.160(b)(2)."] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "http://unstats.un.org/unsd/methods/m49/m49.htm" ] ;
+       fhir:Coding.code [ fhir:value "150" ] ;
+       fhir:Coding.display [ fhir:value "Europe" ]
+     ]
+  ] ;
   fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
   fhir:CodeSystem.content [ fhir:value "complete"] ;
   fhir:CodeSystem.count [ fhir:value "4"^^xsd:nonNegativeInteger] ;

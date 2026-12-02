@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="aeromedical-class"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem aeromedical-class</b></p><a name="aeromedical-class"> </a><a name="hcaeromedical-class"> </a><p>This case-sensitive code system <code>https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-class</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">class-1<a name="aeromedical-class-class-1"> </a></td><td>Class 1</td><td>Professional pilot. Required for CPL, MPL and ATPL — MED.A.030(c)(5). ICAO class.</td></tr><tr><td style="white-space:nowrap">class-2<a name="aeromedical-class-class-2"> </a></td><td>Class 2</td><td>Private pilot. Required for PPL and GPL — MED.A.030(c)(2); also commercial BPL and SPL, MED.A.030(c)(3) and (c)(4). ICAO class.</td></tr><tr><td style="white-space:nowrap">class-3<a name="aeromedical-class-class-3"> </a></td><td>Class 3</td><td>Air traffic controller and student air traffic controller — ATCO.MED.A.030(a), Regulation (EU) 2015/340. ICAO class.</td></tr><tr><td style="white-space:nowrap">lapl<a name="aeromedical-class-lapl"> </a></td><td>LAPL</td><td>Light Aircraft Pilot Licence — MED.A.030(c)(1). SPECIFIC TO THE UNION: not an ICAO class.</td></tr><tr><td style="white-space:nowrap">cabin-crew<a name="aeromedical-class-cabin-crew"> </a></td><td>Cabin crew</td><td>Cabin crew, holder of a cabin crew attestation (CC.CCA.100). Is NOT a class of certificate: receives a cabin crew medical report — MED.C.030.</td></tr></table></div>
+  </text>
+  <url value="https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-class"/>
+  <identifier>
+    <system value="urn:ietf:rfc:3986"/>
+    <value value="urn:oid:2.25.337946871179614059502958299119580988825.16.1"/>
+  </identifier>
+  <version value="0.4.0"/>
+  <name value="AeromedicalClassCS"/>
+  <title value="Aeromedical Class (code system)"/>
+  <status value="draft"/>
+  <experimental value="false"/>
+  <date value="2026-12-02T03:29:09+00:00"/>
+  <publisher value="Medcore SAS"/>
+  <contact>
+    <name value="Medcore SAS"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://aeromedical-fhir.org"/>
+    </telecom>
+    <telecom>
+      <system value="email"/>
+      <value value="contact@aeromedical-fhir.org"/>
+    </telecom>
+  </contact>
+  <description value="Aeromedical fitness class. Classes 1, 2 and 3: ICAO classes.&#xA;LAPL: specific to the Union, with no ICAO equivalent. `cabin-crew` is not a class of&#xA;certificate — see `AeromedicalDocumentTypeCS`."/>
+  <jurisdiction>
+    <coding>
+      <system value="http://unstats.un.org/unsd/methods/m49/m49.htm"/>
+      <code value="150"/>
+      <display value="Europe"/>
+    </coding>
+  </jurisdiction>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="5"/>
+  <concept>
+    <code value="class-1"/>
+    <display value="Class 1"/>
+    <definition value="Professional pilot. Required for CPL, MPL and ATPL — MED.A.030(c)(5). ICAO class."/>
+  </concept>
+  <concept>
+    <code value="class-2"/>
+    <display value="Class 2"/>
+    <definition value="Private pilot. Required for PPL and GPL — MED.A.030(c)(2); also commercial BPL and SPL, MED.A.030(c)(3) and (c)(4). ICAO class."/>
+  </concept>
+  <concept>
+    <code value="class-3"/>
+    <display value="Class 3"/>
+    <definition value="Air traffic controller and student air traffic controller — ATCO.MED.A.030(a), Regulation (EU) 2015/340. ICAO class."/>
+  </concept>
+  <concept>
+    <code value="lapl"/>
+    <display value="LAPL"/>
+    <definition value="Light Aircraft Pilot Licence — MED.A.030(c)(1). SPECIFIC TO THE UNION: not an ICAO class."/>
+  </concept>
+  <concept>
+    <code value="cabin-crew"/>
+    <display value="Cabin crew"/>
+    <definition value="Cabin crew, holder of a cabin crew attestation (CC.CCA.100). Is NOT a class of certificate: receives a cabin crew medical report — MED.C.030."/>
+  </concept>
+</CodeSystem>

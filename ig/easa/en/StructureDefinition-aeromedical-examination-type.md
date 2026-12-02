@@ -1,4 +1,4 @@
-# Examination Type - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
+# Examination Type - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.4.0
 
 ## Extension: Examination Type 
 
@@ -9,7 +9,7 @@
 **Usages:**
 
 * Use this Extension: [Aeromedical Examination Report](StructureDefinition-aeromedical-exam-report.md) and [Fitness Assessment](StructureDefinition-fitness-assessment.md)
-* Examples for this Extension: [Bundle/BundleCabinCrewReport](Bundle-BundleCabinCrewReport.md), [Bundle/BundleNegativeCabinCrewOutcome](Bundle-BundleNegativeCabinCrewOutcome.md), [Bundle/BundleNegativeCertificate](Bundle-BundleNegativeCertificate.md), [Bundle/BundleNegativeCertificateExamResults](Bundle-BundleNegativeCertificateExamResults.md)... Show 11 more, [Bundle/BundleNegativeCertificateExtraSectionCondition](Bundle-BundleNegativeCertificateExtraSectionCondition.md), [Bundle/BundleNegativeCertificateSubsectionCondition](Bundle-BundleNegativeCertificateSubsectionCondition.md), [Bundle/BundleNegativeEamr](Bundle-BundleNegativeEamr.md), [Bundle/BundleNegativeEamrSubsectionCondition](Bundle-BundleNegativeEamrSubsectionCondition.md), [Bundle/BundleReferralFileSic](Bundle-BundleReferralFileSic.md), [DiagnosticReport/ExampleExamReport](DiagnosticReport-ExampleExamReport.md), [Observation/ExampleFitnessCabinCrew](Observation-ExampleFitnessCabinCrew.md), [Observation/ExampleFitnessClass1](Observation-ExampleFitnessClass1.md), [Observation/ExampleFitnessClass1Sic](Observation-ExampleFitnessClass1Sic.md), [Observation/ExampleFitnessClass3](Observation-ExampleFitnessClass3.md) and [Observation/NegativeFitnessCabinCrewWithLimitations](Observation-NegativeFitnessCabinCrewWithLimitations.md)
+* Examples for this Extension: [Bundle/BundleCabinCrewReport](Bundle-BundleCabinCrewReport.md), [Bundle/BundleNegativeCabinCrewOutcome](Bundle-BundleNegativeCabinCrewOutcome.md), [Bundle/BundleNegativeCabinCrewTwoCodings](Bundle-BundleNegativeCabinCrewTwoCodings.md), [Bundle/BundleNegativeCertificate](Bundle-BundleNegativeCertificate.md)... Show 12 more, [Bundle/BundleNegativeCertificateExamResults](Bundle-BundleNegativeCertificateExamResults.md), [Bundle/BundleNegativeCertificateExtraSectionCondition](Bundle-BundleNegativeCertificateExtraSectionCondition.md), [Bundle/BundleNegativeCertificateSubsectionCondition](Bundle-BundleNegativeCertificateSubsectionCondition.md), [Bundle/BundleNegativeEamr](Bundle-BundleNegativeEamr.md), [Bundle/BundleNegativeEamrSubsectionCondition](Bundle-BundleNegativeEamrSubsectionCondition.md), [Bundle/BundleReferralFileSic](Bundle-BundleReferralFileSic.md), [DiagnosticReport/ExampleExamReport](DiagnosticReport-ExampleExamReport.md), [Observation/ExampleFitnessCabinCrew](Observation-ExampleFitnessCabinCrew.md), [Observation/ExampleFitnessClass1](Observation-ExampleFitnessClass1.md), [Observation/ExampleFitnessClass1Sic](Observation-ExampleFitnessClass1Sic.md), [Observation/ExampleFitnessClass3](Observation-ExampleFitnessClass3.md) and [Observation/NegativeFitnessCabinCrewWithLimitations](Observation-NegativeFitnessCabinCrewWithLimitations.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/org.aeromedical-fhir.easa|current/StructureDefinition/StructureDefinition-aeromedical-examination-type.json)
 
@@ -34,13 +34,31 @@ Other representations of profile: [CSV](../StructureDefinition-aeromedical-exami
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:2.25.337946871179614059502958299119580988825.42.8"
   }],
-  "version" : "0.3.0",
+  "version" : "0.4.0",
   "name" : "ExaminationType",
   "title" : "Examination Type",
   "status" : "draft",
-  "date" : "2026-12-01T22:33:49+00:00",
+  "date" : "2026-12-02T03:30:22+00:00",
   "publisher" : "Medcore SAS",
+  "contact" : [{
+    "name" : "Medcore SAS",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://aeromedical-fhir.org"
+    },
+    {
+      "system" : "email",
+      "value" : "contact@aeromedical-fhir.org"
+    }]
+  }],
   "description" : "Nature of the visit — initial, revalidation, renewal. An axis DISTINCT from the status of the document.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "http://unstats.un.org/unsd/methods/m49/m49.htm",
+      "code" : "150",
+      "display" : "Europe"
+    }]
+  }],
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "rim",

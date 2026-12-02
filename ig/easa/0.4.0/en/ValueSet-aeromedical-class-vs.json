@@ -1,0 +1,45 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "aeromedical-class-vs",
+  "language" : "en",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet aeromedical-class-vs</b></p><a name=\"aeromedical-class-vs\"> </a><a name=\"hcaeromedical-class-vs\"> </a><ul><li>Include all codes defined in <a href=\"CodeSystem-aeromedical-class.html\"><code>https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-class</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version &#x1F4E6;0.4.0</span></li></ul></div>"
+  },
+  "url" : "https://aeromedical-fhir.org/ig/easa/ValueSet/aeromedical-class-vs",
+  "identifier" : [{
+    "system" : "urn:ietf:rfc:3986",
+    "value" : "urn:oid:2.25.337946871179614059502958299119580988825.48.1"
+  }],
+  "version" : "0.4.0",
+  "name" : "AeromedicalClassVS",
+  "title" : "Aeromedical Class (value set)",
+  "status" : "draft",
+  "experimental" : false,
+  "date" : "2026-12-02T03:29:09+00:00",
+  "publisher" : "Medcore SAS",
+  "contact" : [{
+    "name" : "Medcore SAS",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://aeromedical-fhir.org"
+    },
+    {
+      "system" : "email",
+      "value" : "contact@aeromedical-fhir.org"
+    }]
+  }],
+  "description" : "Classes 1, 2, 3 (ICAO), LAPL (specific to the EU) and cabin crew (which is not a class of certificate).",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "http://unstats.un.org/unsd/methods/m49/m49.htm",
+      "code" : "150",
+      "display" : "Europe"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "system" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-class"
+    }]
+  }
+}

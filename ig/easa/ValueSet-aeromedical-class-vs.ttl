@@ -10,7 +10,7 @@
   fhir:Resource.id [ fhir:value "aeromedical-class-vs"] ;
   fhir:DomainResource.text [
      fhir:Narrative.status [ fhir:value "generated" ] ;
-     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet aeromedical-class-vs</b></p><a name=\"aeromedical-class-vs\"> </a><a name=\"hcaeromedical-class-vs\"> </a><ul><li>Include all codes defined in <a href=\"CodeSystem-aeromedical-class.html\"><code>https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-class</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version ?0.3.0</span></li></ul></div>"
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet aeromedical-class-vs</b></p><a name=\"aeromedical-class-vs\"> </a><a name=\"hcaeromedical-class-vs\"> </a><ul><li>Include all codes defined in <a href=\"CodeSystem-aeromedical-class.html\"><code>https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-class</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version ?0.4.0</span></li></ul></div>"
   ] ;
   fhir:ValueSet.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/ValueSet/aeromedical-class-vs"] ;
   fhir:ValueSet.identifier [
@@ -18,13 +18,36 @@
      fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
      fhir:Identifier.value [ fhir:value "urn:oid:2.25.337946871179614059502958299119580988825.48.1" ]
   ] ;
-  fhir:ValueSet.version [ fhir:value "0.3.0"] ;
+  fhir:ValueSet.version [ fhir:value "0.4.0"] ;
   fhir:ValueSet.name [ fhir:value "AeromedicalClassVS"] ;
   fhir:ValueSet.title [ fhir:value "Aeromedical Class (value set)"] ;
   fhir:ValueSet.status [ fhir:value "draft"] ;
-  fhir:ValueSet.date [ fhir:value "2026-12-01T22:33:49+00:00"^^xsd:dateTime] ;
+  fhir:ValueSet.experimental [ fhir:value "false"^^xsd:boolean] ;
+  fhir:ValueSet.date [ fhir:value "2026-12-02T03:30:22+00:00"^^xsd:dateTime] ;
   fhir:ValueSet.publisher [ fhir:value "Medcore SAS"] ;
+  fhir:ValueSet.contact [
+     fhir:index 0 ;
+     fhir:ContactDetail.name [ fhir:value "Medcore SAS" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://aeromedical-fhir.org" ]
+     ], [
+       fhir:index 1 ;
+       fhir:ContactPoint.system [ fhir:value "email" ] ;
+       fhir:ContactPoint.value [ fhir:value "contact@aeromedical-fhir.org" ]
+     ]
+  ] ;
   fhir:ValueSet.description [ fhir:value "Classes 1, 2, 3 (ICAO), LAPL (specific to the EU) and cabin crew (which is not a class of certificate)."] ;
+  fhir:ValueSet.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://unstats.un.org/unsd/methods/m49/m49.htm" ] ;
+       fhir:Coding.code [ fhir:value "150" ] ;
+       fhir:Coding.display [ fhir:value "Europe" ]
+     ]
+  ] ;
   fhir:ValueSet.compose [
      fhir:ValueSet.compose.include [
        fhir:index 0 ;

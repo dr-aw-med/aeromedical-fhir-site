@@ -67,13 +67,31 @@ letter travels as a document, outside this extension.">Extension</a><a name="Ext
     <system value="urn:ietf:rfc:3986"/>
     <value value="urn:oid:2.25.337946871179614059502958299119580988825.42.24"/>
   </identifier>
-  <version value="0.3.0"/>
+  <version value="0.4.0"/>
   <name value="SicInstruction"/>
   <title value="SIC Instruction"/>
   <status value="draft"/>
-  <date value="2026-12-01T22:33:49+00:00"/>
+  <date value="2026-12-02T03:30:22+00:00"/>
   <publisher value="Medcore SAS"/>
+  <contact>
+    <name value="Medcore SAS"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://aeromedical-fhir.org"/>
+    </telecom>
+    <telecom>
+      <system value="email"/>
+      <value value="contact@aeromedical-fhir.org"/>
+    </telecom>
+  </contact>
   <description value="An instruction associated with a **SIC** limitation (specific medical examination(s)): which&#xA;examination or test is requested, and by when. One instance per instruction.&#xA;&#xA;References: the SIC code is defined by **AMC2 MED.B.001(b)(8)**; the instruction is defined by&#xA;**GM1 MED.A.025(a)(4)** — the AME or the AeMC must obtain &quot;details of the specific medical&#xA;condition and any associated instructions&quot; from the *medical assessor of the applicant's&#xA;licensing authority*.&#xA;&#xA;**Three elements, all closed — no free string.**&#xA;- `limitation`: the SIC code, in `LimitationAnyVS` — the same code as on the certificate,&#xA;  not a second copy of the label;&#xA;- the **examination**: the item number of the examination form (201 to 250) when the item exists,&#xA;  otherwise a code from the `SicExaminationVS` set. Exactly one of the two;&#xA;- the **timing**: a date, an interval, or &quot;at the next revalidation&quot;. These three&#xA;  only, exactly one.&#xA;&#xA;⚠️ **The condition is not carried here**: it is `FitnessAssessment.focus`.&#xA;&#xA;⚠️ **`referral-file` level or complete file only.** Neither the certificate nor the&#xA;EAMR notification carries it — invariants `certificate-no-assessment-detail` and&#xA;`eamr-no-assessment-detail`. The format of the certificate (ARA.MED.130(a)(8)) lists only the&#xA;limitations; neither the condition nor the instruction has an item there.&#xA;&#xA;⚠️ **An instruction that fits no code is not represented here.** This is not&#xA;a defect of this extension: it does not accept a free string. The assessor's&#xA;letter travels as a document, outside this extension."/>
+  <jurisdiction>
+    <coding>
+      <system value="http://unstats.un.org/unsd/methods/m49/m49.htm"/>
+      <code value="150"/>
+      <display value="Europe"/>
+    </coding>
+  </jurisdiction>
   <fhirVersion value="4.0.1"/>
   <mapping>
     <identity value="rim"/>
@@ -125,7 +143,7 @@ letter travels as a document, outside this extension.">Extension</a><a name="Ext
         <key value="sic-limitation-is-sic"/>
         <severity value="error"/>
         <human value="The instruction attaches to a SIC limitation, not to another one — GM1 MED.A.025(a)(4)."/>
-        <expression value="extension.where(url = 'limitation').value.code = 'SIC'"/>
+        <expression value="extension.where(url = 'limitation' and value.code = 'SIC').exists()"/>
         <source value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/sic-instruction"/>
       </constraint>
       <constraint>
@@ -1642,7 +1660,7 @@ letter travels as a document, outside this extension.">Extension</a><a name="Ext
         <key value="sic-limitation-is-sic"/>
         <severity value="error"/>
         <human value="The instruction attaches to a SIC limitation, not to another one — GM1 MED.A.025(a)(4)."/>
-        <expression value="extension.where(url = 'limitation').value.code = 'SIC'"/>
+        <expression value="extension.where(url = 'limitation' and value.code = 'SIC').exists()"/>
         <source value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/sic-instruction"/>
       </constraint>
       <constraint>

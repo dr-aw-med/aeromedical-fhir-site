@@ -66,13 +66,31 @@
     <system value="urn:ietf:rfc:3986"/>
     <value value="urn:oid:2.25.337946871179614059502958299119580988825.42.6"/>
   </identifier>
-  <version value="0.3.0"/>
+  <version value="0.4.0"/>
   <name value="AeromedicalDocument"/>
   <title value="Aeromedical Document"/>
   <status value="draft"/>
-  <date value="2026-12-01T22:33:49+00:00"/>
+  <date value="2026-12-02T03:30:22+00:00"/>
   <publisher value="Medcore SAS"/>
+  <contact>
+    <name value="Medcore SAS"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://aeromedical-fhir.org"/>
+    </telecom>
+    <telecom>
+      <system value="email"/>
+      <value value="contact@aeromedical-fhir.org"/>
+    </telecom>
+  </contact>
   <description value="**A single fitness document profile**, whatever the class and whatever the&#xA;disclosure level. What varies is carried by three mandatory extensions: the&#xA;class, the document type, and the level.&#xA;&#xA;**Does NOT derive from `Composition-uv-ips`, and this must be said.** The IPS profile imposes the&#xA;sections of a patient summary — allergies, medications, problems — none of which makes&#xA;sense on a fitness document, and it requires some of them. Deriving from it would force a&#xA;fitness document to carry empty clinical sections in order to be valid. `Patient`,&#xA;`Practitioner` and `Organization`, for their part, do derive from it: their IPS constraints are&#xA;exactly those the authority needs.&#xA;&#xA;⚠️ **`status` is NOT fixed to `#final`.** The previous version imposed it, making&#xA;a corrected document (`amended`) or one issued in error&#xA;(`entered-in-error`) inexpressible — although both states exist in the life of a certificate."/>
+  <jurisdiction>
+    <coding>
+      <system value="http://unstats.un.org/unsd/methods/m49/m49.htm"/>
+      <code value="150"/>
+      <display value="Europe"/>
+    </coding>
+  </jurisdiction>
   <fhirVersion value="4.0.1"/>
   <mapping>
     <identity value="workflow"/>
@@ -170,56 +188,56 @@
         <key value="pnc-report"/>
         <severity value="error"/>
         <human value="Cabin crew receive a cabin crew medical report, never a certificate — MED.C.030. And conversely."/>
-        <expression value="(extension.where(url.endsWith('/aeromedical-class')).value contains 'cabin-crew') implies extension.where(url.endsWith('/aeromedical-document-type')).value = 'cabin-crew-medical-report'"/>
+        <expression value="(extension.where(url.endsWith('/aeromedical-class')).value contains 'cabin-crew') implies extension.where(url.endsWith('/aeromedical-document-type') and value = 'cabin-crew-medical-report').exists()"/>
         <source value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"/>
       </constraint>
       <constraint>
         <key value="pnc-outcome-fit-or-unfit"/>
         <severity value="error"/>
         <human value="The outcome of a cabin crew report is &quot;fit&quot; or &quot;unfit&quot; — MED.C.030(b), AMC1 MED.C.030(b)(6). The limitations are read in the limitations section."/>
-        <expression value="(extension.where(url.endsWith('/aeromedical-class')).value contains 'cabin-crew') implies section.where(code.coding.code = 'fitness').entry.resolve().all(value.coding.code = 'fit' or value.coding.code = 'unfit')"/>
+        <expression value="(extension.where(url.endsWith('/aeromedical-class')).value contains 'cabin-crew') implies section.where(code.coding.where(code = 'fitness').exists()).entry.resolve().all(value.coding.where(code = 'fit' or code = 'unfit').exists() and value.coding.where(code = 'fit-with-limitations' or code = 'referred').empty())"/>
         <source value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"/>
       </constraint>
       <constraint>
         <key value="certificate-class"/>
         <severity value="error"/>
         <human value="Classes 1, 2, 3 and LAPL receive a medical certificate — MED.A.040, ATCO.MED.A.040."/>
-        <expression value="extension.where(url.endsWith('/aeromedical-document-type')).value = 'medical-certificate' implies extension.where(url.endsWith('/aeromedical-class')).value.where($this != 'cabin-crew').exists()"/>
+        <expression value="extension.where(url.endsWith('/aeromedical-document-type') and value = 'medical-certificate').exists() implies extension.where(url.endsWith('/aeromedical-class')).value.where($this != 'cabin-crew').exists()"/>
         <source value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"/>
       </constraint>
       <constraint>
         <key value="eamr-class-1-only"/>
         <severity value="error"/>
         <human value="The EAMR notification concerns class 1 only — ARA.MED.160(b)."/>
-        <expression value="extension.where(url.endsWith('/disclosure-level')).value = 'eamr-notification' implies (extension.where(url.endsWith('/aeromedical-class')).value.exists() and extension.where(url.endsWith('/aeromedical-class')).value.all($this = 'class-1'))"/>
+        <expression value="extension.where(url.endsWith('/disclosure-level') and value = 'eamr-notification').exists() implies (extension.where(url.endsWith('/aeromedical-class')).value.exists() and extension.where(url.endsWith('/aeromedical-class')).value.all($this = 'class-1'))"/>
         <source value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"/>
       </constraint>
       <constraint>
         <key value="eamr-no-medical-data"/>
         <severity value="error"/>
         <human value="The EAMR notification carries neither an examination result nor a limitation code — ARA.MED.160(b), EDPS notification 2016-0271."/>
-        <expression value="extension.where(url.endsWith('/disclosure-level')).value = 'eamr-notification' implies ((section | section.repeat(section)).where(code.coding.code = 'exam-results').empty() and (section | section.repeat(section)).where(code.coding.code = 'limitations').extension.where(url.endsWith('/aeromedical-limitation')).empty())"/>
+        <expression value="extension.where(url.endsWith('/disclosure-level') and value = 'eamr-notification').exists() implies ((section | section.repeat(section)).where(code.coding.where(code = 'exam-results').exists()).empty() and (section | section.repeat(section)).where(code.coding.where(code = 'limitations').exists()).extension.where(url.endsWith('/aeromedical-limitation')).empty())"/>
         <source value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"/>
       </constraint>
       <constraint>
         <key value="certificate-no-assessment-detail"/>
         <severity value="error"/>
         <human value="The certificate or the cabin crew report carries no Condition resource, neither the assessed condition (focus) nor the instruction of a SIC limitation, in ANY section or subsection — ARA.MED.130(a), certificate template: the limitations (8), not the condition."/>
-        <expression value="extension.where(url.endsWith('/disclosure-level')).value = 'certificate' implies ((section | section.repeat(section)).entry.resolve().ofType(Condition).empty() and (section | section.repeat(section)).entry.resolve().ofType(Observation).where(focus.exists() or extension.where(url.endsWith('/sic-instruction')).exists()).empty())"/>
+        <expression value="extension.where(url.endsWith('/disclosure-level') and value = 'certificate').exists() implies ((section | section.repeat(section)).entry.resolve().ofType(Condition).empty() and (section | section.repeat(section)).entry.resolve().ofType(Observation).where(focus.exists() or extension.where(url.endsWith('/sic-instruction')).exists()).empty())"/>
         <source value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"/>
       </constraint>
       <constraint>
         <key value="eamr-no-assessment-detail"/>
         <severity value="error"/>
         <human value="The EAMR notification carries no Condition resource, neither the assessed condition (focus) nor the instruction of a SIC limitation, in ANY section or subsection — ARA.MED.160(b), EDPS notification 2016-0271."/>
-        <expression value="extension.where(url.endsWith('/disclosure-level')).value = 'eamr-notification' implies ((section | section.repeat(section)).entry.resolve().ofType(Condition).empty() and (section | section.repeat(section)).entry.resolve().ofType(Observation).where(focus.exists() or extension.where(url.endsWith('/sic-instruction')).exists()).empty())"/>
+        <expression value="extension.where(url.endsWith('/disclosure-level') and value = 'eamr-notification').exists() implies ((section | section.repeat(section)).entry.resolve().ofType(Condition).empty() and (section | section.repeat(section)).entry.resolve().ofType(Observation).where(focus.exists() or extension.where(url.endsWith('/sic-instruction')).exists()).empty())"/>
         <source value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"/>
       </constraint>
       <constraint>
         <key value="certificate-no-exam-results"/>
         <severity value="error"/>
         <human value="The certificate does not carry the exam-results section, at any nesting level — it is reserved for the referral-file level; ARA.MED.130(a), certificate template: no examination results."/>
-        <expression value="extension.where(url.endsWith('/disclosure-level')).value = 'certificate' implies (section | section.repeat(section)).where(code.coding.code = 'exam-results').empty()"/>
+        <expression value="extension.where(url.endsWith('/disclosure-level') and value = 'certificate').exists() implies (section | section.repeat(section)).where(code.coding.where(code = 'exam-results').exists()).empty()"/>
         <source value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"/>
       </constraint>
       <isModifier value="false"/>
@@ -4322,56 +4340,56 @@
         <key value="pnc-report"/>
         <severity value="error"/>
         <human value="Cabin crew receive a cabin crew medical report, never a certificate — MED.C.030. And conversely."/>
-        <expression value="(extension.where(url.endsWith('/aeromedical-class')).value contains 'cabin-crew') implies extension.where(url.endsWith('/aeromedical-document-type')).value = 'cabin-crew-medical-report'"/>
+        <expression value="(extension.where(url.endsWith('/aeromedical-class')).value contains 'cabin-crew') implies extension.where(url.endsWith('/aeromedical-document-type') and value = 'cabin-crew-medical-report').exists()"/>
         <source value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"/>
       </constraint>
       <constraint>
         <key value="pnc-outcome-fit-or-unfit"/>
         <severity value="error"/>
         <human value="The outcome of a cabin crew report is &quot;fit&quot; or &quot;unfit&quot; — MED.C.030(b), AMC1 MED.C.030(b)(6). The limitations are read in the limitations section."/>
-        <expression value="(extension.where(url.endsWith('/aeromedical-class')).value contains 'cabin-crew') implies section.where(code.coding.code = 'fitness').entry.resolve().all(value.coding.code = 'fit' or value.coding.code = 'unfit')"/>
+        <expression value="(extension.where(url.endsWith('/aeromedical-class')).value contains 'cabin-crew') implies section.where(code.coding.where(code = 'fitness').exists()).entry.resolve().all(value.coding.where(code = 'fit' or code = 'unfit').exists() and value.coding.where(code = 'fit-with-limitations' or code = 'referred').empty())"/>
         <source value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"/>
       </constraint>
       <constraint>
         <key value="certificate-class"/>
         <severity value="error"/>
         <human value="Classes 1, 2, 3 and LAPL receive a medical certificate — MED.A.040, ATCO.MED.A.040."/>
-        <expression value="extension.where(url.endsWith('/aeromedical-document-type')).value = 'medical-certificate' implies extension.where(url.endsWith('/aeromedical-class')).value.where($this != 'cabin-crew').exists()"/>
+        <expression value="extension.where(url.endsWith('/aeromedical-document-type') and value = 'medical-certificate').exists() implies extension.where(url.endsWith('/aeromedical-class')).value.where($this != 'cabin-crew').exists()"/>
         <source value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"/>
       </constraint>
       <constraint>
         <key value="eamr-class-1-only"/>
         <severity value="error"/>
         <human value="The EAMR notification concerns class 1 only — ARA.MED.160(b)."/>
-        <expression value="extension.where(url.endsWith('/disclosure-level')).value = 'eamr-notification' implies (extension.where(url.endsWith('/aeromedical-class')).value.exists() and extension.where(url.endsWith('/aeromedical-class')).value.all($this = 'class-1'))"/>
+        <expression value="extension.where(url.endsWith('/disclosure-level') and value = 'eamr-notification').exists() implies (extension.where(url.endsWith('/aeromedical-class')).value.exists() and extension.where(url.endsWith('/aeromedical-class')).value.all($this = 'class-1'))"/>
         <source value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"/>
       </constraint>
       <constraint>
         <key value="eamr-no-medical-data"/>
         <severity value="error"/>
         <human value="The EAMR notification carries neither an examination result nor a limitation code — ARA.MED.160(b), EDPS notification 2016-0271."/>
-        <expression value="extension.where(url.endsWith('/disclosure-level')).value = 'eamr-notification' implies ((section | section.repeat(section)).where(code.coding.code = 'exam-results').empty() and (section | section.repeat(section)).where(code.coding.code = 'limitations').extension.where(url.endsWith('/aeromedical-limitation')).empty())"/>
+        <expression value="extension.where(url.endsWith('/disclosure-level') and value = 'eamr-notification').exists() implies ((section | section.repeat(section)).where(code.coding.where(code = 'exam-results').exists()).empty() and (section | section.repeat(section)).where(code.coding.where(code = 'limitations').exists()).extension.where(url.endsWith('/aeromedical-limitation')).empty())"/>
         <source value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"/>
       </constraint>
       <constraint>
         <key value="certificate-no-assessment-detail"/>
         <severity value="error"/>
         <human value="The certificate or the cabin crew report carries no Condition resource, neither the assessed condition (focus) nor the instruction of a SIC limitation, in ANY section or subsection — ARA.MED.130(a), certificate template: the limitations (8), not the condition."/>
-        <expression value="extension.where(url.endsWith('/disclosure-level')).value = 'certificate' implies ((section | section.repeat(section)).entry.resolve().ofType(Condition).empty() and (section | section.repeat(section)).entry.resolve().ofType(Observation).where(focus.exists() or extension.where(url.endsWith('/sic-instruction')).exists()).empty())"/>
+        <expression value="extension.where(url.endsWith('/disclosure-level') and value = 'certificate').exists() implies ((section | section.repeat(section)).entry.resolve().ofType(Condition).empty() and (section | section.repeat(section)).entry.resolve().ofType(Observation).where(focus.exists() or extension.where(url.endsWith('/sic-instruction')).exists()).empty())"/>
         <source value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"/>
       </constraint>
       <constraint>
         <key value="eamr-no-assessment-detail"/>
         <severity value="error"/>
         <human value="The EAMR notification carries no Condition resource, neither the assessed condition (focus) nor the instruction of a SIC limitation, in ANY section or subsection — ARA.MED.160(b), EDPS notification 2016-0271."/>
-        <expression value="extension.where(url.endsWith('/disclosure-level')).value = 'eamr-notification' implies ((section | section.repeat(section)).entry.resolve().ofType(Condition).empty() and (section | section.repeat(section)).entry.resolve().ofType(Observation).where(focus.exists() or extension.where(url.endsWith('/sic-instruction')).exists()).empty())"/>
+        <expression value="extension.where(url.endsWith('/disclosure-level') and value = 'eamr-notification').exists() implies ((section | section.repeat(section)).entry.resolve().ofType(Condition).empty() and (section | section.repeat(section)).entry.resolve().ofType(Observation).where(focus.exists() or extension.where(url.endsWith('/sic-instruction')).exists()).empty())"/>
         <source value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"/>
       </constraint>
       <constraint>
         <key value="certificate-no-exam-results"/>
         <severity value="error"/>
         <human value="The certificate does not carry the exam-results section, at any nesting level — it is reserved for the referral-file level; ARA.MED.130(a), certificate template: no examination results."/>
-        <expression value="extension.where(url.endsWith('/disclosure-level')).value = 'certificate' implies (section | section.repeat(section)).where(code.coding.code = 'exam-results').empty()"/>
+        <expression value="extension.where(url.endsWith('/disclosure-level') and value = 'certificate').exists() implies (section | section.repeat(section)).where(code.coding.where(code = 'exam-results').exists()).empty()"/>
         <source value="https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"/>
       </constraint>
     </element>

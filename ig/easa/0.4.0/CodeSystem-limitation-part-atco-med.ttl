@@ -1,0 +1,106 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-atco-med> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "limitation-part-atco-med"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem limitation-part-atco-med</b></p><a name=\"limitation-part-atco-med\"> </a><a name=\"hclimitation-part-atco-med\"> </a><p>This case-sensitive code system <code>https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-atco-med</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">TML<a name=\"limitation-part-atco-med-TML\"> </a></td><td>Restriction of the period of validity of the medical certificate</td></tr><tr><td style=\"white-space:nowrap\">VDL<a name=\"limitation-part-atco-med-VDL\"> </a></td><td>Wear correction for defective distant vision and carry spare set of spectacles</td></tr><tr><td style=\"white-space:nowrap\">VXL<a name=\"limitation-part-atco-med-VXL\"> </a></td><td>Correction for defective distant vision depending on the working environment</td></tr><tr><td style=\"white-space:nowrap\">VML<a name=\"limitation-part-atco-med-VML\"> </a></td><td>Wear correction for defective distant, intermediate and near vision and carry spare set of spectacles</td></tr><tr><td style=\"white-space:nowrap\">VNL<a name=\"limitation-part-atco-med-VNL\"> </a></td><td>Have correction available for defective near vision and carry spare set of spectacles</td></tr><tr><td style=\"white-space:nowrap\">VXN<a name=\"limitation-part-atco-med-VXN\"> </a></td><td>Correction for defective near vision; correction for defective distant vision depending on the working environment</td></tr><tr><td style=\"white-space:nowrap\">RXO<a name=\"limitation-part-atco-med-RXO\"> </a></td><td>Specialist ophthalmological examinations</td></tr><tr><td style=\"white-space:nowrap\">CCL<a name=\"limitation-part-atco-med-CCL\"> </a></td><td>Correction by means of contact lenses</td></tr><tr><td style=\"white-space:nowrap\">HAL<a name=\"limitation-part-atco-med-HAL\"> </a></td><td>Valid only when hearing aids are worn</td></tr><tr><td style=\"white-space:nowrap\">SIC<a name=\"limitation-part-atco-med-SIC\"> </a></td><td>Specific medical examination(s)</td></tr><tr><td style=\"white-space:nowrap\">SSL<a name=\"limitation-part-atco-med-SSL\"> </a></td><td>Special restrictions as specified</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-atco-med"] ;
+  fhir:CodeSystem.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
+     fhir:Identifier.value [ fhir:value "urn:oid:2.25.337946871179614059502958299119580988825.16.13" ]
+  ] ;
+  fhir:CodeSystem.version [ fhir:value "0.4.0"] ;
+  fhir:CodeSystem.name [ fhir:value "LimitationPartAtcoMedCS"] ;
+  fhir:CodeSystem.title [ fhir:value "Limitation Codes (Part-ATCO.MED, class 3)"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "false"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T03:29:09+00:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.publisher [ fhir:value "Medcore SAS"] ;
+  fhir:CodeSystem.contact [
+     fhir:index 0 ;
+     fhir:ContactDetail.name [ fhir:value "Medcore SAS" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://aeromedical-fhir.org" ]
+     ], [
+       fhir:index 1 ;
+       fhir:ContactPoint.system [ fhir:value "email" ] ;
+       fhir:ContactPoint.value [ fhir:value "contact@aeromedical-fhir.org" ]
+     ]
+  ] ;
+  fhir:CodeSystem.description [ fhir:value "Limitation codes for class 3 medical certificates — air traffic controllers.\nSource: AMC2 ATCO.MED.B.001(a), Regulation (EU) 2015/340. A list DISTINCT from that of\npilots: `VXL` and `VXN` are specific to it, the operational codes of pilots (OML,\nOCL, OSL, OPL, ORL, OAL, APL, AHL, VCL) are absent from it, and the labels of the shared\ncodes differ from those of Part-MED."] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://unstats.un.org/unsd/methods/m49/m49.htm" ] ;
+       fhir:Coding.code [ fhir:value "150" ] ;
+       fhir:Coding.display [ fhir:value "Europe" ]
+     ]
+  ] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "11"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "TML" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Restriction of the period of validity of the medical certificate" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "VDL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Wear correction for defective distant vision and carry spare set of spectacles" ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "VXL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Correction for defective distant vision depending on the working environment" ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "VML" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Wear correction for defective distant, intermediate and near vision and carry spare set of spectacles" ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "VNL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Have correction available for defective near vision and carry spare set of spectacles" ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "VXN" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Correction for defective near vision; correction for defective distant vision depending on the working environment" ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "RXO" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Specialist ophthalmological examinations" ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CCL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Correction by means of contact lenses" ]
+  ], [
+     fhir:index 8 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HAL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Valid only when hearing aids are worn" ]
+  ], [
+     fhir:index 9 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SIC" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Specific medical examination(s)" ]
+  ], [
+     fhir:index 10 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SSL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Special restrictions as specified" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-atco-med.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

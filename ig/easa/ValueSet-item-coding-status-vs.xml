@@ -3,20 +3,39 @@
 <ValueSet xmlns="http://hl7.org/fhir">
   <id value="item-coding-status-vs"/>
   <text>
-    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: ValueSet item-coding-status-vs</b></p><a name="item-coding-status-vs"> </a><a name="hcitem-coding-status-vs"> </a><ul><li>Include all codes defined in <a href="CodeSystem-item-coding-status-cs.html"><code>https://aeromedical-fhir.org/ig/easa/CodeSystem/item-coding-status-cs</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;0.3.0</span></li></ul></div>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: ValueSet item-coding-status-vs</b></p><a name="item-coding-status-vs"> </a><a name="hcitem-coding-status-vs"> </a><ul><li>Include all codes defined in <a href="CodeSystem-item-coding-status-cs.html"><code>https://aeromedical-fhir.org/ig/easa/CodeSystem/item-coding-status-cs</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;0.4.0</span></li></ul></div>
   </text>
   <url value="https://aeromedical-fhir.org/ig/easa/ValueSet/item-coding-status-vs"/>
   <identifier>
     <system value="urn:ietf:rfc:3986"/>
     <value value="urn:oid:2.25.337946871179614059502958299119580988825.48.7"/>
   </identifier>
-  <version value="0.3.0"/>
+  <version value="0.4.0"/>
   <name value="ItemCodingStatusVS"/>
   <title value="Questionnaire Item Coding Status (value set)"/>
   <status value="draft"/>
-  <date value="2026-12-01T22:33:49+00:00"/>
+  <experimental value="false"/>
+  <date value="2026-12-02T03:30:22+00:00"/>
   <publisher value="Medcore SAS"/>
+  <contact>
+    <name value="Medcore SAS"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://aeromedical-fhir.org"/>
+    </telecom>
+    <telecom>
+      <system value="email"/>
+      <value value="contact@aeromedical-fhir.org"/>
+    </telecom>
+  </contact>
   <description value="A single status: the question has no verified official code."/>
+  <jurisdiction>
+    <coding>
+      <system value="http://unstats.un.org/unsd/methods/m49/m49.htm"/>
+      <code value="150"/>
+      <display value="Europe"/>
+    </coding>
+  </jurisdiction>
   <compose>
     <include>
       <system value="https://aeromedical-fhir.org/ig/easa/CodeSystem/item-coding-status-cs"/>

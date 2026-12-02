@@ -1,4 +1,4 @@
-# org.aeromedical-fhir.easa#0.3.0: Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED)(en)
+# org.aeromedical-fhir.easa#0.4.0: Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED)(en)
 
 ## Pages
 
@@ -100,6 +100,7 @@
 
 * [BundleCabinCrewReport (Bundle)](en/Bundle-BundleCabinCrewReport.md)
 * [BundleNegativeCabinCrewOutcome (Bundle)](en/Bundle-BundleNegativeCabinCrewOutcome.md)
+* [BundleNegativeCabinCrewTwoCodings (Bundle)](en/Bundle-BundleNegativeCabinCrewTwoCodings.md)
 * [BundleNegativeCertificate (Bundle)](en/Bundle-BundleNegativeCertificate.md)
 * [BundleNegativeCertificateExamResults (Bundle)](en/Bundle-BundleNegativeCertificateExamResults.md)
 * [BundleNegativeCertificateExtraSectionCondition (Bundle)](en/Bundle-BundleNegativeCertificateExtraSectionCondition.md)
@@ -113,6 +114,7 @@
 * [EAMR notification — class 1 (fictitious example) (Composition)](en/Composition-ExampleEamrNotification.md)
 * [Referral file — class 1 (fictitious example) (Composition)](en/Composition-ExampleReferralFile.md)
 * [Referral file with assessment detail — class 1 (fictitious example) (Composition)](en/Composition-ExampleReferralFileSic.md)
+* [NEGATIVE — cabin crew medical report, two codings on the section code (must fail) (Composition)](en/Composition-NegativeCabinCrewReportTwoCodings.md)
 * [NEGATIVE — cabin crew medical report with outcome fit-with-limitations (must fail) (Composition)](en/Composition-NegativeCabinCrewReportWithLimitedFit.md)
 * [NEGATIVE — NegativeCertificateExamResults (must fail) (Composition)](en/Composition-NegativeCertificateExamResults.md)
 * [NEGATIVE — NegativeCertificateExtraSectionCondition (must fail) (Composition)](en/Composition-NegativeCertificateExtraSectionCondition.md)
@@ -128,6 +130,7 @@
 * [ExampleFitnessClass1Sic (Observation)](en/Observation-ExampleFitnessClass1Sic.md)
 * [ExampleFitnessClass3 (Observation)](en/Observation-ExampleFitnessClass3.md)
 * [NegativeFitnessCabinCrewWithLimitations (Observation)](en/Observation-NegativeFitnessCabinCrewWithLimitations.md)
+* [Aero-medical centre (fictitious example) (Organization)](en/Organization-ExampleAeMC.md)
 * [Civil aviation authority (fictitious example) (Organization)](en/Organization-ExampleAuthority.md)
 * [ExampleCabinCrew (Patient)](en/Patient-ExampleCabinCrew.md)
 * [ExampleControllerClass3 (Patient)](en/Patient-ExampleControllerClass3.md)

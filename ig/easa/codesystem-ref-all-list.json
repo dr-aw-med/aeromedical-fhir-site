@@ -200,12 +200,12 @@
     "oids" : ["2.16.840.1.113883.6.1"],
     "uses" : {
     },
-    "http://hl7.org/fhir/R4/valueset-document-classcodes.html" : "Document Class Value Set",
-    "http://hl7.org/fhir/R4/valueset-observation-codes.html" : "LOINC Codes",
     "http://hl7.org/fhir/R4/valueset-doc-typecodes.html" : "FHIR Document Type Codes",
+    "http://hl7.org/fhir/R4/valueset-questionnaire-questions.html" : "Questionnaire Question Codes",
+    "http://hl7.org/fhir/R4/valueset-observation-codes.html" : "LOINC Codes",
     "http://hl7.org/fhir/R4/valueset-report-codes.html" : "LOINC Diagnostic Report Codes",
-    "http://hl7.org/fhir/R4/valueset-doc-section-codes.html" : "Document Section Codes",
-    "http://hl7.org/fhir/R4/valueset-questionnaire-questions.html" : "Questionnaire Question Codes"
+    "http://hl7.org/fhir/R4/valueset-document-classcodes.html" : "Document Class Value Set",
+    "http://hl7.org/fhir/R4/valueset-doc-section-codes.html" : "Document Section Codes"
   },
   {
     "url" : "http://snomed.info/sct",
@@ -217,11 +217,11 @@
     "oids" : ["2.16.840.1.113883.6.96"],
     "uses" : {
     },
-    "http://hl7.org/fhir/R4/valueset-clinical-findings.html" : "SNOMED CT Clinical Findings",
     "http://hl7.org/fhir/R4/valueset-body-site.html" : "SNOMED CT Body Structures",
-    "http://hl7.org/fhir/R4/valueset-observation-methods.html" : "Observation Methods",
+    "http://hl7.org/fhir/R4/valueset-questionnaire-answers.html" : "Questionnaire Answer Codes",
     "http://hl7.org/fhir/R4/valueset-referencerange-appliesto.html" : "Observation Reference Range Applies To Codes",
-    "http://hl7.org/fhir/R4/valueset-questionnaire-answers.html" : "Questionnaire Answer Codes"
+    "http://hl7.org/fhir/R4/valueset-observation-methods.html" : "Observation Methods",
+    "http://hl7.org/fhir/R4/valueset-clinical-findings.html" : "SNOMED CT Clinical Findings"
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/contactentity-type",
@@ -410,14 +410,13 @@
     "name" : "UCUM",
     "title" : "Unified Code for Units of Measure (UCUM)",
     "description" : "The Unified Code for Units of Measure (UCUM) is a code system intended to include all units of measures being contemporarily used in international science, engineering, and business. The purpose is to facilitate unambiguous electronic communication of quantities together with their units. The focus is on electronic communication, as opposed to communication between humans. A typical application of The Unified Code for Units of Measure are electronic data interchange (EDI) protocols, but there is nothing that prevents it from being used in other types of machine communication.",
-    "oids" : ["2.16.840.1.113883.6.8"],
     "uses" : {
     },
     "ValueSet-sic-interval-unit-vs.html" : "SIC Interval Unit (UCUM)"
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-class",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "AeromedicalClassCS",
     "title" : "Aeromedical Class (code system)",
@@ -429,7 +428,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-status",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "DocumentStatusCS",
     "title" : "Aeromedical Document Status (code system)",
@@ -441,7 +440,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-type",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "AeromedicalDocumentTypeCS",
     "title" : "Aeromedical Document Type (code system)",
@@ -453,7 +452,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-examination-type",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "ExaminationTypeCS",
     "title" : "Aeromedical Examination Type (code system)",
@@ -465,7 +464,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/disclosure-level",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "DisclosureLevelCS",
     "title" : "Disclosure Level (code system)",
@@ -477,7 +476,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/fitness-outcome",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "FitnessOutcomeCS",
     "title" : "Fitness Outcome (code system)",
@@ -489,7 +488,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/item-coding-status-cs",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "ItemCodingStatusCS",
     "title" : "Questionnaire Item Coding Status (code system)",
@@ -501,7 +500,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/licence-type",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "LicenceTypeCS",
     "title" : "Licence or Attestation Type (code system)",
@@ -513,7 +512,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-cabin-crew",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "LimitationCabinCrewCS",
     "title" : "Limitation Codes (cabin crew medical report)",
@@ -526,7 +525,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-atco-med",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "LimitationPartAtcoMedCS",
     "title" : "Limitation Codes (Part-ATCO.MED, class 3)",
@@ -539,7 +538,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-med",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "LimitationPartMedCS",
     "title" : "Limitation Codes (Part-MED, pilots)",
@@ -552,7 +551,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-regulation",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "LimitationRegulationCS",
     "title" : "Limitation Source Regulation (code system)",
@@ -564,7 +563,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/sic-due-event",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "SicDueEventCS",
     "title" : "SIC Due Event (code system)",
@@ -576,7 +575,7 @@
   },
   {
     "url" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/sic-examination",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "SicExaminationCS",
     "title" : "SIC Examination (local, closed list)",
@@ -593,7 +592,6 @@
     "name" : "Ietf3066",
     "title" : "Tags for the Identification of Languages",
     "description" : "Older value from OID registry.  Superceded; see recommendations in BCP-47.",
-    "oids" : ["2.16.840.1.113883.6.121"],
     "uses" : {
     },
     "http://hl7.org/fhir/R4/valueset-languages.html" : "Common Languages"

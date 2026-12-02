@@ -1,4 +1,4 @@
-# NEGATIVE (its Composition) — cabin crew assessment whose outcome is "fit-with-limitations" - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
+# NEGATIVE (its Composition) — cabin crew assessment whose outcome is "fit-with-limitations" - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.4.0
 
 ## Example Observation: NEGATIVE (its Composition) — cabin crew assessment whose outcome is "fit-with-limitations"
 

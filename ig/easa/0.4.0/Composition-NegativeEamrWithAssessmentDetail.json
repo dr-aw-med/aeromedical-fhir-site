@@ -1,0 +1,83 @@
+{
+  "resourceType" : "Composition",
+  "id" : "NegativeEamrWithAssessmentDetail",
+  "meta" : {
+    "profile" : ["https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"]
+  },
+  "text" : {
+    "status" : "extensions",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Composition NegativeEamrWithAssessmentDetail</b></p><a name=\"NegativeEamrWithAssessmentDetail\"> </a><a name=\"hcNegativeEamrWithAssessmentDetail\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-aeromedical-document.html\">Aeromedical Document</a></p></div><p><b>Aeromedical Document Type</b>: medical-certificate</p><p><b>Disclosure Level</b>: eamr-notification</p><p><b>Aeromedical Class</b>: class-1</p><blockquote><p><b>Aeromedical Validity</b></p><ul><li>class: class-1</li><li>expiryDate: 2027-04-23</li></ul></blockquote><p><b>status</b>: Final</p><p><b>type</b>: <span title=\"Codes:{https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind aeromedical-document}\">Aeromedical document</span></p><p><b>date</b>: 2026-04-23</p><p><b>author</b>: <a href=\"Practitioner-ExampleAME.html\">Camille EXEMPLE (urn:example:ame#AME-XX-00000)</a></p><p><b>title</b>: NEGATIVE — EAMR notification with assessment detail (must fail)</p><p><b>custodian</b>: <a href=\"Organization-ExampleAuthority.html\">Civil aviation authority (fictitious example) (Licensing authority)</a></p></div>"
+  },
+  "extension" : [{
+    "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document-type",
+    "valueCode" : "medical-certificate"
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/disclosure-level",
+    "valueCode" : "eamr-notification"
+  },
+  {
+    "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-class",
+    "valueCode" : "class-1"
+  },
+  {
+    "extension" : [{
+      "url" : "class",
+      "valueCode" : "class-1"
+    },
+    {
+      "url" : "expiryDate",
+      "valueDate" : "2027-04-23"
+    }],
+    "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-validity"
+  }],
+  "status" : "final",
+  "type" : {
+    "coding" : [{
+      "system" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind",
+      "code" : "aeromedical-document"
+    }]
+  },
+  "subject" : {
+    "reference" : "Patient/ExamplePilotClass1"
+  },
+  "date" : "2026-04-23",
+  "author" : [{
+    "reference" : "Practitioner/ExampleAME"
+  }],
+  "title" : "NEGATIVE — EAMR notification with assessment detail (must fail)",
+  "custodian" : {
+    "reference" : "Organization/ExampleAuthority"
+  },
+  "section" : [{
+    "code" : {
+      "coding" : [{
+        "system" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section",
+        "code" : "fitness"
+      }]
+    },
+    "entry" : [{
+      "reference" : "Observation/ExampleFitnessClass1Sic"
+    }]
+  },
+  {
+    "extension" : [{
+      "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/limitation-presence",
+      "valueBoolean" : true
+    },
+    {
+      "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/adverse-decision-presence",
+      "valueBoolean" : false
+    }],
+    "code" : {
+      "coding" : [{
+        "system" : "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section",
+        "code" : "limitations"
+      }]
+    },
+    "text" : {
+      "status" : "generated",
+      "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\">Limitation status: present. Adverse decision: none.</div>"
+    }
+  }]
+}

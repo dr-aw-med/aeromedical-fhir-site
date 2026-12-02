@@ -1,4 +1,4 @@
-# Medical examination report form for class 1, 2 and 3 applicants - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
+# Medical examination report form for class 1, 2 and 3 applicants - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.4.0
 
 ## Questionnaire: Medical examination report form for class 1, 2 and 3 applicants 
 
@@ -32,16 +32,34 @@
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:2.25.337946871179614059502958299119580988825.35.3"
   }],
-  "version" : "0.3.0",
+  "version" : "0.4.0",
   "name" : "ExaminationReportClass123",
   "title" : "Medical examination report form for class 1, 2 and 3 applicants",
   "status" : "draft",
   "experimental" : false,
   "subjectType" : ["Patient"],
-  "date" : "2026-12-01T22:33:49+00:00",
+  "date" : "2026-12-02T03:30:22+00:00",
   "publisher" : "Medcore SAS",
+  "contact" : [{
+    "name" : "Medcore SAS",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://aeromedical-fhir.org"
+    },
+    {
+      "system" : "email",
+      "value" : "contact@aeromedical-fhir.org"
+    }]
+  }],
   "description" : "The medical examination report for classes 1, 2 and 3: items 201 to 250 and 313. Each `linkId` is the item number; each label is copied from the English text of EASA.",
-  "copyright" : "Form wording © European Union Aviation Safety Agency (EASA). Reproduction authorised, provided the source is acknowledged. Source: Easy Access Rules for Aircrew (Regulation (EU) No 1178/2011), AMC1 ARA.MED.135(b);(c), November 2025.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "http://unstats.un.org/unsd/methods/m49/m49.htm",
+      "code" : "150",
+      "display" : "Europe"
+    }]
+  }],
+  "copyright" : "Form wording © European Union Aviation Safety Agency (EASA). Reproduction authorised, provided the source is acknowledged. Source: Easy Access Rules for Aircrew (Regulation (EU) No 1178/2011), AMC1 ARA.MED.135(b);(c), November 2026.",
   "item" : [{
     "extension" : [{
       "url" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/form-item",
@@ -86,7 +104,8 @@
     "linkId" : "202",
     "code" : [{
       "system" : "http://loinc.org",
-      "code" : "8302-2"
+      "code" : "8302-2",
+      "display" : "Body height"
     }],
     "text" : "Height",
     "type" : "integer"

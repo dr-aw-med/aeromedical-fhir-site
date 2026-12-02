@@ -1,4 +1,4 @@
-# Example — cabin crew member (fictitious) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
+# Example — cabin crew member (fictitious) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.4.0
 
 ## Example Patient: Example — cabin crew member (fictitious)
 

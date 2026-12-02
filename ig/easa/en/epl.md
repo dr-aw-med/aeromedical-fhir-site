@@ -1,4 +1,4 @@
-# Electronic personnel licence (XVa-XVd) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
+# Electronic personnel licence (XVa-XVd) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.4.0
 
 ## Electronic personnel licence (XVa-XVd)
 
@@ -18,7 +18,7 @@ EASA **NPA 2024-08 (A)** (source recorded on the [Sources](sources.md) page), §
 
 The paragraph concerns **pilot** and **controller** (including student) licences only — that is its heading, same text, lines 653-654: "Transitional measures regarding the inclusion of the information of the medical certificate in licences issued in electronic format (pilot licence and (student) ATCO licence only)".
 
-Cabin crew are not concerned: **inferred**, not read. The NPA contains no occurrence of "cabin crew"; the inference rests on the fact that cabin crew hold an **attestation** and not a licence ("This Part establishes the requirements for the issue of cabin crew attestations", **Easy Access Rules for Aircrew**, Regulation (EU) No 1178/2011, Nov 2025, Annex V (Part-CC), [https://www.easa.europa.eu/en/downloads/115485/en](https://www.easa.europa.eu/en/downloads/115485/en)).
+Cabin crew are not concerned: **inferred**, not read. The NPA contains no occurrence of "cabin crew"; the inference rests on the fact that cabin crew hold an **attestation** and not a licence ("This Part establishes the requirements for the issue of cabin crew attestations", **Easy Access Rules for Aircrew**, Regulation (EU) No 1178/2011, Nov 2026, Annex V (Part-CC), [https://www.easa.europa.eu/en/downloads/115485/en](https://www.easa.europa.eu/en/downloads/115485/en)).
 
 Three medical data items, then, according to the NPA's quotation of Annex 1: the **class**, the **expiry date**, and **the limitations that the authority deems relevant**. No diagnosis, no examination result. In this guide, these are the elements of the `certificate` level: `AeromedicalClass`, `AeromedicalValidity`, the `limitations` section.
 

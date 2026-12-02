@@ -1,4 +1,4 @@
-# Example — blood pressure (item 206 of the form) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
+# Example — blood pressure (item 206 of the form) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.4.0
 
 ## Example Observation: Example — blood pressure (item 206 of the form)
 

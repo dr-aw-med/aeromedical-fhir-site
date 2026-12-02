@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="aeromedical-examination-type"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem aeromedical-examination-type</b></p><a name="aeromedical-examination-type"> </a><a name="hcaeromedical-examination-type"> </a><p>This case-sensitive code system <code>https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-examination-type</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">initial<a name="aeromedical-examination-type-initial"> </a></td><td>Initial</td><td>First issue for the class applied for — MED.A.040(b); ATCO.MED.A.040(b).</td></tr><tr><td style="white-space:nowrap">revalidation<a name="aeromedical-examination-type-revalidation"> </a></td><td>Revalidation</td><td>Revalidation, within the 45-day window before the expiry date — MED.A.045(b); ATCO.MED.A.045(b).</td></tr><tr><td style="white-space:nowrap">renewal<a name="aeromedical-examination-type-renewal"> </a></td><td>Renewal</td><td>Renewal, the expiry date having passed — MED.A.045(c); ATCO.MED.A.045(c).</td></tr><tr><td style="white-space:nowrap">special-referral<a name="aeromedical-examination-type-special-referral"> </a></td><td>Special referral</td><td>Box &quot;Special referral&quot; of item 201 of the examination form — AMC1 ARA.MED.135(b);(c), forms for classes 1-3 and LAPL; &quot;Referral&quot; in the ATCO form, AMC1 ATCO.AR.F.020. The text NAMES this box without defining it for the general examination; the only definition found is that of the ophthalmology form: &quot;NON-ROUTINE examination for assessment of an ophthalmological symptom or finding&quot; (GM1 ARA.MED.135(b);(c)).</td></tr></table></div>
+  </text>
+  <url value="https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-examination-type"/>
+  <identifier>
+    <system value="urn:ietf:rfc:3986"/>
+    <value value="urn:oid:2.25.337946871179614059502958299119580988825.16.5"/>
+  </identifier>
+  <version value="0.4.0"/>
+  <name value="ExaminationTypeCS"/>
+  <title value="Aeromedical Examination Type (code system)"/>
+  <status value="draft"/>
+  <experimental value="false"/>
+  <date value="2026-12-02T03:29:09+00:00"/>
+  <publisher value="Medcore SAS"/>
+  <contact>
+    <name value="Medcore SAS"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://aeromedical-fhir.org"/>
+    </telecom>
+    <telecom>
+      <system value="email"/>
+      <value value="contact@aeromedical-fhir.org"/>
+    </telecom>
+  </contact>
+  <description value="Nature of the visit that produces the document. An axis distinct from the status."/>
+  <jurisdiction>
+    <coding>
+      <system value="http://unstats.un.org/unsd/methods/m49/m49.htm"/>
+      <code value="150"/>
+      <display value="Europe"/>
+    </coding>
+  </jurisdiction>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="4"/>
+  <concept>
+    <code value="initial"/>
+    <display value="Initial"/>
+    <definition value="First issue for the class applied for — MED.A.040(b); ATCO.MED.A.040(b)."/>
+  </concept>
+  <concept>
+    <code value="revalidation"/>
+    <display value="Revalidation"/>
+    <definition value="Revalidation, within the 45-day window before the expiry date — MED.A.045(b); ATCO.MED.A.045(b)."/>
+  </concept>
+  <concept>
+    <code value="renewal"/>
+    <display value="Renewal"/>
+    <definition value="Renewal, the expiry date having passed — MED.A.045(c); ATCO.MED.A.045(c)."/>
+  </concept>
+  <concept>
+    <code value="special-referral"/>
+    <display value="Special referral"/>
+    <definition value="Box &quot;Special referral&quot; of item 201 of the examination form — AMC1 ARA.MED.135(b);(c), forms for classes 1-3 and LAPL; &quot;Referral&quot; in the ATCO form, AMC1 ATCO.AR.F.020. The text NAMES this box without defining it for the general examination; the only definition found is that of the ophthalmology form: &quot;NON-ROUTINE examination for assessment of an ophthalmological symptom or finding&quot; (GM1 ARA.MED.135(b);(c))."/>
+  </concept>
+</CodeSystem>

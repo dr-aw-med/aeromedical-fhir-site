@@ -23,13 +23,31 @@ audit document reports it.">Extension</a><a name="Extension"> </a></td><td style
     <system value="urn:ietf:rfc:3986"/>
     <value value="urn:oid:2.25.337946871179614059502958299119580988825.42.1"/>
   </identifier>
-  <version value="0.3.0"/>
+  <version value="0.4.0"/>
   <name value="AdverseDecisionPresence"/>
   <title value="Adverse Decision Presence"/>
   <status value="draft"/>
-  <date value="2026-12-01T22:33:49+00:00"/>
+  <date value="2026-12-02T03:30:22+00:00"/>
   <publisher value="Medcore SAS"/>
+  <contact>
+    <name value="Medcore SAS"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://aeromedical-fhir.org"/>
+    </telecom>
+    <telecom>
+      <system value="email"/>
+      <value value="contact@aeromedical-fhir.org"/>
+    </telecom>
+  </contact>
   <description value="Existence of a denial, a suspension or a revocation, **without the reason**.&#xA;&#xA;Same reason: ARA.MED.160(b)(2) transmits the &quot;status of that certificate (new,&#xA;released, suspended or revoked)&quot;, and the EDPS notification specifies &quot;reasons for which a&#xA;medical certificate has been denied, suspended or revoked will not be recorded in the&#xA;EAMR&quot;.&#xA;&#xA;⚠️ The regulation names &quot;suspended or revoked&quot;; the EDPS notification adds &quot;denied&quot;.&#xA;The difference is real and not resolved here: the extension carries all three, and the&#xA;audit document reports it."/>
+  <jurisdiction>
+    <coding>
+      <system value="http://unstats.un.org/unsd/methods/m49/m49.htm"/>
+      <code value="150"/>
+      <display value="Europe"/>
+    </coding>
+  </jurisdiction>
   <fhirVersion value="4.0.1"/>
   <mapping>
     <identity value="rim"/>

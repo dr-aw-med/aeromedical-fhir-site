@@ -10,13 +10,31 @@
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:2.25.337946871179614059502958299119580988825.42.6"
   }],
-  "version" : "0.3.0",
+  "version" : "0.4.0",
   "name" : "AeromedicalDocument",
   "title" : "Aeromedical Document",
   "status" : "draft",
-  "date" : "2026-12-01T22:33:49+00:00",
+  "date" : "2026-12-02T03:30:22+00:00",
   "publisher" : "Medcore SAS",
+  "contact" : [{
+    "name" : "Medcore SAS",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://aeromedical-fhir.org"
+    },
+    {
+      "system" : "email",
+      "value" : "contact@aeromedical-fhir.org"
+    }]
+  }],
   "description" : "**A single fitness document profile**, whatever the class and whatever the\ndisclosure level. What varies is carried by three mandatory extensions: the\nclass, the document type, and the level.\n\n**Does NOT derive from `Composition-uv-ips`, and this must be said.** The IPS profile imposes the\nsections of a patient summary — allergies, medications, problems — none of which makes\nsense on a fitness document, and it requires some of them. Deriving from it would force a\nfitness document to carry empty clinical sections in order to be valid. `Patient`,\n`Practitioner` and `Organization`, for their part, do derive from it: their IPS constraints are\nexactly those the authority needs.\n\n⚠️ **`status` is NOT fixed to `#final`.** The previous version imposed it, making\na corrected document (`amended`) or one issued in error\n(`entered-in-error`) inexpressible — although both states exist in the life of a certificate.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "http://unstats.un.org/unsd/methods/m49/m49.htm",
+      "code" : "150",
+      "display" : "Europe"
+    }]
+  }],
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "workflow",
@@ -118,56 +136,56 @@
         "key" : "pnc-report",
         "severity" : "error",
         "human" : "Cabin crew receive a cabin crew medical report, never a certificate — MED.C.030. And conversely.",
-        "expression" : "(extension.where(url.endsWith('/aeromedical-class')).value contains 'cabin-crew') implies extension.where(url.endsWith('/aeromedical-document-type')).value = 'cabin-crew-medical-report'",
+        "expression" : "(extension.where(url.endsWith('/aeromedical-class')).value contains 'cabin-crew') implies extension.where(url.endsWith('/aeromedical-document-type') and value = 'cabin-crew-medical-report').exists()",
         "source" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"
       },
       {
         "key" : "pnc-outcome-fit-or-unfit",
         "severity" : "error",
         "human" : "The outcome of a cabin crew report is \"fit\" or \"unfit\" — MED.C.030(b), AMC1 MED.C.030(b)(6). The limitations are read in the limitations section.",
-        "expression" : "(extension.where(url.endsWith('/aeromedical-class')).value contains 'cabin-crew') implies section.where(code.coding.code = 'fitness').entry.resolve().all(value.coding.code = 'fit' or value.coding.code = 'unfit')",
+        "expression" : "(extension.where(url.endsWith('/aeromedical-class')).value contains 'cabin-crew') implies section.where(code.coding.where(code = 'fitness').exists()).entry.resolve().all(value.coding.where(code = 'fit' or code = 'unfit').exists() and value.coding.where(code = 'fit-with-limitations' or code = 'referred').empty())",
         "source" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"
       },
       {
         "key" : "certificate-class",
         "severity" : "error",
         "human" : "Classes 1, 2, 3 and LAPL receive a medical certificate — MED.A.040, ATCO.MED.A.040.",
-        "expression" : "extension.where(url.endsWith('/aeromedical-document-type')).value = 'medical-certificate' implies extension.where(url.endsWith('/aeromedical-class')).value.where($this != 'cabin-crew').exists()",
+        "expression" : "extension.where(url.endsWith('/aeromedical-document-type') and value = 'medical-certificate').exists() implies extension.where(url.endsWith('/aeromedical-class')).value.where($this != 'cabin-crew').exists()",
         "source" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"
       },
       {
         "key" : "eamr-class-1-only",
         "severity" : "error",
         "human" : "The EAMR notification concerns class 1 only — ARA.MED.160(b).",
-        "expression" : "extension.where(url.endsWith('/disclosure-level')).value = 'eamr-notification' implies (extension.where(url.endsWith('/aeromedical-class')).value.exists() and extension.where(url.endsWith('/aeromedical-class')).value.all($this = 'class-1'))",
+        "expression" : "extension.where(url.endsWith('/disclosure-level') and value = 'eamr-notification').exists() implies (extension.where(url.endsWith('/aeromedical-class')).value.exists() and extension.where(url.endsWith('/aeromedical-class')).value.all($this = 'class-1'))",
         "source" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"
       },
       {
         "key" : "eamr-no-medical-data",
         "severity" : "error",
         "human" : "The EAMR notification carries neither an examination result nor a limitation code — ARA.MED.160(b), EDPS notification 2016-0271.",
-        "expression" : "extension.where(url.endsWith('/disclosure-level')).value = 'eamr-notification' implies ((section | section.repeat(section)).where(code.coding.code = 'exam-results').empty() and (section | section.repeat(section)).where(code.coding.code = 'limitations').extension.where(url.endsWith('/aeromedical-limitation')).empty())",
+        "expression" : "extension.where(url.endsWith('/disclosure-level') and value = 'eamr-notification').exists() implies ((section | section.repeat(section)).where(code.coding.where(code = 'exam-results').exists()).empty() and (section | section.repeat(section)).where(code.coding.where(code = 'limitations').exists()).extension.where(url.endsWith('/aeromedical-limitation')).empty())",
         "source" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"
       },
       {
         "key" : "certificate-no-assessment-detail",
         "severity" : "error",
         "human" : "The certificate or the cabin crew report carries no Condition resource, neither the assessed condition (focus) nor the instruction of a SIC limitation, in ANY section or subsection — ARA.MED.130(a), certificate template: the limitations (8), not the condition.",
-        "expression" : "extension.where(url.endsWith('/disclosure-level')).value = 'certificate' implies ((section | section.repeat(section)).entry.resolve().ofType(Condition).empty() and (section | section.repeat(section)).entry.resolve().ofType(Observation).where(focus.exists() or extension.where(url.endsWith('/sic-instruction')).exists()).empty())",
+        "expression" : "extension.where(url.endsWith('/disclosure-level') and value = 'certificate').exists() implies ((section | section.repeat(section)).entry.resolve().ofType(Condition).empty() and (section | section.repeat(section)).entry.resolve().ofType(Observation).where(focus.exists() or extension.where(url.endsWith('/sic-instruction')).exists()).empty())",
         "source" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"
       },
       {
         "key" : "eamr-no-assessment-detail",
         "severity" : "error",
         "human" : "The EAMR notification carries no Condition resource, neither the assessed condition (focus) nor the instruction of a SIC limitation, in ANY section or subsection — ARA.MED.160(b), EDPS notification 2016-0271.",
-        "expression" : "extension.where(url.endsWith('/disclosure-level')).value = 'eamr-notification' implies ((section | section.repeat(section)).entry.resolve().ofType(Condition).empty() and (section | section.repeat(section)).entry.resolve().ofType(Observation).where(focus.exists() or extension.where(url.endsWith('/sic-instruction')).exists()).empty())",
+        "expression" : "extension.where(url.endsWith('/disclosure-level') and value = 'eamr-notification').exists() implies ((section | section.repeat(section)).entry.resolve().ofType(Condition).empty() and (section | section.repeat(section)).entry.resolve().ofType(Observation).where(focus.exists() or extension.where(url.endsWith('/sic-instruction')).exists()).empty())",
         "source" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"
       },
       {
         "key" : "certificate-no-exam-results",
         "severity" : "error",
         "human" : "The certificate does not carry the exam-results section, at any nesting level — it is reserved for the referral-file level; ARA.MED.130(a), certificate template: no examination results.",
-        "expression" : "extension.where(url.endsWith('/disclosure-level')).value = 'certificate' implies (section | section.repeat(section)).where(code.coding.code = 'exam-results').empty()",
+        "expression" : "extension.where(url.endsWith('/disclosure-level') and value = 'certificate').exists() implies (section | section.repeat(section)).where(code.coding.where(code = 'exam-results').exists()).empty()",
         "source" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"
       }],
       "isModifier" : false,
@@ -4407,56 +4425,56 @@
         "key" : "pnc-report",
         "severity" : "error",
         "human" : "Cabin crew receive a cabin crew medical report, never a certificate — MED.C.030. And conversely.",
-        "expression" : "(extension.where(url.endsWith('/aeromedical-class')).value contains 'cabin-crew') implies extension.where(url.endsWith('/aeromedical-document-type')).value = 'cabin-crew-medical-report'",
+        "expression" : "(extension.where(url.endsWith('/aeromedical-class')).value contains 'cabin-crew') implies extension.where(url.endsWith('/aeromedical-document-type') and value = 'cabin-crew-medical-report').exists()",
         "source" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"
       },
       {
         "key" : "pnc-outcome-fit-or-unfit",
         "severity" : "error",
         "human" : "The outcome of a cabin crew report is \"fit\" or \"unfit\" — MED.C.030(b), AMC1 MED.C.030(b)(6). The limitations are read in the limitations section.",
-        "expression" : "(extension.where(url.endsWith('/aeromedical-class')).value contains 'cabin-crew') implies section.where(code.coding.code = 'fitness').entry.resolve().all(value.coding.code = 'fit' or value.coding.code = 'unfit')",
+        "expression" : "(extension.where(url.endsWith('/aeromedical-class')).value contains 'cabin-crew') implies section.where(code.coding.where(code = 'fitness').exists()).entry.resolve().all(value.coding.where(code = 'fit' or code = 'unfit').exists() and value.coding.where(code = 'fit-with-limitations' or code = 'referred').empty())",
         "source" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"
       },
       {
         "key" : "certificate-class",
         "severity" : "error",
         "human" : "Classes 1, 2, 3 and LAPL receive a medical certificate — MED.A.040, ATCO.MED.A.040.",
-        "expression" : "extension.where(url.endsWith('/aeromedical-document-type')).value = 'medical-certificate' implies extension.where(url.endsWith('/aeromedical-class')).value.where($this != 'cabin-crew').exists()",
+        "expression" : "extension.where(url.endsWith('/aeromedical-document-type') and value = 'medical-certificate').exists() implies extension.where(url.endsWith('/aeromedical-class')).value.where($this != 'cabin-crew').exists()",
         "source" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"
       },
       {
         "key" : "eamr-class-1-only",
         "severity" : "error",
         "human" : "The EAMR notification concerns class 1 only — ARA.MED.160(b).",
-        "expression" : "extension.where(url.endsWith('/disclosure-level')).value = 'eamr-notification' implies (extension.where(url.endsWith('/aeromedical-class')).value.exists() and extension.where(url.endsWith('/aeromedical-class')).value.all($this = 'class-1'))",
+        "expression" : "extension.where(url.endsWith('/disclosure-level') and value = 'eamr-notification').exists() implies (extension.where(url.endsWith('/aeromedical-class')).value.exists() and extension.where(url.endsWith('/aeromedical-class')).value.all($this = 'class-1'))",
         "source" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"
       },
       {
         "key" : "eamr-no-medical-data",
         "severity" : "error",
         "human" : "The EAMR notification carries neither an examination result nor a limitation code — ARA.MED.160(b), EDPS notification 2016-0271.",
-        "expression" : "extension.where(url.endsWith('/disclosure-level')).value = 'eamr-notification' implies ((section | section.repeat(section)).where(code.coding.code = 'exam-results').empty() and (section | section.repeat(section)).where(code.coding.code = 'limitations').extension.where(url.endsWith('/aeromedical-limitation')).empty())",
+        "expression" : "extension.where(url.endsWith('/disclosure-level') and value = 'eamr-notification').exists() implies ((section | section.repeat(section)).where(code.coding.where(code = 'exam-results').exists()).empty() and (section | section.repeat(section)).where(code.coding.where(code = 'limitations').exists()).extension.where(url.endsWith('/aeromedical-limitation')).empty())",
         "source" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"
       },
       {
         "key" : "certificate-no-assessment-detail",
         "severity" : "error",
         "human" : "The certificate or the cabin crew report carries no Condition resource, neither the assessed condition (focus) nor the instruction of a SIC limitation, in ANY section or subsection — ARA.MED.130(a), certificate template: the limitations (8), not the condition.",
-        "expression" : "extension.where(url.endsWith('/disclosure-level')).value = 'certificate' implies ((section | section.repeat(section)).entry.resolve().ofType(Condition).empty() and (section | section.repeat(section)).entry.resolve().ofType(Observation).where(focus.exists() or extension.where(url.endsWith('/sic-instruction')).exists()).empty())",
+        "expression" : "extension.where(url.endsWith('/disclosure-level') and value = 'certificate').exists() implies ((section | section.repeat(section)).entry.resolve().ofType(Condition).empty() and (section | section.repeat(section)).entry.resolve().ofType(Observation).where(focus.exists() or extension.where(url.endsWith('/sic-instruction')).exists()).empty())",
         "source" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"
       },
       {
         "key" : "eamr-no-assessment-detail",
         "severity" : "error",
         "human" : "The EAMR notification carries no Condition resource, neither the assessed condition (focus) nor the instruction of a SIC limitation, in ANY section or subsection — ARA.MED.160(b), EDPS notification 2016-0271.",
-        "expression" : "extension.where(url.endsWith('/disclosure-level')).value = 'eamr-notification' implies ((section | section.repeat(section)).entry.resolve().ofType(Condition).empty() and (section | section.repeat(section)).entry.resolve().ofType(Observation).where(focus.exists() or extension.where(url.endsWith('/sic-instruction')).exists()).empty())",
+        "expression" : "extension.where(url.endsWith('/disclosure-level') and value = 'eamr-notification').exists() implies ((section | section.repeat(section)).entry.resolve().ofType(Condition).empty() and (section | section.repeat(section)).entry.resolve().ofType(Observation).where(focus.exists() or extension.where(url.endsWith('/sic-instruction')).exists()).empty())",
         "source" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"
       },
       {
         "key" : "certificate-no-exam-results",
         "severity" : "error",
         "human" : "The certificate does not carry the exam-results section, at any nesting level — it is reserved for the referral-file level; ARA.MED.130(a), certificate template: no examination results.",
-        "expression" : "extension.where(url.endsWith('/disclosure-level')).value = 'certificate' implies (section | section.repeat(section)).where(code.coding.code = 'exam-results').empty()",
+        "expression" : "extension.where(url.endsWith('/disclosure-level') and value = 'certificate').exists() implies (section | section.repeat(section)).where(code.coding.where(code = 'exam-results').exists()).empty()",
         "source" : "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document"
       }]
     },

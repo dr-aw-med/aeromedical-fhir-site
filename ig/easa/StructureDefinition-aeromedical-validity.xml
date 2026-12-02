@@ -37,13 +37,31 @@ one class, each with its validity.">Extension</a><a name="Extension"> </a></td><
     <system value="urn:ietf:rfc:3986"/>
     <value value="urn:oid:2.25.337946871179614059502958299119580988825.42.12"/>
   </identifier>
-  <version value="0.3.0"/>
+  <version value="0.4.0"/>
   <name value="AeromedicalValidity"/>
   <title value="Aeromedical Validity"/>
   <status value="draft"/>
-  <date value="2026-12-01T22:33:49+00:00"/>
+  <date value="2026-12-02T03:30:22+00:00"/>
   <publisher value="Medcore SAS"/>
+  <contact>
+    <name value="Medcore SAS"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://aeromedical-fhir.org"/>
+    </telecom>
+    <telecom>
+      <system value="email"/>
+      <value value="contact@aeromedical-fhir.org"/>
+    </telecom>
+  </contact>
   <description value="A validity period, for ONE class.&#xA;&#xA;**Repeatable, and it is the official format that requires it.** `ARA.MED.130(a)(9)` asks for&#xA;the expiry date &quot;for: (i) Class 1, (ii) **Class 1 single-pilot commercial&#xA;operations carrying passengers**, (iii) Class 2, (iv) LAPL&quot; — that is, up to **four**&#xA;dates on a single certificate, one of them for the single-pilot commercial case, which is&#xA;6 months for holders having reached the age of 40 (MED.A.045(a)(2)(i)) when the general case is 12 months.&#xA;&#xA;⚠️ A cardinality of `1..1` on the class, taken literally, would make this certificate&#xA;inexpressible. The mandate asked for &quot;a mandatory class field&quot;: it is — at least&#xA;one class, each with its validity."/>
+  <jurisdiction>
+    <coding>
+      <system value="http://unstats.un.org/unsd/methods/m49/m49.htm"/>
+      <code value="150"/>
+      <display value="Europe"/>
+    </coding>
+  </jurisdiction>
   <fhirVersion value="4.0.1"/>
   <mapping>
     <identity value="rim"/>

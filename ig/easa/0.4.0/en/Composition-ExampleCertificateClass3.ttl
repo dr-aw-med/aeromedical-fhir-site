@@ -1,0 +1,126 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://aeromedical-fhir.org/ig/easa/Composition/ExampleCertificateClass3> a fhir:Composition ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "ExampleCertificateClass3"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document" ;
+       fhir:index -1 ;
+       fhir:link <https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "extensions" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Composition ExampleCertificateClass3</b></p><a name=\"ExampleCertificateClass3\"> </a><a name=\"hcExampleCertificateClass3\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-aeromedical-document.html\">Aeromedical Document</a></p></div><p><b>Aeromedical Document Type</b>: medical-certificate</p><p><b>Disclosure Level</b>: certificate</p><p><b>Aeromedical Class</b>: class-3</p><blockquote><p><b>Aeromedical Validity</b></p><ul><li>class: class-3</li><li>expiryDate: 2027-05-12</li></ul></blockquote><p><b>status</b>: Final</p><p><b>type</b>: <span title=\"Codes:{https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind aeromedical-document}\">Aeromedical document</span></p><p><b>date</b>: 2026-05-12</p><p><b>author</b>: <a href=\"Practitioner-ExampleAME.html\">Camille EXEMPLE (urn:example:ame#AME-XX-00000)</a></p><p><b>title</b>: Medical certificate — class 3 (fictitious example)</p><p><b>custodian</b>: <a href=\"Organization-ExampleAuthority.html\">Civil aviation authority (fictitious example) (Licensing authority)</a></p></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index -1 ;
+     fhir:Extension.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-document-type" ] ;
+     fhir:Extension.valueCode [ fhir:value "medical-certificate" ]
+  ], [
+     fhir:index -1 ;
+     fhir:Extension.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/disclosure-level" ] ;
+     fhir:Extension.valueCode [ fhir:value "certificate" ]
+  ], [
+     fhir:index -1 ;
+     fhir:Extension.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-class" ] ;
+     fhir:Extension.valueCode [ fhir:value "class-3" ]
+  ], [
+     fhir:index -1 ;
+     fhir:Element.extension [
+       fhir:index -1 ;
+       fhir:Extension.url [ fhir:value "class" ] ;
+       fhir:Extension.valueCode [ fhir:value "class-3" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Extension.url [ fhir:value "expiryDate" ] ;
+       fhir:Extension.valueDate [ fhir:value "2027-05-12"^^xsd:date ]
+     ] ;
+     fhir:Extension.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-validity" ]
+  ] ;
+  fhir:Composition.status [ fhir:value "final"] ;
+  fhir:Composition.type [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-document-kind" ] ;
+       fhir:Coding.code [ fhir:value "aeromedical-document" ]
+     ]
+  ] ;
+  fhir:Composition.subject [
+     fhir:link <https://aeromedical-fhir.org/ig/easa/Patient/ExampleControllerClass3> ;
+     fhir:Reference.reference [ fhir:value "Patient/ExampleControllerClass3" ]
+  ] ;
+  fhir:Composition.date [ fhir:value "2026-05-12"^^xsd:date] ;
+  fhir:Composition.author [
+     fhir:index -1 ;
+     fhir:link <https://aeromedical-fhir.org/ig/easa/Practitioner/ExampleAME> ;
+     fhir:Reference.reference [ fhir:value "Practitioner/ExampleAME" ]
+  ] ;
+  fhir:Composition.title [ fhir:value "Medical certificate — class 3 (fictitious example)"] ;
+  fhir:Composition.custodian [
+     fhir:link <https://aeromedical-fhir.org/ig/easa/Organization/ExampleAuthority> ;
+     fhir:Reference.reference [ fhir:value "Organization/ExampleAuthority" ]
+  ] ;
+  fhir:Composition.section [
+     fhir:index -1 ;
+     fhir:Composition.section.code [
+       fhir:CodeableConcept.coding [
+         fhir:index -1 ;
+         fhir:Coding.system [ fhir:value "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section" ] ;
+         fhir:Coding.code [ fhir:value "fitness" ]
+       ]
+     ] ;
+     fhir:Composition.section.entry [
+       fhir:index -1 ;
+       fhir:link <https://aeromedical-fhir.org/ig/easa/Observation/ExampleFitnessClass3> ;
+       fhir:Reference.reference [ fhir:value "Observation/ExampleFitnessClass3" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:Element.extension [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCoding [
+           fhir:Coding.system [ fhir:value "https://aeromedical-fhir.org/ig/easa/CodeSystem/limitation-part-atco-med" ] ;
+           fhir:Coding.code [ fhir:value "VXL" ]
+         ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "regulation" ] ;
+         fhir:Extension.valueCode [ fhir:value "part-atco-med" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "text" ] ;
+         fhir:Extension.valueString [ fhir:value "Correction for defective distant vision depending on the working environment" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/StructureDefinition/aeromedical-limitation" ]
+     ] ;
+     fhir:Composition.section.code [
+       fhir:CodeableConcept.coding [
+         fhir:index -1 ;
+         fhir:Coding.system [ fhir:value "https://aeromedical-fhir.org/ig/easa/CodeSystem/aeromedical-section" ] ;
+         fhir:Coding.code [ fhir:value "limitations" ]
+       ]
+     ] ;
+     fhir:Composition.section.text [
+       fhir:Narrative.status [ fhir:value "generated" ] ;
+       fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\">Limitations: VXL.</div>"
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://aeromedical-fhir.org/ig/easa/Composition/ExampleCertificateClass3.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

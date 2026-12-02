@@ -1,0 +1,118 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://aeromedical-fhir.org/ig/easa/CodeSystem/licence-type> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "licence-type"] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem licence-type</b></p><a name=\"licence-type\"> </a><a name=\"hclicence-type\"> </a><p>This case-sensitive code system <code>https://aeromedical-fhir.org/ig/easa/CodeSystem/licence-type</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">ATPL<a name=\"licence-type-ATPL\"> </a></td><td>ATPL</td><td>Airline Transport Pilot Licence — Part-FCL. Requires class 1, MED.A.030(c)(5).</td></tr><tr><td style=\"white-space:nowrap\">CPL<a name=\"licence-type-CPL\"> </a></td><td>CPL</td><td>Commercial Pilot Licence — Part-FCL. Requires class 1, MED.A.030(c)(5).</td></tr><tr><td style=\"white-space:nowrap\">MPL<a name=\"licence-type-MPL\"> </a></td><td>MPL</td><td>Multi-crew Pilot Licence — Part-FCL, FCL.405.A (privileges). Requires class 1, MED.A.030(c)(5).</td></tr><tr><td style=\"white-space:nowrap\">PPL<a name=\"licence-type-PPL\"> </a></td><td>PPL</td><td>Private Pilot Licence — Part-FCL, Subpart C. Requires at least class 2, MED.A.030(c)(2).</td></tr><tr><td style=\"white-space:nowrap\">GPL<a name=\"licence-type-GPL\"> </a></td><td>GPL</td><td>Gyroplane Pilot Licence — Part-FCL, Subpart C. Requires at least class 2, MED.A.030(c)(2), applicable since 18 February 2026.</td></tr><tr><td style=\"white-space:nowrap\">LAPL<a name=\"licence-type-LAPL\"> </a></td><td>LAPL</td><td>Light Aircraft Pilot Licence — Part-FCL, Subpart B. Requires at least the LAPL certificate, MED.A.030(c)(1).</td></tr><tr><td style=\"white-space:nowrap\">SPL<a name=\"licence-type-SPL\"> </a></td><td>SPL</td><td>Sailplane Pilot Licence — Part-SFCL, Regulation (EU) 2018/1976, OUTSIDE Part-FCL. Class 2 if commercial operations, MED.A.030(c)(4).</td></tr><tr><td style=\"white-space:nowrap\">BPL<a name=\"licence-type-BPL\"> </a></td><td>BPL</td><td>Balloon Pilot Licence — Part-BFCL, Regulation (EU) 2018/395, OUTSIDE Part-FCL. Class 2 depending on the operation, MED.A.030(c)(3).</td></tr><tr><td style=\"white-space:nowrap\">ATCO<a name=\"licence-type-ATCO\"> </a></td><td>ATCO licence</td><td>Air traffic controller licence — Regulation (EU) 2015/340. Requires class 3, ATCO.MED.A.030(a).</td></tr><tr><td style=\"white-space:nowrap\">student-ATCO<a name=\"licence-type-student-ATCO\"> </a></td><td>Student ATCO licence</td><td>Student air traffic controller licence — Regulation (EU) 2015/340. Requires class 3, ATCO.MED.A.030(a).</td></tr><tr><td style=\"white-space:nowrap\">CCA<a name=\"licence-type-CCA\"> </a></td><td>Cabin crew attestation</td><td>Cabin crew attestation — CC.CCA.100. Requires compliance with Part-MED, CC.GEN.025(b)(2).</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://aeromedical-fhir.org/ig/easa/CodeSystem/licence-type"] ;
+  fhir:CodeSystem.identifier [
+     fhir:index -1 ;
+     fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
+     fhir:Identifier.value [ fhir:value "urn:oid:2.25.337946871179614059502958299119580988825.16.11" ]
+  ] ;
+  fhir:CodeSystem.version [ fhir:value "0.4.0"] ;
+  fhir:CodeSystem.name [ fhir:value "LicenceTypeCS"] ;
+  fhir:CodeSystem.title [ fhir:value "Licence or Attestation Type (code system)"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "false"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T03:29:09+00:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.publisher [ fhir:value "Medcore SAS"] ;
+  fhir:CodeSystem.contact [
+     fhir:index -1 ;
+     fhir:ContactDetail.name [ fhir:value "Medcore SAS" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index -1 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://aeromedical-fhir.org" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ContactPoint.system [ fhir:value "email" ] ;
+       fhir:ContactPoint.value [ fhir:value "contact@aeromedical-fhir.org" ]
+     ]
+  ] ;
+  fhir:CodeSystem.description [ fhir:value "Licence or attestation held by the applicant or certificate holder. Determines the class required — MED.A.030(c)."] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "http://unstats.un.org/unsd/methods/m49/m49.htm" ] ;
+       fhir:Coding.code [ fhir:value "150" ] ;
+       fhir:Coding.display [ fhir:value "Europe" ]
+     ]
+  ] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "11"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ATPL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ATPL" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Airline Transport Pilot Licence — Part-FCL. Requires class 1, MED.A.030(c)(5)." ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CPL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "CPL" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Commercial Pilot Licence — Part-FCL. Requires class 1, MED.A.030(c)(5)." ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MPL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "MPL" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Multi-crew Pilot Licence — Part-FCL, FCL.405.A (privileges). Requires class 1, MED.A.030(c)(5)." ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PPL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "PPL" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Private Pilot Licence — Part-FCL, Subpart C. Requires at least class 2, MED.A.030(c)(2)." ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "GPL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "GPL" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Gyroplane Pilot Licence — Part-FCL, Subpart C. Requires at least class 2, MED.A.030(c)(2), applicable since 18 February 2026." ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "LAPL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "LAPL" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Light Aircraft Pilot Licence — Part-FCL, Subpart B. Requires at least the LAPL certificate, MED.A.030(c)(1)." ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "SPL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "SPL" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Sailplane Pilot Licence — Part-SFCL, Regulation (EU) 2018/1976, OUTSIDE Part-FCL. Class 2 if commercial operations, MED.A.030(c)(4)." ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "BPL" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "BPL" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Balloon Pilot Licence — Part-BFCL, Regulation (EU) 2018/395, OUTSIDE Part-FCL. Class 2 depending on the operation, MED.A.030(c)(3)." ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ATCO" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "ATCO licence" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Air traffic controller licence — Regulation (EU) 2015/340. Requires class 3, ATCO.MED.A.030(a)." ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "student-ATCO" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Student ATCO licence" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Student air traffic controller licence — Regulation (EU) 2015/340. Requires class 3, ATCO.MED.A.030(a)." ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CCA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cabin crew attestation" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Cabin crew attestation — CC.CCA.100. Requires compliance with Part-MED, CC.GEN.025(b)(2)." ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://aeromedical-fhir.org/ig/easa/CodeSystem/licence-type.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

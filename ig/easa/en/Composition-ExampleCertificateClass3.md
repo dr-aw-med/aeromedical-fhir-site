@@ -1,4 +1,4 @@
-# Example — class 3 medical certificate (air traffic controller) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.3.0
+# Example — class 3 medical certificate (air traffic controller) - Aeromedical FHIR Implementation Guide (EASA Part-MED, Part-ATCO.MED) v0.4.0
 
 ## Example Composition: Example — class 3 medical certificate (air traffic controller)
 
